@@ -77,7 +77,13 @@ def trigger_phrase_hit(sid, q):
         except Exception:
             _tcache = {}
     ql = q.lower()
-    return any(len(t) >= 8 and t.lower() in ql for t in _tcache.get(sid, []))
+    best = 0
+    for t in _tcache.get(sid, []):
+        tl = t.lower()
+        need = 4 if re.search(r"[\u4e00-\u9fff]", t) else 8
+        if len(t) >= need and tl in ql:
+            best = max(best, len(t))
+    return best
 
 
 def body_tokens(sid):
@@ -299,7 +305,7 @@ def search(query, ring=None, limit=5, skills=None, rings=None, include_archived=
             score += min(4.0, ov * 6)
             why.append("词面重合 %.0f%%" % (ov * 100))
         if phrase_hit:
-            score += 3.0
+            score += 3 + (3 if phrase_hit >= 18 else 0)
             why.append("触发短语命中")
         if bov > 0:
             score += min(2.5, bov * 3)

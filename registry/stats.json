@@ -1,5 +1,5 @@
 {
-  "total": 281,
+  "total": 282,
   "with_repo": 186,
   "with_license": 167,
   "by_confidence": {
@@ -9,7 +9,7 @@
     "MARKETPLACE": 5,
     "MARKETPLACE_EXACT": 3,
     "REPO_LISTED": 76,
-    "UNKNOWN": 41,
+    "UNKNOWN": 42,
     "VERIFIED_LOCAL": 28
   },
   "broken": [],
@@ -198,6 +198,7 @@
     "slides",
     "slideshow",
     "source-command-menu",
+    "source-command-paperspine",
     "special-language-weak",
     "speech",
     "sr-screener",

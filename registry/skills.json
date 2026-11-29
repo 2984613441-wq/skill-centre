@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-29",
-  "count": 281,
+  "count": 282,
   "skills": [
     {
       "id": "_references",
@@ -6572,10 +6572,9 @@
       "canonical_root": "agents",
       "present_roots": [
         "agents",
-        "claude",
-        "codex"
+        "claude"
       ],
-      "root_count": 3,
+      "root_count": 2,
       "distinct_hashes": 1,
       "drift": "identical",
       "roots": {
@@ -6585,11 +6584,6 @@
           "bytes": 24253
         },
         "claude": {
-          "sha256": "66ef77dcfdbd5aaadbb198e6d65d50d47a96db1d5a8d7d6c5527324c89ae4ab1",
-          "files": 8,
-          "bytes": 24253
-        },
-        "codex": {
           "sha256": "66ef77dcfdbd5aaadbb198e6d65d50d47a96db1d5a8d7d6c5527324c89ae4ab1",
           "files": 8,
           "bytes": 24253
@@ -6714,6 +6708,43 @@
         "local_clone": "",
         "confidence": "LOCAL",
         "basis": "机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）",
+        "marketplace": null
+      },
+      "cited_repos": []
+    },
+    {
+      "id": "source-command-paperspine",
+      "name_zh": "",
+      "category": "",
+      "subcategory": "",
+      "one_liner": "",
+      "description": "Start PaperSpine with automatic intake UI when configuration is missing",
+      "version_field": "",
+      "license_field": "",
+      "broken": false,
+      "canonical_root": "agents",
+      "present_roots": [
+        "agents"
+      ],
+      "root_count": 1,
+      "distinct_hashes": 1,
+      "drift": "identical",
+      "roots": {
+        "agents": {
+          "sha256": "9bd73f500c2609c7f8bb357c4adcdd4ea06ccfecbfbe91086552de3f34372f3b",
+          "files": 1,
+          "bytes": 2219
+        }
+      },
+      "source": {
+        "repo": null,
+        "repo_url": null,
+        "commit": "",
+        "license": null,
+        "license_basis": null,
+        "local_clone": "",
+        "confidence": "UNKNOWN",
+        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
         "marketplace": null
       },
       "cited_repos": []

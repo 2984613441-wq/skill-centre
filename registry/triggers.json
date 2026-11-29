@@ -104,7 +104,9 @@
   "slide images",
   "deck images",
   "幻灯片图片",
-  "整套 deck 图"
+  "整套 deck 图",
+  "生成一套幻灯片图片",
+  "整套幻灯片图片"
  ],
  "baoyu-translate": [
   "baoyu translate"
@@ -578,11 +580,15 @@
  ],
  "5writing": [
   "5writing",
-  "论文写作排版"
+  "论文写作排版",
+  "write a typst modeling paper",
+  "typst modeling paper"
  ],
  "6verity": [
   "6verity",
-  "验证验收"
+  "验证验收",
+  "verify my modeling paper",
+  "before submission"
  ],
  "academic-cite": [
   "academic cite",
@@ -625,8 +631,6 @@
   "找文献"
  ],
  "academic-write": [
-  "academic write",
-  "论文写作",
   "write paper section",
   "draft discussion",
   "写论文某节",

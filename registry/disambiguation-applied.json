@@ -1,98 +1,80 @@
-[
- {
-  "conflict": "c-001",
-  "keep": "math-auto-max",
-  "loser": "1start-mathmodel",
-  "scenario": "用户说：'我要参加数学建模国赛，帮我从头做这个项目'"
- },
- {
-  "conflict": "c-002",
-  "keep": "2analysis-modeling",
-  "loser": "math-modeling-thinking",
-  "scenario": "用户说：'帮我分析一下这道数学建模赛题，从哪入手'"
- },
- {
-  "conflict": "c-003",
-  "keep": "math-modeling-figures",
-  "loser": "3coding-visual",
-  "scenario": "用户说：'帮我把这个数学模型的图出一下，用 Python 画'"
- },
- {
-  "conflict": "c-004",
-  "keep": "4drawio",
-  "loser": "drawio",
-  "scenario": "用户说：'帮我画一个系统架构图'"
- },
- {
-  "conflict": "c-006",
-  "keep": "academic-write",
-  "loser": "academic-paper",
-  "scenario": "用户说：'帮我写一篇学术论文'"
- },
- {
-  "conflict": "c-007",
-  "keep": "academic-paper-reviewer",
-  "loser": "academic-review",
-  "scenario": "用户说：'帮我审一下这篇论文，给点审稿意见'"
- },
- {
-  "conflict": "c-008",
-  "keep": "academic-read",
-  "loser": "nature-paper-trans",
-  "scenario": "用户说：'帮我把这篇英文论文翻译/精读一下'"
- },
- {
-  "conflict": "c-010",
-  "keep": "officecli-academic-paper",
-  "loser": "officecli-docx",
-  "scenario": "用户说：'帮我把这份内容做成 Word 文档'"
- },
- {
-  "conflict": "c-011",
-  "keep": "xlsx",
-  "loser": "officecli-xlsx",
-  "scenario": "用户说：'帮我用 Excel 做一个数据看板/财务模型'"
- },
- {
-  "conflict": "c-012",
-  "keep": "code-review",
-  "loser": "code-review-and-quality",
-  "scenario": "用户说：'帮我 review 一下这段代码/这个 PR'"
- },
- {
-  "conflict": "c-013",
-  "keep": "matlab-debugging",
-  "loser": "debugging-and-error-recovery",
-  "scenario": "用户说：'这个测试挂了/这段代码报错了，帮我看看为什么'"
- },
- {
-  "conflict": "c-014",
-  "keep": "design",
-  "loser": "design-system",
-  "scenario": "用户说：'帮我设计一个落地页/设计系统'"
- },
- {
-  "conflict": "c-015",
-  "keep": "baoyu-slide-deck",
-  "loser": "slides",
-  "scenario": "用户说：'帮我做一份 PPT/演示文稿'"
- },
- {
-  "conflict": "c-016",
-  "keep": "deep-research",
-  "loser": "hv-analysis",
-  "scenario": "用户说：'帮我深度研究一下这个产品/主题'"
- },
- {
-  "conflict": "c-017",
-  "keep": "do",
-  "loser": "4-role-dev-pipeline",
-  "scenario": "用户说：'帮我开发一个新功能'"
- },
- {
-  "conflict": "c-018",
-  "keep": "skill-router",
-  "loser": "skill-selection",
-  "scenario": "用户说：'我该用哪个 skill？帮我找一下合适的技能'"
- }
-]
+{
+ "note": "15 对人工确认的双边分工；均为共存划界，无 supersededBy",
+ "pairs": [
+  {
+   "a": "1start-mathmodel",
+   "b": "math-auto-max",
+   "boundary": "入口 vs 门禁"
+  },
+  {
+   "a": "2analysis-modeling",
+   "b": "math-modeling-thinking",
+   "boundary": "报告 vs 方法论"
+  },
+  {
+   "a": "3coding-visual",
+   "b": "math-modeling-figures",
+   "boundary": "求解出图 vs 论文图规范"
+  },
+  {
+   "a": "4drawio",
+   "b": "drawio",
+   "boundary": "数模图 vs 通用图"
+  },
+  {
+   "a": "academic-write",
+   "b": "academic-paper",
+   "boundary": "单节 vs 全流程"
+  },
+  {
+   "a": "academic-read",
+   "b": "nature-paper-trans",
+   "boundary": "对照阅读器 vs 图片 PDF"
+  },
+  {
+   "a": "academic-review",
+   "b": "academic-paper-reviewer",
+   "boundary": "3 份意见 vs 5 席评审团"
+  },
+  {
+   "a": "academic-figure",
+   "b": "paper-figure-mining",
+   "boundary": "绘图 vs 挖图"
+  },
+  {
+   "a": "officecli-pptx",
+   "b": "pptx",
+   "boundary": "命令校对 vs python-pptx"
+  },
+  {
+   "a": "officecli-docx",
+   "b": "docx",
+   "boundary": "命令校对 vs python-docx"
+  },
+  {
+   "a": "officecli-xlsx",
+   "b": "xlsx",
+   "boundary": "命令校对 vs openpyxl"
+  },
+  {
+   "a": "slides",
+   "b": "baoyu-slide-deck",
+   "boundary": "HTML 演示 vs 图片 deck"
+  },
+  {
+   "a": "design",
+   "b": "design-system",
+   "boundary": "品牌视觉 vs design token"
+  },
+  {
+   "a": "skill-router",
+   "b": "skill-selection",
+   "boundary": "访谈路由 vs 中文比较"
+  },
+  {
+   "a": "simulating-simulink-models",
+   "b": "testing-simulink-models",
+   "boundary": "数据探索 vs 回归测试"
+  }
+ ]
+}
