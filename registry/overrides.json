@@ -1,0 +1,784 @@
+{
+  "_comment": "人工核对的上游映射，优先级高于自动匹配。confidence: VERIFIED_LOCAL | REPO_LISTED | CITED | INFERRED | LOCAL | UNKNOWN。改这里，再跑 scripts/build_registry.py 重新生成。",
+  "version": "2026-11-30",
+  "repos": {
+    "obra/superpowers": {
+      "url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "license_basis": "local clone LICENSE",
+      "basis": "local git clone + .claude/skill-sources.json"
+    },
+    "kepano/obsidian-skills": {
+      "url": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT",
+      "license_basis": "local clone LICENSE",
+      "basis": "local git clone + skill-sources.json"
+    },
+    "Yuan1z0825/nature-skills": {
+      "url": "https://github.com/Yuan1z0825/nature-skills",
+      "license": "MIT",
+      "license_basis": "local clone LICENSE",
+      "basis": "local git clone + skill-sources.json + repo skills tree"
+    },
+    "snarktank/ralph": {
+      "url": "https://github.com/snarktank/ralph",
+      "license": "MIT",
+      "license_basis": "local clone LICENSE",
+      "basis": "local git clone"
+    },
+    "521xueweihan/GitHub520": {
+      "url": "https://github.com/521xueweihan/GitHub520",
+      "license": null,
+      "license_basis": "clone has no LICENSE",
+      "basis": "local git clone + skill-sources.json"
+    },
+    "DietrichGebert/ponytail": {
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "license": "MIT",
+      "license_basis": "marketplace clone LICENSE",
+      "basis": ".agents/marketplaces/ponytail + SKILL.md citation"
+    },
+    "anthropics/skills": {
+      "url": "https://github.com/anthropics/skills",
+      "license": "mixed: document skills Proprietary; rest Apache-2.0",
+      "license_basis": "skill frontmatter + repo",
+      "basis": "GitHub API skills/ listing + .skill-lock.json"
+    },
+    "openai/skills": {
+      "url": "https://github.com/openai/skills",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "GitHub API skills/.curated listing contains the same 28+ names"
+    },
+    "matlab/simulink-agentic-toolkit": {
+      "url": "https://github.com/matlab/simulink-agentic-toolkit",
+      "license": "MathWorks BSD-3-Clause",
+      "license_basis": "skill frontmatter",
+      "basis": "MathWorks webinar deck + repo tree skills-catalog"
+    },
+    "jihe520/MathModelAgent": {
+      "url": "https://github.com/jihe520/MathModelAgent",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "4 skills cite repo; skillhub.360.com author page jihe520 lists 1start..6verity"
+    },
+    "iOfficeAI/OfficeCLI": {
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "SKILL.md citations in officecli-*"
+    },
+    "anthropics/claude-plugins-official": {
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "license": "Apache-2.0",
+      "license_basis": "marketplace clone LICENSE",
+      "basis": "local marketplace clone"
+    },
+    "Tencent/WeChatReading": {
+      "url": "https://github.com/Tencent/WeChatReading",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": ".skill-lock.json"
+    },
+    "Max-Null/dsh-genui": {
+      "url": "https://github.com/Max-Null/dsh-genui",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "GitHub repo page (web search result)"
+    },
+    "ruvnet/ruflo": {
+      "url": "https://github.com/ruvnet/ruflo",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "plugin-directory listing 'Ruflo Ai Team'"
+    },
+    "titanwings/distilly": {
+      "url": "https://github.com/titanwings/distilly",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "SKILL.md citations"
+    },
+    "morluto/rea": {
+      "url": "https://github.com/morluto/rea",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "SKILL.md citation"
+    },
+    "simonlin1212/a-stock-data": {
+      "url": "https://github.com/simonlin1212/a-stock-data",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "SKILL.md citation"
+    },
+    "microsoft/markitdown": {
+      "url": "https://github.com/microsoft/markitdown",
+      "license": "MIT",
+      "license_basis": "SKILL.md citation + upstream",
+      "basis": "SKILL.md citation"
+    },
+    "multica-ai/andrej-karpathy-skills": {
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "SKILL.md citation"
+    },
+    "hugohe3/ppt-master": {
+      "url": "https://github.com/hugohe3/ppt-master",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "SKILL.md citation"
+    },
+    "mishanefedov/skill-issue": {
+      "url": "https://github.com/mishanefedov/skill-issue",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "SKILL.md citation"
+    },
+    "MustaphaSteph/agent-bus": {
+      "url": "https://github.com/MustaphaSteph/agent-bus",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "SKILL.md citation"
+    },
+    "liustack/modlens": {
+      "url": "https://github.com/liustack/modlens",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "npm @liustack/modlens; repo name inferred from npm scope"
+    },
+    "obsidianmd/obsidian-skills": {
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "plugin-directory listing obsidian"
+    },
+    "yaoapp/yao": {
+      "url": "https://github.com/yaoapp/yao",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "yao low-code engine upstream; repo name inferred"
+    },
+    "Molunerfinn/PicGo": {
+      "url": "https://github.com/Molunerfinn/PicGo",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "PicGo CLI upstream"
+    },
+    "nocobase/nocobase": {
+      "url": "https://github.com/nocobase/nocobase",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "basis": "skill 正文指向本地克隆的 nocobase"
+    },
+    "MiniMaxAI/minimax-docx": {
+      "url": null,
+      "license": "MIT",
+      "license_basis": "skill frontmatter license: MIT",
+      "basis": "frontmatter metadata.author: MiniMaxAI；未找到公开仓库，仅署名"
+    },
+    "Leonxlnx/taste-skill": {
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    },
+    "Graphify-Labs/graphify": {
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "license": "Apache-2.0",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    },
+    "blader/humanizer": {
+      "url": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    },
+    "heydamir/unslop": {
+      "url": "https://github.com/heydamir/unslop",
+      "license": "CC-BY-4.0",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    },
+    "kaomei/stickman-video-director": {
+      "url": "https://github.com/kaomei/stickman-video-director",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    },
+    "tt-a1i/archify": {
+      "url": "https://github.com/tt-a1i/archify",
+      "license": "Apache-2.0",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    },
+    "Ryze-AI-Adgent/open-seo-mcp-skills": {
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    },
+    "mattpocock/skills": {
+      "url": "https://github.com/mattpocock/skills",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    },
+    "addyosmani/agent-skills": {
+      "url": "https://github.com/addyosmani/agent-skills",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "basis": "2026-11-30 install batch; renamed ids recorded in group"
+    }
+  },
+  "groups": [
+    {
+      "repo": "openai/skills",
+      "confidence": "REPO_LISTED",
+      "basis": "repo tree skills/.curated 列出同名目录",
+      "path": "skills/.curated/<id>",
+      "ids": [
+        "aspnet-core",
+        "chatgpt-apps",
+        "cli-creator",
+        "cloudflare-deploy",
+        "define-goal",
+        "gh-address-comments",
+        "gh-fix-ci",
+        "jupyter-notebook",
+        "linear",
+        "migrate-to-codex",
+        "netlify-deploy",
+        "notion-knowledge-capture",
+        "notion-meeting-intelligence",
+        "notion-research-documentation",
+        "notion-spec-to-implementation",
+        "openai-docs",
+        "playwright-interactive",
+        "render-deploy",
+        "screenshot",
+        "security-best-practices",
+        "security-ownership-map",
+        "security-threat-model",
+        "sentry",
+        "speech",
+        "transcribe",
+        "vercel-deploy",
+        "winui-app",
+        "yeet"
+      ]
+    },
+    {
+      "repo": "anthropics/skills",
+      "confidence": "REPO_LISTED",
+      "basis": "repo tree skills/ 列出同名目录；document skills 为 Proprietary",
+      "path": "skills/<id>",
+      "ids": [
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx",
+        "skill-creator"
+      ]
+    },
+    {
+      "repo": "matlab/simulink-agentic-toolkit",
+      "confidence": "INFERRED",
+      "basis": "MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks",
+      "path": "skills-catalog/<id>",
+      "ids": [
+        "matlab-create-live-script",
+        "matlab-debugging",
+        "matlab-install-products",
+        "matlab-list-products",
+        "matlab-review-code",
+        "matlab-testing",
+        "building-simulink-models",
+        "simulating-simulink-models",
+        "simulink-debug-commandline",
+        "simulink-interactions",
+        "simulink-profile-initialization",
+        "simulink-profiler-analyzer",
+        "simulink-solver-profiler-analyzer",
+        "specifying-mbd-algorithms",
+        "specifying-plant-models",
+        "testing-simulink-models",
+        "generate-requirement-drafts"
+      ]
+    },
+    {
+      "repo": "Yuan1z0825/nature-skills",
+      "confidence": "REPO_LISTED",
+      "basis": "本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）",
+      "path": "skills/<upstream>",
+      "ids": [
+        "academic-cite",
+        "academic-data",
+        "academic-figure",
+        "academic-polish",
+        "academic-ppt",
+        "academic-read",
+        "academic-response",
+        "academic-review",
+        "academic-search",
+        "academic-write",
+        "nature-downloader",
+        "nature-image2ppt",
+        "nature-literature-pipeline",
+        "nature-paper-card",
+        "nature-paper-trans",
+        "nature-paper-xray",
+        "nature-paper2word",
+        "nature-ref-verifier",
+        "nature-shared",
+        "nature-statistics"
+      ]
+    },
+    {
+      "repo": "jihe520/MathModelAgent",
+      "confidence": "INFERRED",
+      "basis": "4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录",
+      "path": "",
+      "ids": [
+        "1start-mathmodel",
+        "2analysis-modeling",
+        "3coding-visual",
+        "4drawio",
+        "5writing",
+        "6verity",
+        "math-modeling-algorithms",
+        "math-modeling-code-library",
+        "math-modeling-figures",
+        "math-modeling-prompt-templates",
+        "math-modeling-prompts",
+        "math-modeling-thinking",
+        "math-auto-max",
+        "paper-figure-mining"
+      ]
+    },
+    {
+      "repo": "iOfficeAI/OfficeCLI",
+      "confidence": "CITED",
+      "basis": "SKILL.md 正文引用 iOfficeAI/OfficeCLI",
+      "path": "",
+      "ids": [
+        "officecli",
+        "officecli-docx",
+        "officecli-pptx",
+        "officecli-xlsx",
+        "officecli-academic-paper",
+        "officecli-data-dashboard",
+        "officecli-financial-model",
+        "officecli-pitch-deck",
+        "officecli-word-form"
+      ]
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "confidence": "REPO_LISTED",
+      "basis": "本地 marketplace clone skills/* 同名",
+      "path": "skills/<id>",
+      "ids": [
+        "ponytail",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review"
+      ]
+    },
+    {
+      "repo": "obra/superpowers",
+      "confidence": "REPO_LISTED",
+      "basis": "本地 clone skills/*（using-skills、plan-execute 为本地改名）",
+      "path": "skills/<upstream>",
+      "ids": [
+        "using-skills",
+        "using-superpowers",
+        "plan-execute",
+        "writing-skills",
+        "systematic-debugging",
+        "test-driven-development",
+        "verification-before-completion",
+        "finishing-a-development-branch",
+        "using-git-worktrees",
+        "dispatching-parallel-agents",
+        "receiving-code-review",
+        "requesting-code-review",
+        "brainstorming",
+        "writing-plans",
+        "subagent-driven-development"
+      ]
+    },
+    {
+      "repo": "kepano/obsidian-skills",
+      "confidence": "REPO_LISTED",
+      "basis": "本地 clone skills/* 同名",
+      "path": "skills/<id>",
+      "ids": [
+        "defuddle",
+        "json-canvas",
+        "obsidian-bases",
+        "obsidian-cli",
+        "obsidian-markdown"
+      ]
+    },
+    {
+      "repo": "snarktank/ralph",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "本地 clone skills/prd",
+      "path": "skills/<id>",
+      "ids": [
+        "prd"
+      ]
+    },
+    {
+      "repo": "521xueweihan/GitHub520",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": ".claude/skill-sources.json",
+      "path": "",
+      "ids": [
+        "github-ip-finder"
+      ]
+    },
+    {
+      "repo": "Tencent/WeChatReading",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": ".skill-lock.json",
+      "path": "skills/<id>",
+      "ids": [
+        "weread-skills"
+      ]
+    },
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "confidence": "INFERRED",
+      "basis": "plugin-directory listing 同名插件",
+      "path": "plugins/<id>",
+      "ids": [
+        "code-review"
+      ]
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "confidence": "INFERRED",
+      "basis": "plugin-directory listing obsidian / obsidian-headless",
+      "path": "",
+      "ids": [
+        "obsidian",
+        "obsidian-headless"
+      ]
+    },
+    {
+      "repo": "Max-Null/dsh-genui",
+      "confidence": "REPO_LISTED",
+      "basis": "GitHub 页面 Max-Null/dsh-genui（搜索命中）",
+      "path": "",
+      "ids": [
+        "dsh-genui"
+      ]
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "confidence": "REPO_LISTED",
+      "basis": "plugin-directory 列出 Ruflo Ai Team <ruvnet/ruflo>",
+      "path": "",
+      "ids": [
+        "ruflo"
+      ]
+    },
+    {
+      "repo": "liustack/modlens",
+      "confidence": "INFERRED",
+      "basis": "npm @liustack/modlens，仓库名按 scope 推断",
+      "path": "",
+      "ids": [
+        "modlens"
+      ]
+    },
+    {
+      "repo": "MiniMaxAI/minimax-docx",
+      "confidence": "INFERRED",
+      "basis": "frontmatter metadata.author: MiniMaxAI；未找到公开仓库",
+      "path": "",
+      "ids": [
+        "minimax-docx"
+      ]
+    },
+    {
+      "repo": "titanwings/distilly",
+      "confidence": "CITED",
+      "basis": "SKILL.md 引用",
+      "path": "",
+      "ids": [
+        "distilly"
+      ]
+    },
+    {
+      "repo": "morluto/rea",
+      "confidence": "CITED",
+      "basis": "SKILL.md 引用",
+      "path": "",
+      "ids": [
+        "reverse-engineer-anything"
+      ]
+    },
+    {
+      "repo": "simonlin1212/a-stock-data",
+      "confidence": "CITED",
+      "basis": "SKILL.md 引用",
+      "path": "",
+      "ids": [
+        "a-stock-data"
+      ]
+    },
+    {
+      "repo": "microsoft/markitdown",
+      "confidence": "CITED",
+      "basis": "SKILL.md 引用",
+      "path": "",
+      "ids": [
+        "markitdown-skill"
+      ]
+    },
+    {
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "confidence": "CITED",
+      "basis": "SKILL.md 引用",
+      "path": "",
+      "ids": [
+        "karpathy-guidelines"
+      ]
+    },
+    {
+      "repo": "hugohe3/ppt-master",
+      "confidence": "CITED",
+      "basis": "SKILL.md 引用",
+      "path": "",
+      "ids": [
+        "ppt-master"
+      ]
+    },
+    {
+      "repo": "mishanefedov/skill-issue",
+      "confidence": "CITED",
+      "basis": "SKILL.md 引用",
+      "path": "",
+      "ids": [
+        "skill-issue"
+      ]
+    },
+    {
+      "repo": "MustaphaSteph/agent-bus",
+      "confidence": "CITED",
+      "basis": "SKILL.md 引用",
+      "path": "",
+      "ids": [
+        "agent-bus"
+      ]
+    },
+    {
+      "repo": "nocobase/nocobase",
+      "confidence": "INFERRED",
+      "basis": "skill 正文指向本地克隆的 nocobase",
+      "path": "",
+      "ids": [
+        "nocobase"
+      ]
+    },
+    {
+      "repo": "yaoapp/yao",
+      "confidence": "INFERRED",
+      "basis": "yao 低代码引擎上游，仓库名推断",
+      "path": "",
+      "ids": [
+        "yao-engine"
+      ]
+    },
+    {
+      "repo": "Molunerfinn/PicGo",
+      "confidence": "INFERRED",
+      "basis": "PicGo CLI 上游",
+      "path": "",
+      "ids": [
+        "picgo-upload"
+      ]
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "taste-skill"
+      ]
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "graphify"
+      ]
+    },
+    {
+      "repo": "blader/humanizer",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "humanizer"
+      ]
+    },
+    {
+      "repo": "heydamir/unslop",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "unslop"
+      ]
+    },
+    {
+      "repo": "kaomei/stickman-video-director",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "directing-stickman-videos"
+      ]
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "archify",
+        "archify-review",
+        "archify-tuning",
+        "simplify-codebase",
+        "test-value",
+        "archify-pr"
+      ]
+    },
+    {
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "ai-visibility",
+        "backlink-check",
+        "competitor-gap",
+        "content-brief",
+        "keyword-research",
+        "rank-tracking",
+        "seo-audit",
+        "seo-vs-ads"
+      ]
+    },
+    {
+      "repo": "mattpocock/skills",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "mp-code-review",
+        "mp-codebase-design",
+        "mp-diagnosing-bugs",
+        "mp-implement"
+      ]
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "confidence": "VERIFIED_LOCAL",
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "path": "skills/<upstream>",
+      "ids": [
+        "code-review-and-quality",
+        "debugging-and-error-recovery",
+        "documentation-and-adrs"
+      ]
+    }
+  ],
+  "marketplace": {
+    "browser-skill": {
+      "name": "Tencent WorkBuddy/CodeBuddy skill store",
+      "url": "https://codebuddy.ai",
+      "basis": "frontmatter 自述腾讯 WorkBuddy 开源；icon 托管在 codebuddy-platform COS"
+    },
+    "dingtalk-unified": {
+      "name": "Tencent CodeBuddy skill store",
+      "url": "https://codebuddy.ai",
+      "basis": "frontmatter icon 托管在 codebuddy-platform COS，version/visibility 字段与商铺一致"
+    },
+    "dev-expert__skillhub": {
+      "name": "SkillHub (skillhub.cn)",
+      "url": "https://www.skillhub.cn",
+      "basis": "目录后缀 __skillhub；frontmatter author=智慧&半岛 www.52yuer.cn, GPL-3.0"
+    },
+    "wps-office-suite__skillhub": {
+      "name": "SkillHub (skillhub.cn)",
+      "url": "https://www.skillhub.cn",
+      "basis": "目录后缀 __skillhub；skillhub.cn 有同名 skill 页"
+    },
+    "openviking": {
+      "name": "npm @openviking/cli",
+      "url": "https://www.npmjs.com/package/@openviking/cli",
+      "basis": "SKILL.md 自述 npm 包 @openviking/cli v0.4.14，未找到 GitHub 仓库"
+    }
+  },
+  "local": [
+    "_references",
+    "ai-kingdom",
+    "ai-workbench-entry",
+    "ai-collab-v2",
+    "four-node-handoff",
+    "project-conversation",
+    "skill-selection",
+    "skill-list-docx",
+    "source-command-menu",
+    "4-role-dev-pipeline",
+    "pre-work-alignment",
+    "design-and-plan",
+    "adaptive-dispatch",
+    "capability-dispatch",
+    "experience-capture",
+    "experience-retrieve",
+    "neat-freak",
+    "deep-reflect",
+    "proposal-discussion",
+    "decision-clarity",
+    "ascetic-breaker",
+    "filing-bug-reports",
+    "skill-comply",
+    "skill-optimizer",
+    "skill-router",
+    "skill-security-audit",
+    "workflow-guidance",
+    "user-speaking-style",
+    "special-language-weak",
+    "trae-learning-prompts",
+    "interrogative-learning",
+    "cangjie-skill",
+    "khazix-writer",
+    "hv-analysis",
+    "zhengxi-views",
+    "aihot",
+    "knap",
+    "dsh-plugin-install",
+    "ppt-fast-delivery",
+    "paper-spine",
+    "nature-proposal-writer",
+    "pdf-image-text-extractor",
+    "xiaoe-entitlement-query",
+    "ima-skills",
+    "ros-shoot-race-method",
+    "morph-ppt",
+    "morph-ppt-3d",
+    "find-skills",
+    "drawio"
+  ]
+}

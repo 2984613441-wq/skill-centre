@@ -1,0 +1,980 @@
+[
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "cavecrew",
+  "target": "cavecrew",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman",
+  "target": "caveman",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-compress",
+  "target": "caveman-compress",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-stats",
+  "target": "caveman-stats",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "megacave",
+  "target": "megacave",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "ultracave",
+  "target": "ultracave",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "cavecrew",
+  "target": "cavecrew-juliusbrussee",
+  "status": "renamed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman",
+  "target": "caveman-juliusbrussee",
+  "status": "renamed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-commit",
+  "target": "caveman-commit",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-compress",
+  "target": "caveman-compress-juliusbrussee",
+  "status": "renamed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-discover",
+  "target": "caveman-discover",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-evidence-review",
+  "target": "caveman-evidence-review",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-explore",
+  "target": "caveman-explore",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-help",
+  "target": "caveman-help",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-learn",
+  "target": "caveman-learn",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-manage",
+  "target": "caveman-manage",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-optimize",
+  "target": "caveman-optimize",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-review",
+  "target": "caveman-review",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-setup",
+  "target": "caveman-setup",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "caveman-stats",
+  "target": "caveman-stats-juliusbrussee",
+  "status": "renamed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "investigate-first",
+  "target": "investigate-first",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "lean-build",
+  "target": "lean-build",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "megacave",
+  "target": "megacave-juliusbrussee",
+  "status": "renamed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "migration",
+  "target": "migration",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "safe-refactor",
+  "target": "safe-refactor",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "surgical-patch",
+  "target": "surgical-patch",
+  "status": "installed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "ultracave",
+  "target": "ultracave-juliusbrussee",
+  "status": "renamed"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "skill": "verify-and-stop",
+  "target": "verify-and-stop",
+  "status": "installed"
+ },
+ {
+  "repo": "Imbad0202/academic-research-skills",
+  "skill": "academic-paper",
+  "target": "academic-paper",
+  "status": "installed"
+ },
+ {
+  "repo": "Imbad0202/academic-research-skills",
+  "skill": "academic-paper-reviewer",
+  "target": "academic-paper-reviewer",
+  "status": "installed"
+ },
+ {
+  "repo": "Imbad0202/academic-research-skills",
+  "skill": "academic-pipeline",
+  "target": "academic-pipeline",
+  "status": "installed"
+ },
+ {
+  "repo": "Imbad0202/academic-research-skills",
+  "skill": "deep-research",
+  "target": "deep-research",
+  "status": "installed"
+ },
+ {
+  "repo": "Imbad0202/academic-research-skills",
+  "skill": "sr-screener",
+  "target": "sr-screener",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand",
+  "target": "understand",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand-chat",
+  "target": "understand-chat",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand-dashboard",
+  "target": "understand-dashboard",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand-diff",
+  "target": "understand-diff",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand-domain",
+  "target": "understand-domain",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand-explain",
+  "target": "understand-explain",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand-figma",
+  "target": "understand-figma",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand-knowledge",
+  "target": "understand-knowledge",
+  "status": "installed"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "skill": "understand-onboard",
+  "target": "understand-onboard",
+  "status": "installed"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "release",
+  "target": "release",
+  "status": "installed"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-doctor",
+  "target": "ctx-doctor",
+  "status": "installed"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-stats",
+  "target": "ctx-stats",
+  "status": "installed"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-upgrade",
+  "target": "ctx-upgrade",
+  "status": "installed"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-doctor",
+  "target": "ctx-doctor-mksglu",
+  "status": "renamed"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-stats",
+  "target": "ctx-stats-mksglu",
+  "status": "renamed"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-upgrade",
+  "target": "ctx-upgrade-mksglu",
+  "status": "renamed"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-doctor",
+  "status": "collision",
+  "detail": "ctx-doctor-mksglu"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-stats",
+  "status": "collision",
+  "detail": "ctx-stats-mksglu"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-upgrade",
+  "status": "collision",
+  "detail": "ctx-upgrade-mksglu"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-doctor",
+  "status": "collision",
+  "detail": "ctx-doctor-mksglu"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-stats",
+  "status": "collision",
+  "detail": "ctx-stats-mksglu"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "skill": "ctx-upgrade",
+  "status": "collision",
+  "detail": "ctx-upgrade-mksglu"
+ },
+ {
+  "repo": "cookiy-ai/user-research-skill",
+  "skill": "user-research-skill",
+  "target": "user-research-skill",
+  "status": "installed"
+ },
+ {
+  "repo": "cookiy-ai/user-research-skill",
+  "skill": "user-research-cookiy",
+  "status": "skipped",
+  "detail": "frontmatter"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-alerts",
+  "target": "trader-alerts",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-analyst",
+  "target": "trader-analyst",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-broker",
+  "target": "trader-broker",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-budget",
+  "target": "trader-budget",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-entry",
+  "target": "trader-entry",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-exit",
+  "target": "trader-exit",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-news",
+  "target": "trader-news",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-pelosi",
+  "target": "trader-pelosi",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-risk",
+  "target": "trader-risk",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-scanner",
+  "target": "trader-scanner",
+  "status": "installed"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "skill": "trader-timemachine",
+  "target": "trader-timemachine",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "release-skills",
+  "target": "release-skills",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-article-illustrator",
+  "target": "baoyu-article-illustrator",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-comic",
+  "target": "baoyu-comic",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-compress-image",
+  "target": "baoyu-compress-image",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-cover-image",
+  "target": "baoyu-cover-image",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-danger-gemini-web",
+  "target": "baoyu-danger-gemini-web",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-danger-x-to-markdown",
+  "target": "baoyu-danger-x-to-markdown",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-diagram",
+  "target": "baoyu-diagram",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-electron-extract",
+  "target": "baoyu-electron-extract",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-format-markdown",
+  "target": "baoyu-format-markdown",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-image-gen",
+  "target": "baoyu-image-gen",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-infographic",
+  "target": "baoyu-infographic",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-markdown-to-html",
+  "target": "baoyu-markdown-to-html",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-podcast-summary",
+  "target": "baoyu-podcast-summary",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-post-to-wechat",
+  "target": "baoyu-post-to-wechat",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-post-to-weibo",
+  "target": "baoyu-post-to-weibo",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-post-to-x",
+  "target": "baoyu-post-to-x",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-slide-deck",
+  "target": "baoyu-slide-deck",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-translate",
+  "target": "baoyu-translate",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-url-to-markdown",
+  "target": "baoyu-url-to-markdown",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-wechat-summary",
+  "target": "baoyu-wechat-summary",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-xhs-images",
+  "target": "baoyu-xhs-images",
+  "status": "installed"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "skill": "baoyu-youtube-transcript",
+  "target": "baoyu-youtube-transcript",
+  "status": "installed"
+ },
+ {
+  "repo": "feichanggege/ecommerce-visual-copywriting-skill",
+  "skill": "ecommerce-visual-copywriting-skill",
+  "target": "ecommerce-visual-copywriting-skill",
+  "status": "installed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "banner-design",
+  "target": "banner-design",
+  "status": "installed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "brand",
+  "target": "brand",
+  "status": "installed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "design",
+  "target": "design",
+  "status": "installed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "design-system",
+  "target": "design-system",
+  "status": "installed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "slides",
+  "target": "slides",
+  "status": "installed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "ui-styling",
+  "target": "ui-styling",
+  "status": "installed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "ui-ux-pro-max",
+  "target": "ui-ux-pro-max",
+  "status": "installed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "banner-design",
+  "target": "banner-design-nextlevelbuilder",
+  "status": "renamed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "brand",
+  "target": "brand-nextlevelbuilder",
+  "status": "renamed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "design",
+  "target": "design-nextlevelbuilder",
+  "status": "renamed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "design-system",
+  "target": "design-system-nextlevelbuilder",
+  "status": "renamed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "slides",
+  "target": "slides-nextlevelbuilder",
+  "status": "renamed"
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "skill": "ui-styling",
+  "target": "ui-styling-nextlevelbuilder",
+  "status": "renamed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "captions-overlay",
+  "target": "captions-overlay",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "changelog-video",
+  "target": "changelog-video",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "cut-the-curve",
+  "target": "cut-the-curve",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "motion-doctrine",
+  "target": "motion-doctrine",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "oversized-cursor",
+  "target": "oversized-cursor",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "seam-craft",
+  "target": "seam-craft",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "captions-overlay",
+  "target": "captions-overlay-heygen-com",
+  "status": "renamed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "changelog-video",
+  "target": "changelog-video-heygen-com",
+  "status": "renamed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "cut-the-curve",
+  "target": "cut-the-curve-heygen-com",
+  "status": "renamed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "motion-doctrine",
+  "target": "motion-doctrine-heygen-com",
+  "status": "renamed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "oversized-cursor",
+  "target": "oversized-cursor-heygen-com",
+  "status": "renamed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "seam-craft",
+  "target": "seam-craft-heygen-com",
+  "status": "renamed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "canopy-part-title",
+  "target": "canopy-part-title",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "code-slice-hero",
+  "target": "code-slice-hero",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "cuboid-carousel",
+  "target": "cuboid-carousel",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "frost-sequence-camera-orbit",
+  "target": "frost-sequence-camera-orbit",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "glass-shard-title",
+  "target": "glass-shard-title",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "orbit-card",
+  "target": "orbit-card",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "wireframe-portal-title",
+  "target": "wireframe-portal-title",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "registry-pinned-command",
+  "status": "skipped",
+  "detail": "frontmatter"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "figma",
+  "target": "figma",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "hyperframes",
+  "target": "hyperframes",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "hyperframes-cli",
+  "target": "hyperframes-cli",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "hyperframes-registry",
+  "target": "hyperframes-registry",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "media-use",
+  "target": "media-use",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "remotion-to-hyperframes",
+  "target": "remotion-to-hyperframes",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "reverse-any-video",
+  "target": "reverse-any-video",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "slideshow",
+  "target": "slideshow",
+  "status": "installed"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "skill": "style-sampling",
+  "target": "style-sampling",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "executive-resume-writer",
+  "target": "executive-resume-writer",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "interview-prep-generator",
+  "target": "interview-prep-generator",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "job-description-analyzer",
+  "target": "job-description-analyzer",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "linkedin-profile-optimizer",
+  "target": "linkedin-profile-optimizer",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "offer-comparison-analyzer",
+  "target": "offer-comparison-analyzer",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "portfolio-case-study-writer",
+  "target": "portfolio-case-study-writer",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "reference-list-builder",
+  "target": "reference-list-builder",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "academic-cv-builder",
+  "target": "academic-cv-builder",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "application-form-filler",
+  "target": "application-form-filler",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "career-changer-translator",
+  "target": "career-changer-translator",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "cold-email-writer",
+  "target": "cold-email-writer",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "cover-letter-generator",
+  "target": "cover-letter-generator",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "creative-portfolio-resume",
+  "target": "creative-portfolio-resume",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "executive-resume-writer",
+  "target": "executive-resume-writer-paramchoudhary",
+  "status": "renamed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "interview-prep-generator",
+  "target": "interview-prep-generator-paramchoudhary",
+  "status": "renamed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "job-description-analyzer",
+  "target": "job-description-analyzer-paramchoudhary",
+  "status": "renamed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "linkedin-profile-optimizer",
+  "target": "linkedin-profile-optimizer-paramchoudhary",
+  "status": "renamed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "offer-comparison-analyzer",
+  "target": "offer-comparison-analyzer-paramchoudhary",
+  "status": "renamed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "portfolio-case-study-writer",
+  "target": "portfolio-case-study-writer-paramchoudhary",
+  "status": "renamed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "reference-list-builder",
+  "target": "reference-list-builder-paramchoudhary",
+  "status": "renamed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "resume-ats-optimizer",
+  "target": "resume-ats-optimizer",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "resume-bullet-writer",
+  "target": "resume-bullet-writer",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "resume-formatter",
+  "target": "resume-formatter",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "resume-quantifier",
+  "target": "resume-quantifier",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "resume-section-builder",
+  "target": "resume-section-builder",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "resume-tailor",
+  "target": "resume-tailor",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "resume-version-manager",
+  "target": "resume-version-manager",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "salary-negotiation-prep",
+  "target": "salary-negotiation-prep",
+  "status": "installed"
+ },
+ {
+  "repo": "Paramchoudhary/ResumeSkills",
+  "skill": "tech-resume-optimizer",
+  "target": "tech-resume-optimizer",
+  "status": "installed"
+ }
+]

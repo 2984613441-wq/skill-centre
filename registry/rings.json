@@ -1,0 +1,655 @@
+{
+ "ai-collab-v2": [
+  "R0"
+ ],
+ "ai-kingdom": [
+  "R0"
+ ],
+ "four-node-handoff": [
+  "R0"
+ ],
+ "project-conversation": [
+  "R0"
+ ],
+ "skill-selection": [
+  "R0"
+ ],
+ "ai-workbench-entry": [
+  "R0"
+ ],
+ "source-command-menu": [
+  "R0"
+ ],
+ "4-role-dev-pipeline": [
+  "R0"
+ ],
+ "pre-work-alignment": [
+  "R0"
+ ],
+ "design-and-plan": [
+  "R0"
+ ],
+ "adaptive-dispatch": [
+  "R0"
+ ],
+ "capability-dispatch": [
+  "R0"
+ ],
+ "experience-capture": [
+  "R0"
+ ],
+ "experience-retrieve": [
+  "R0"
+ ],
+ "neat-freak": [
+  "R0"
+ ],
+ "deep-reflect": [
+  "R0"
+ ],
+ "proposal-discussion": [
+  "R0"
+ ],
+ "decision-clarity": [
+  "R0"
+ ],
+ "ascetic-breaker": [
+  "R0"
+ ],
+ "skill-comply": [
+  "R0",
+  "R10"
+ ],
+ "skill-optimizer": [
+  "R0"
+ ],
+ "skill-router": [
+  "R0"
+ ],
+ "skill-security-audit": [
+  "R0"
+ ],
+ "workflow-guidance": [
+  "R0"
+ ],
+ "skill-list-docx": [
+  "R0"
+ ],
+ "filing-bug-reports": [
+  "R0"
+ ],
+ "using-skills": [
+  "R0"
+ ],
+ "using-superpowers": [
+  "R0"
+ ],
+ "writing-skills": [
+  "R0"
+ ],
+ "skill-creator": [
+  "R0"
+ ],
+ "skill-issue": [
+  "R0"
+ ],
+ "find-skills": [
+  "R0"
+ ],
+ "define-goal": [
+  "R0"
+ ],
+ "plan-execute": [
+  "R1"
+ ],
+ "test-driven-development": [
+  "R1"
+ ],
+ "systematic-debugging": [
+  "R1"
+ ],
+ "code-review": [
+  "R1"
+ ],
+ "verification-before-completion": [
+  "R1"
+ ],
+ "finishing-a-development-branch": [
+  "R1"
+ ],
+ "using-git-worktrees": [
+  "R1"
+ ],
+ "dispatching-parallel-agents": [
+  "R1"
+ ],
+ "ponytail": [
+  "R1"
+ ],
+ "ponytail-review": [
+  "R1"
+ ],
+ "ponytail-debt": [
+  "R1"
+ ],
+ "ponytail-audit": [
+  "R1"
+ ],
+ "ponytail-gain": [
+  "R1"
+ ],
+ "ponytail-help": [
+  "R1"
+ ],
+ "karpathy-guidelines": [
+  "R1"
+ ],
+ "cli-creator": [
+  "R1"
+ ],
+ "aspnet-core": [
+  "R1"
+ ],
+ "winui-app": [
+  "R1"
+ ],
+ "chatgpt-apps": [
+  "R1"
+ ],
+ "jupyter-notebook": [
+  "R1"
+ ],
+ "gh-address-comments": [
+  "R1"
+ ],
+ "gh-fix-ci": [
+  "R1"
+ ],
+ "yeet": [
+  "R1"
+ ],
+ "security-best-practices": [
+  "R1"
+ ],
+ "security-threat-model": [
+  "R1"
+ ],
+ "security-ownership-map": [
+  "R1"
+ ],
+ "migrate-to-codex": [
+  "R1"
+ ],
+ "playwright-interactive": [
+  "R1"
+ ],
+ "screenshot": [
+  "R1",
+  "R13"
+ ],
+ "sentry": [
+  "R1"
+ ],
+ "cloudflare-deploy": [
+  "R1"
+ ],
+ "netlify-deploy": [
+  "R1"
+ ],
+ "render-deploy": [
+  "R1"
+ ],
+ "vercel-deploy": [
+  "R1"
+ ],
+ "ros-shoot-race-method": [
+  "R1",
+  "R14"
+ ],
+ "reverse-engineer-anything": [
+  "R1"
+ ],
+ "dev-expert__skillhub": [
+  "R1"
+ ],
+ "mp-code-review": [
+  "R1"
+ ],
+ "mp-codebase-design": [
+  "R1"
+ ],
+ "mp-diagnosing-bugs": [
+  "R1"
+ ],
+ "mp-implement": [
+  "R1"
+ ],
+ "code-review-and-quality": [
+  "R1"
+ ],
+ "debugging-and-error-recovery": [
+  "R1"
+ ],
+ "documentation-and-adrs": [
+  "R1"
+ ],
+ "simplify-codebase": [
+  "R1"
+ ],
+ "test-value": [
+  "R1"
+ ],
+ "academic-search": [
+  "R2"
+ ],
+ "academic-cite": [
+  "R2"
+ ],
+ "academic-read": [
+  "R2"
+ ],
+ "academic-write": [
+  "R2"
+ ],
+ "academic-polish": [
+  "R2"
+ ],
+ "academic-figure": [
+  "R2"
+ ],
+ "academic-review": [
+  "R2"
+ ],
+ "academic-response": [
+  "R2"
+ ],
+ "academic-data": [
+  "R2"
+ ],
+ "academic-ppt": [
+  "R2"
+ ],
+ "nature-downloader": [
+  "R2"
+ ],
+ "nature-ref-verifier": [
+  "R2"
+ ],
+ "nature-paper-xray": [
+  "R2"
+ ],
+ "nature-paper-card": [
+  "R2"
+ ],
+ "nature-paper-trans": [
+  "R2"
+ ],
+ "nature-literature-pipeline": [
+  "R2"
+ ],
+ "nature-statistics": [
+  "R2"
+ ],
+ "nature-paper2word": [
+  "R2"
+ ],
+ "nature-image2ppt": [
+  "R2"
+ ],
+ "nature-shared": [
+  "R2"
+ ],
+ "nature-proposal-writer": [
+  "R2"
+ ],
+ "paper-spine": [
+  "R2"
+ ],
+ "1start-mathmodel": [
+  "R3"
+ ],
+ "2analysis-modeling": [
+  "R3"
+ ],
+ "3coding-visual": [
+  "R3"
+ ],
+ "4drawio": [
+  "R3"
+ ],
+ "5writing": [
+  "R3"
+ ],
+ "6verity": [
+  "R3"
+ ],
+ "math-modeling-algorithms": [
+  "R3"
+ ],
+ "math-modeling-code-library": [
+  "R3"
+ ],
+ "math-modeling-figures": [
+  "R3",
+  "R8"
+ ],
+ "math-modeling-prompt-templates": [
+  "R3"
+ ],
+ "math-modeling-prompts": [
+  "R3"
+ ],
+ "math-modeling-thinking": [
+  "R3"
+ ],
+ "math-auto-max": [
+  "R3"
+ ],
+ "paper-figure-mining": [
+  "R3"
+ ],
+ "docx": [
+  "R4"
+ ],
+ "xlsx": [
+  "R4",
+  "R8"
+ ],
+ "pptx": [
+  "R4"
+ ],
+ "pdf": [
+  "R4"
+ ],
+ "officecli": [
+  "R4"
+ ],
+ "officecli-docx": [
+  "R4"
+ ],
+ "officecli-xlsx": [
+  "R4"
+ ],
+ "officecli-pptx": [
+  "R4"
+ ],
+ "officecli-academic-paper": [
+  "R4"
+ ],
+ "officecli-data-dashboard": [
+  "R4",
+  "R8"
+ ],
+ "officecli-financial-model": [
+  "R4",
+  "R9"
+ ],
+ "officecli-pitch-deck": [
+  "R4"
+ ],
+ "officecli-word-form": [
+  "R4"
+ ],
+ "minimax-docx": [
+  "R4"
+ ],
+ "ppt-master": [
+  "R4"
+ ],
+ "ppt-fast-delivery": [
+  "R4"
+ ],
+ "morph-ppt": [
+  "R4",
+  "R15"
+ ],
+ "morph-ppt-3d": [
+  "R4",
+  "R15"
+ ],
+ "markitdown-skill": [
+  "R4"
+ ],
+ "pdf-image-text-extractor": [
+  "R4"
+ ],
+ "knap": [
+  "R4",
+  "R6"
+ ],
+ "drawio": [
+  "R4",
+  "R13"
+ ],
+ "matlab-debugging": [
+  "R5"
+ ],
+ "matlab-review-code": [
+  "R5"
+ ],
+ "matlab-testing": [
+  "R5"
+ ],
+ "matlab-create-live-script": [
+  "R5"
+ ],
+ "matlab-install-products": [
+  "R5"
+ ],
+ "matlab-list-products": [
+  "R5"
+ ],
+ "building-simulink-models": [
+  "R5"
+ ],
+ "simulating-simulink-models": [
+  "R5"
+ ],
+ "simulink-debug-commandline": [
+  "R5"
+ ],
+ "simulink-interactions": [
+  "R5",
+  "R14"
+ ],
+ "simulink-profile-initialization": [
+  "R5"
+ ],
+ "simulink-profiler-analyzer": [
+  "R5"
+ ],
+ "simulink-solver-profiler-analyzer": [
+  "R5"
+ ],
+ "testing-simulink-models": [
+  "R5"
+ ],
+ "specifying-mbd-algorithms": [
+  "R5"
+ ],
+ "specifying-plant-models": [
+  "R5"
+ ],
+ "generate-requirement-drafts": [
+  "R5"
+ ],
+ "obsidian": [
+  "R6"
+ ],
+ "obsidian-cli": [
+  "R6"
+ ],
+ "obsidian-bases": [
+  "R6"
+ ],
+ "obsidian-markdown": [
+  "R6"
+ ],
+ "obsidian-headless": [
+  "R6"
+ ],
+ "json-canvas": [
+  "R6"
+ ],
+ "defuddle": [
+  "R6"
+ ],
+ "weread-skills": [
+  "R6"
+ ],
+ "aihot": [
+  "R6",
+  "R10"
+ ],
+ "github-ip-finder": [
+  "R6"
+ ],
+ "graphify": [
+  "R6"
+ ],
+ "dsh-genui": [
+  "R7",
+  "R13"
+ ],
+ "dsh-plugin-install": [
+  "R7"
+ ],
+ "ruflo": [
+  "R7"
+ ],
+ "agent-bus": [
+  "R7"
+ ],
+ "browser-skill": [
+  "R7"
+ ],
+ "dingtalk-unified": [
+  "R7"
+ ],
+ "openviking": [
+  "R7"
+ ],
+ "yao-engine": [
+  "R7"
+ ],
+ "nocobase": [
+  "R7"
+ ],
+ "modlens": [
+  "R7",
+  "R15"
+ ],
+ "distilly": [
+  "R7"
+ ],
+ "xiaoe-entitlement-query": [
+  "R7",
+  "R11"
+ ],
+ "ima-skills": [
+  "R7"
+ ],
+ "openai-docs": [
+  "R7",
+  "R19"
+ ],
+ "a-stock-data": [
+  "R9"
+ ],
+ "zhengxi-views": [
+  "R9"
+ ],
+ "khazix-writer": [
+  "R10"
+ ],
+ "hv-analysis": [
+  "R10"
+ ],
+ "humanizer": [
+  "R10"
+ ],
+ "ai-visibility": [
+  "R10"
+ ],
+ "backlink-check": [
+  "R10"
+ ],
+ "competitor-gap": [
+  "R10"
+ ],
+ "content-brief": [
+  "R10"
+ ],
+ "keyword-research": [
+  "R10"
+ ],
+ "rank-tracking": [
+  "R10"
+ ],
+ "seo-audit": [
+  "R10"
+ ],
+ "seo-vs-ads": [
+  "R10"
+ ],
+ "trae-learning-prompts": [
+  "R12"
+ ],
+ "interrogative-learning": [
+  "R12"
+ ],
+ "special-language-weak": [
+  "R12"
+ ],
+ "cangjie-skill": [
+  "R12"
+ ],
+ "taste-skill": [
+  "R13"
+ ],
+ "unslop": [
+  "R13"
+ ],
+ "archify": [
+  "R13"
+ ],
+ "archify-review": [
+  "R13"
+ ],
+ "archify-tuning": [
+  "R13"
+ ],
+ "archify-pr": [
+  "R13"
+ ],
+ "speech": [
+  "R15"
+ ],
+ "transcribe": [
+  "R15"
+ ],
+ "directing-stickman-videos": [
+  "R15"
+ ],
+ "user-speaking-style": [
+  "R18"
+ ],
+ "prd": [
+  "R19"
+ ],
+ "linear": [
+  "R19"
+ ],
+ "notion-knowledge-capture": [
+  "R19"
+ ],
+ "notion-meeting-intelligence": [
+  "R19"
+ ],
+ "notion-research-documentation": [
+  "R19"
+ ],
+ "notion-spec-to-implementation": [
+  "R19"
+ ]
+}

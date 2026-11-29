@@ -1,0 +1,802 @@
+{
+  "generated": "2026-11-29",
+  "count": 42,
+  "sources": {
+    "521xueweihan/GitHub520": {
+      "repo": "521xueweihan/GitHub520",
+      "url": "https://github.com/521xueweihan/GitHub520",
+      "license": null,
+      "license_basis": "clone has no LICENSE",
+      "commit": "898a0a160afe",
+      "local_clone": "C:\\Users\\29845\\.claude\\skill-cache\\github520",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": ".claude/skill-sources.json",
+      "skills": [
+        "github-ip-finder"
+      ]
+    },
+    "DietrichGebert/ponytail": {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "license": "MIT",
+      "license_basis": "marketplace clone LICENSE",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "REPO_LISTED"
+      ],
+      "basis": "本地 marketplace clone skills/* 同名",
+      "skills": [
+        "ponytail",
+        "ponytail-audit",
+        "ponytail-debt",
+        "ponytail-gain",
+        "ponytail-help",
+        "ponytail-review"
+      ]
+    },
+    "Graphify-Labs/graphify": {
+      "repo": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "license": "Apache-2.0",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "graphify"
+      ]
+    },
+    "Leonxlnx/taste-skill": {
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "taste-skill"
+      ]
+    },
+    "Max-Null/dsh-genui": {
+      "repo": "Max-Null/dsh-genui",
+      "url": "https://github.com/Max-Null/dsh-genui",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "REPO_LISTED"
+      ],
+      "basis": "GitHub 页面 Max-Null/dsh-genui（搜索命中）",
+      "skills": [
+        "dsh-genui"
+      ]
+    },
+    "MiniMaxAI/minimax-docx": {
+      "repo": "MiniMaxAI/minimax-docx",
+      "url": "https://github.com/MiniMaxAI/minimax-docx",
+      "license": "MIT",
+      "license_basis": "skill frontmatter license: MIT",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "frontmatter metadata.author: MiniMaxAI；未找到公开仓库",
+      "skills": [
+        "minimax-docx"
+      ]
+    },
+    "Molunerfinn/PicGo": {
+      "repo": "Molunerfinn/PicGo",
+      "url": "https://github.com/Molunerfinn/PicGo",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "PicGo CLI 上游",
+      "skills": [
+        "picgo-upload"
+      ]
+    },
+    "MustaphaSteph/agent-bus": {
+      "repo": "MustaphaSteph/agent-bus",
+      "url": "https://github.com/MustaphaSteph/agent-bus",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 引用",
+      "skills": [
+        "agent-bus"
+      ]
+    },
+    "Ryze-AI-Adgent/open-seo-mcp-skills": {
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "ai-visibility",
+        "backlink-check",
+        "competitor-gap",
+        "content-brief",
+        "keyword-research",
+        "rank-tracking",
+        "seo-audit",
+        "seo-vs-ads"
+      ]
+    },
+    "SkillHub (skillhub.cn)": {
+      "repo": null,
+      "url": "https://www.skillhub.cn",
+      "license": "GPL-3.0-or-later",
+      "license_basis": null,
+      "commit": "",
+      "local_clone": "",
+      "kind": "marketplace",
+      "confidence": [
+        "MARKETPLACE"
+      ],
+      "basis": "目录后缀 __skillhub；skillhub.cn 有同名 skill 页",
+      "skills": [
+        "dev-expert__skillhub",
+        "wps-office-suite__skillhub"
+      ]
+    },
+    "Tencent CodeBuddy skill store": {
+      "repo": null,
+      "url": "https://codebuddy.ai",
+      "license": null,
+      "license_basis": null,
+      "commit": "",
+      "local_clone": "",
+      "kind": "marketplace",
+      "confidence": [
+        "MARKETPLACE"
+      ],
+      "basis": "frontmatter icon 托管在 codebuddy-platform COS，version/visibility 字段与商铺一致",
+      "skills": [
+        "dingtalk-unified"
+      ]
+    },
+    "Tencent WorkBuddy/CodeBuddy skill store": {
+      "repo": null,
+      "url": "https://codebuddy.ai",
+      "license": null,
+      "license_basis": null,
+      "commit": "",
+      "local_clone": "",
+      "kind": "marketplace",
+      "confidence": [
+        "MARKETPLACE"
+      ],
+      "basis": "frontmatter 自述腾讯 WorkBuddy 开源；icon 托管在 codebuddy-platform COS",
+      "skills": [
+        "browser-skill"
+      ]
+    },
+    "Tencent/WeChatReading": {
+      "repo": "Tencent/WeChatReading",
+      "url": "https://github.com/Tencent/WeChatReading",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": ".skill-lock.json",
+      "skills": [
+        "weread-skills"
+      ]
+    },
+    "Yuan1z0825/nature-skills": {
+      "repo": "Yuan1z0825/nature-skills",
+      "url": "https://github.com/Yuan1z0825/nature-skills",
+      "license": "MIT",
+      "license_basis": "local clone LICENSE",
+      "commit": "6f1a94459fc5",
+      "local_clone": "C:\\Users\\29845\\.claude\\skill-cache\\yuan-nature",
+      "kind": "github",
+      "confidence": [
+        "REPO_LISTED"
+      ],
+      "basis": "本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）",
+      "skills": [
+        "academic-cite",
+        "academic-data",
+        "academic-figure",
+        "academic-polish",
+        "academic-ppt",
+        "academic-read",
+        "academic-response",
+        "academic-review",
+        "academic-search",
+        "academic-write",
+        "nature-downloader",
+        "nature-image2ppt",
+        "nature-literature-pipeline",
+        "nature-paper-card",
+        "nature-paper-trans",
+        "nature-paper-xray",
+        "nature-paper2word",
+        "nature-ref-verifier",
+        "nature-shared",
+        "nature-statistics"
+      ]
+    },
+    "addyosmani/agent-skills": {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "code-review-and-quality",
+        "debugging-and-error-recovery",
+        "documentation-and-adrs"
+      ]
+    },
+    "anthropics/claude-plugins-official": {
+      "repo": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "license": "Apache-2.0",
+      "license_basis": "marketplace clone LICENSE",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "plugin-directory listing 同名插件",
+      "skills": [
+        "code-review"
+      ]
+    },
+    "anthropics/skills": {
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "license": "mixed: document skills Proprietary; rest Apache-2.0",
+      "license_basis": "skill frontmatter + repo",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "REPO_LISTED"
+      ],
+      "basis": "repo tree skills/ 列出同名目录；document skills 为 Proprietary",
+      "skills": [
+        "docx",
+        "pdf",
+        "pptx",
+        "skill-creator",
+        "xlsx"
+      ]
+    },
+    "blader/humanizer": {
+      "repo": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "humanizer"
+      ]
+    },
+    "heydamir/unslop": {
+      "repo": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "license": "CC-BY-4.0",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "unslop"
+      ]
+    },
+    "hugohe3/ppt-master": {
+      "repo": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 引用",
+      "skills": [
+        "ppt-master"
+      ]
+    },
+    "iOfficeAI/OfficeCLI": {
+      "repo": "iOfficeAI/OfficeCLI",
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 正文引用 iOfficeAI/OfficeCLI",
+      "skills": [
+        "officecli",
+        "officecli-academic-paper",
+        "officecli-data-dashboard",
+        "officecli-docx",
+        "officecli-financial-model",
+        "officecli-pitch-deck",
+        "officecli-pptx",
+        "officecli-word-form",
+        "officecli-xlsx"
+      ]
+    },
+    "jihe520/MathModelAgent": {
+      "repo": "jihe520/MathModelAgent",
+      "url": "https://github.com/jihe520/MathModelAgent",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录",
+      "skills": [
+        "1start-mathmodel",
+        "2analysis-modeling",
+        "3coding-visual",
+        "4drawio",
+        "5writing",
+        "6verity",
+        "math-auto-max",
+        "math-modeling-algorithms",
+        "math-modeling-code-library",
+        "math-modeling-figures",
+        "math-modeling-prompt-templates",
+        "math-modeling-prompts",
+        "math-modeling-thinking",
+        "paper-figure-mining"
+      ]
+    },
+    "kaomei/stickman-video-director": {
+      "repo": "kaomei/stickman-video-director",
+      "url": "https://github.com/kaomei/stickman-video-director",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "directing-stickman-videos"
+      ]
+    },
+    "kepano/obsidian-skills": {
+      "repo": "kepano/obsidian-skills",
+      "url": "https://github.com/kepano/obsidian-skills",
+      "license": "MIT",
+      "license_basis": "local clone LICENSE",
+      "commit": "c4728b3e751e",
+      "local_clone": "C:\\Users\\29845\\.claude\\skill-cache\\kepano-obsidian",
+      "kind": "github",
+      "confidence": [
+        "REPO_LISTED"
+      ],
+      "basis": "本地 clone skills/* 同名",
+      "skills": [
+        "defuddle",
+        "json-canvas",
+        "obsidian-bases",
+        "obsidian-cli",
+        "obsidian-markdown"
+      ]
+    },
+    "liustack/modlens": {
+      "repo": "liustack/modlens",
+      "url": "https://github.com/liustack/modlens",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "npm @liustack/modlens，仓库名按 scope 推断",
+      "skills": [
+        "modlens"
+      ]
+    },
+    "matlab/simulink-agentic-toolkit": {
+      "repo": "matlab/simulink-agentic-toolkit",
+      "url": "https://github.com/matlab/simulink-agentic-toolkit",
+      "license": "MathWorks BSD-3-Clause",
+      "license_basis": "skill frontmatter",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks",
+      "skills": [
+        "building-simulink-models",
+        "generate-requirement-drafts",
+        "matlab-create-live-script",
+        "matlab-debugging",
+        "matlab-install-products",
+        "matlab-list-products",
+        "matlab-review-code",
+        "matlab-testing",
+        "simulating-simulink-models",
+        "simulink-debug-commandline",
+        "simulink-interactions",
+        "simulink-profile-initialization",
+        "simulink-profiler-analyzer",
+        "simulink-solver-profiler-analyzer",
+        "specifying-mbd-algorithms",
+        "specifying-plant-models",
+        "testing-simulink-models"
+      ]
+    },
+    "mattpocock/skills": {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "license": "MIT",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "mp-code-review",
+        "mp-codebase-design",
+        "mp-diagnosing-bugs",
+        "mp-implement"
+      ]
+    },
+    "microsoft/markitdown": {
+      "repo": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "license": "MIT",
+      "license_basis": "SKILL.md citation + upstream",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 引用",
+      "skills": [
+        "markitdown-skill"
+      ]
+    },
+    "mishanefedov/skill-issue": {
+      "repo": "mishanefedov/skill-issue",
+      "url": "https://github.com/mishanefedov/skill-issue",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 引用",
+      "skills": [
+        "skill-issue"
+      ]
+    },
+    "morluto/rea": {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 引用",
+      "skills": [
+        "reverse-engineer-anything"
+      ]
+    },
+    "multica-ai/andrej-karpathy-skills": {
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 引用",
+      "skills": [
+        "karpathy-guidelines"
+      ]
+    },
+    "nocobase/nocobase": {
+      "repo": "nocobase/nocobase",
+      "url": "https://github.com/nocobase/nocobase",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "skill 正文指向本地克隆的 nocobase",
+      "skills": [
+        "nocobase"
+      ]
+    },
+    "npm @openviking/cli": {
+      "repo": null,
+      "url": "https://www.npmjs.com/package/@openviking/cli",
+      "license": null,
+      "license_basis": null,
+      "commit": "",
+      "local_clone": "",
+      "kind": "marketplace",
+      "confidence": [
+        "MARKETPLACE"
+      ],
+      "basis": "SKILL.md 自述 npm 包 @openviking/cli v0.4.14，未找到 GitHub 仓库",
+      "skills": [
+        "openviking"
+      ]
+    },
+    "obra/superpowers": {
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "license_basis": "local clone LICENSE",
+      "commit": "6fd450765978",
+      "local_clone": "C:\\Users\\29845\\.claude\\skill-cache\\obra-superpowers",
+      "kind": "github",
+      "confidence": [
+        "REPO_LISTED"
+      ],
+      "basis": "本地 clone skills/*（using-skills、plan-execute 为本地改名）",
+      "skills": [
+        "dispatching-parallel-agents",
+        "finishing-a-development-branch",
+        "plan-execute",
+        "systematic-debugging",
+        "test-driven-development",
+        "using-git-worktrees",
+        "using-skills",
+        "using-superpowers",
+        "verification-before-completion",
+        "writing-skills"
+      ]
+    },
+    "obsidianmd/obsidian-skills": {
+      "repo": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "plugin-directory listing obsidian / obsidian-headless",
+      "skills": [
+        "obsidian",
+        "obsidian-headless"
+      ]
+    },
+    "openai/skills": {
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "REPO_LISTED"
+      ],
+      "basis": "repo tree skills/.curated 列出同名目录",
+      "skills": [
+        "aspnet-core",
+        "chatgpt-apps",
+        "cli-creator",
+        "cloudflare-deploy",
+        "define-goal",
+        "gh-address-comments",
+        "gh-fix-ci",
+        "jupyter-notebook",
+        "linear",
+        "migrate-to-codex",
+        "netlify-deploy",
+        "notion-knowledge-capture",
+        "notion-meeting-intelligence",
+        "notion-research-documentation",
+        "notion-spec-to-implementation",
+        "openai-docs",
+        "playwright-interactive",
+        "render-deploy",
+        "screenshot",
+        "security-best-practices",
+        "security-ownership-map",
+        "security-threat-model",
+        "sentry",
+        "speech",
+        "transcribe",
+        "vercel-deploy",
+        "winui-app",
+        "yeet"
+      ]
+    },
+    "ruvnet/ruflo": {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "REPO_LISTED"
+      ],
+      "basis": "plugin-directory 列出 Ruflo Ai Team <ruvnet/ruflo>",
+      "skills": [
+        "ruflo"
+      ]
+    },
+    "simonlin1212/a-stock-data": {
+      "repo": "simonlin1212/a-stock-data",
+      "url": "https://github.com/simonlin1212/a-stock-data",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 引用",
+      "skills": [
+        "a-stock-data"
+      ]
+    },
+    "snarktank/ralph": {
+      "repo": "snarktank/ralph",
+      "url": "https://github.com/snarktank/ralph",
+      "license": "MIT",
+      "license_basis": "local clone LICENSE",
+      "commit": "6c53cb0b831e",
+      "local_clone": "C:\\Users\\29845\\.claude\\skill-cache\\snarktank-ralph",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "本地 clone skills/prd",
+      "skills": [
+        "prd"
+      ]
+    },
+    "titanwings/distilly": {
+      "repo": "titanwings/distilly",
+      "url": "https://github.com/titanwings/distilly",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "CITED"
+      ],
+      "basis": "SKILL.md 引用",
+      "skills": [
+        "distilly"
+      ]
+    },
+    "tt-a1i/archify": {
+      "repo": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "license": "Apache-2.0",
+      "license_basis": "GitHub API snapshot 2026-11-30",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "VERIFIED_LOCAL"
+      ],
+      "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
+      "skills": [
+        "archify",
+        "archify-pr",
+        "archify-review",
+        "archify-tuning",
+        "simplify-codebase",
+        "test-value"
+      ]
+    },
+    "yaoapp/yao": {
+      "repo": "yaoapp/yao",
+      "url": "https://github.com/yaoapp/yao",
+      "license": "UNVERIFIED",
+      "license_basis": "not read",
+      "commit": "",
+      "local_clone": "",
+      "kind": "github",
+      "confidence": [
+        "INFERRED"
+      ],
+      "basis": "yao 低代码引擎上游，仓库名推断",
+      "skills": [
+        "yao-engine"
+      ]
+    }
+  }
+}

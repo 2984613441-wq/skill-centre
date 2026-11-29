@@ -1,0 +1,30 @@
+{
+  "updated": "2026-11-29",
+  "rule": "stars < 1000 的仓库不进入候选库；保留在此作为审计记录，不推荐安装。",
+  "rejected": [
+    {"repo": "SkillMedev/data-analyst-toolkit", "stars": 0, "ring": "R8", "reason": "stars<1000；数据圈暂无高星专用包"},
+    {"repo": "SkillMedev/devops-platform-engineer", "stars": 0, "ring": "R1", "reason": "stars<1000"},
+    {"repo": "ssurmic/claude-investment-skills", "stars": 3, "ring": "R9", "reason": "stars<1000；金融改用 day-trader/claude-trading"},
+    {"repo": "marcosmodly/marketing-skill", "stars": 151, "ring": "R10", "reason": "stars<1000；改用 coreyhaines31 + claude-seo"},
+    {"repo": "arturseo-geo/content-creation-skill", "stars": 7, "ring": "R10", "reason": "stars<1000"},
+    {"repo": "ai-project-official/shopchief-commerce-skills", "stars": 0, "ring": "R11", "reason": "stars<1000；改用 nexscope/feichanggege"},
+    {"repo": "JG236/claude-education-skills", "stars": 0, "ring": "R12", "reason": "stars<1000；改用 education-agent-skills(1k★)"},
+    {"repo": "claudius-ars/embedded-agent-skills", "stars": 22, "ring": "R14", "reason": "stars<1000；硬件圈暂无高星候选"},
+    {"repo": "aiopshwang/ship-mobile-app", "stars": 8, "ring": "R15", "reason": "stars<1000"},
+    {"repo": "RobLe3/cc-blender-skill", "stars": 198, "ring": "R15", "reason": "stars<1000"},
+    {"repo": "ace-step/ace-step-skills", "stars": 106, "ring": "R15", "reason": "stars<1000"},
+    {"repo": "Lionad-Morotar/translating-project", "stars": 0, "ring": "R4", "reason": "stars<1000"},
+    {"repo": "spontaneousai/job-hunt-copilot", "stars": 280, "ring": "R18", "reason": "stars<1000；改用 ResumeSkills(3.4k★)"},
+    {"repo": "tuanductran/hr-skills", "stars": 93, "ring": "R18", "reason": "stars<1000"},
+    {"repo": "daffy0208/ai-dev-standards", "stars": 39, "ring": "R13", "reason": "stars<1000"},
+    {"repo": "JuneYaooo/awesome-medical-ai-skills", "stars": 24, "ring": "R17", "reason": "stars<1000；改用 aipoch(2.1k★)"},
+    {"repo": "quisip00h/design-system-skills", "stars": 0, "ring": "R13", "reason": "stars<1000"},
+    {"repo": "kdykes/second-brain-builder", "stars": 0, "ring": "R6", "reason": "stars<1000；改用 claude-obsidian/graphify"},
+    {"repo": "code-katz/claude-roadmap-skill", "stars": 0, "ring": "R19", "reason": "stars<1000"},
+    {"repo": "evolsb/claude-legal-skill", "stars": 522, "ring": "R16", "reason": "stars<1000；改用 ai-legal-claude(1.9k★)"},
+    {"repo": "claude-office-skills/skills", "stars": 599, "ring": "R4", "reason": "stars<1000"},
+    {"repo": "oaustegard/claude-skills", "stars": 420, "ring": "R15", "reason": "stars<1000；改用 ffmpeg-skill(12.5k★)"},
+    {"repo": "LinklyAI/best-skills", "stars": 807, "ring": "R6", "reason": "stars<1000，仅榜单"},
+    {"repo": "vivy-yi/awesome-skills", "stars": 4, "ring": "R6", "reason": "stars<1000，仅清单"}
+  ]
+}

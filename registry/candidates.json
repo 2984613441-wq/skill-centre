@@ -1,0 +1,1381 @@
+{
+  "updated": "2026-11-29",
+  "sources": [
+    {
+      "repo": "mattpocock/skills",
+      "ring": "R1",
+      "also": [
+        "R0"
+      ],
+      "stars": 335280,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 39,
+      "skills": [
+        "engineering",
+        "in-progress",
+        "misc",
+        "productivity"
+      ],
+      "fills": "真实工程师的 .agents 技能集：TS/测试/评审/重构",
+      "note": "335k★，最值得先读结构",
+      "install": "npx skills add mattpocock/skills"
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "ring": "R1",
+      "also": [
+        "R0",
+        "R7"
+      ],
+      "stars": 312778,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 1089,
+      "skills": [
+        "agent-introspection-debugging",
+        "agent-sort",
+        "api-design",
+        "article-writing",
+        "backend-patterns",
+        "benchmark-methodology",
+        "brand-discovery",
+        "brand-voice",
+        "bun-runtime",
+        "change-impact"
+      ],
+      "fills": "harness 性能：skills/instincts/memory/security",
+      "note": "1089 个 SKILL.md，体量大，先挑子集",
+      "install": "npx skills add affaan-m/ECC"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "ring": "R13",
+      "also": [
+        "R4"
+      ],
+      "stars": 155804,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 13,
+      "skills": [
+        "banner-design",
+        "brand",
+        "design-system",
+        "design",
+        "slides",
+        "ui-styling",
+        "ui-ux-pro-max"
+      ],
+      "fills": "专业 UI/UX 设计智能",
+      "note": "155k★，13 skills",
+      "install": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "ring": "R6",
+      "also": [
+        "R1",
+        "R8"
+      ],
+      "stars": 154838,
+      "tier": "S",
+      "license": "Apache-2.0",
+      "skill_count": 1,
+      "skills": [
+        "graphify"
+      ],
+      "fills": "代码/文档/SQL/PDF → 知识图谱",
+      "note": "154k★",
+      "install": "npx skills add Graphify-Labs/graphify"
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "ring": "R0",
+      "also": [
+        "R7"
+      ],
+      "stars": 123638,
+      "tier": "S",
+      "license": "Apache-2.0",
+      "skill_count": 28,
+      "skills": [
+        "cavecrew",
+        "caveman-compress",
+        "caveman-stats",
+        "caveman",
+        "megacave",
+        "ultracave",
+        "caveman-commit",
+        "caveman-discover",
+        "caveman-evidence-review",
+        "caveman-explore"
+      ],
+      "fills": "token 压缩 skill + 本地代理",
+      "note": "123k★，省上下文",
+      "install": "npx skills add JuliusBrussee/caveman"
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "ring": "R13",
+      "also": [
+        "R15"
+      ],
+      "stars": 122881,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [
+        "taste-skill"
+      ],
+      "fills": "品味：艺术指导/参考图/浏览器校验",
+      "note": "122k★",
+      "install": "npx skills add Leonxlnx/taste-skill"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "ring": "R1",
+      "also": [],
+      "stars": 121202,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 26,
+      "skills": [
+        "accessibility-engineering",
+        "api-and-interface-design",
+        "browser-testing-with-devtools",
+        "ci-cd-and-automation",
+        "code-review-and-quality",
+        "code-simplification",
+        "constraint-driven-development",
+        "context-engineering",
+        "debugging-and-error-recovery",
+        "deprecation-and-migration"
+      ],
+      "fills": "生产级工程技能（性能/可访问性/架构）",
+      "note": "121k★",
+      "install": "npx skills add addyosmani/agent-skills"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "ring": "R6",
+      "also": [
+        "R7"
+      ],
+      "stars": 120562,
+      "tier": "S",
+      "license": "Apache-2.0",
+      "skill_count": 47,
+      "skills": [
+        "community-sweep",
+        "agent-cost-report",
+        "install",
+        "mem-search",
+        "host-observer",
+        "mem-setup",
+        "dashboard-chat-best-practices",
+        "eve-chat-template-eve",
+        "openclaw",
+        "do"
+      ],
+      "fills": "跨会话持久上下文",
+      "note": "120k★",
+      "install": "npx skills add thedotmack/claude-mem"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "ring": "R13",
+      "also": [],
+      "stars": 118807,
+      "tier": "S",
+      "license": "Apache-2.0",
+      "skill_count": 27,
+      "skills": [
+        "impeccable",
+        "audit"
+      ],
+      "fills": "设计词汇：polish/bolder/critique/audit",
+      "note": "118k★，27 skills",
+      "install": "npx skills add pbakaus/impeccable"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "ring": "R13",
+      "also": [
+        "R15"
+      ],
+      "stars": 110141,
+      "tier": "S",
+      "license": "Apache-2.0",
+      "skill_count": 565,
+      "skills": [
+        "od-contribute",
+        "sample-plugin",
+        "aster-atelier",
+        "audio-jingle",
+        "blog-post",
+        "clinical-case-report",
+        "contact-widget",
+        "critique",
+        "dashboard",
+        "dating-web"
+      ],
+      "fills": "设计 agent 工作台",
+      "note": "110k★，565 SKILL.md",
+      "install": "npx skills add nexu-io/open-design"
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "ring": "R13",
+      "also": [
+        "R4"
+      ],
+      "stars": 101362,
+      "tier": "S",
+      "license": "Apache-2.0",
+      "skill_count": 6,
+      "skills": [
+        "archify-review",
+        "archify-tuning",
+        "simplify-codebase",
+        "test-value",
+        "archify-pr",
+        "archify"
+      ],
+      "fills": "想法/代码 → 图（10 种）",
+      "note": "101k★",
+      "install": "npx skills add tt-a1i/archify"
+    },
+    {
+      "repo": "Egonex-AI/Understand-Anything",
+      "ring": "R6",
+      "also": [
+        "R1"
+      ],
+      "stars": 94878,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 9,
+      "skills": [
+        "understand-chat",
+        "understand-dashboard",
+        "understand-diff",
+        "understand-domain",
+        "understand-explain",
+        "understand-figma",
+        "understand-knowledge",
+        "understand-onboard",
+        "understand"
+      ],
+      "fills": "代码 → 交互知识图谱",
+      "note": "94k★",
+      "install": "npx skills add Egonex-AI/Understand-Anything"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "ring": "R15",
+      "also": [],
+      "stars": 92432,
+      "tier": "S",
+      "license": "Apache-2.0",
+      "skill_count": 29,
+      "skills": [
+        "captions-overlay",
+        "changelog-video",
+        "cut-the-curve",
+        "motion-doctrine",
+        "oversized-cursor",
+        "seam-craft",
+        "canopy-part-title",
+        "code-slice-hero",
+        "cuboid-carousel",
+        "frost-sequence-camera-orbit"
+      ],
+      "fills": "开源 AI 视频编辑器",
+      "note": "92k★",
+      "install": "npx skills add heygen-com/hyperframes"
+    },
+    {
+      "repo": "OpenMontageInc/OpenMontage",
+      "ring": "R15",
+      "also": [],
+      "stars": 84222,
+      "tier": "S",
+      "license": "AGPL-3.0",
+      "skill_count": 141,
+      "skills": [
+        "3d-asset-generation",
+        "acestep",
+        "agents",
+        "ai-video-gen",
+        "atlas-cloud",
+        "avatar-video",
+        "azure-speech-to-text",
+        "azure-text-to-speech",
+        "beautiful-mermaid",
+        "bfl-api"
+      ],
+      "fills": "agantic 视频生产：12 管线/100+ 工具",
+      "note": "84k★，AGPL",
+      "install": "npx skills add OpenMontageInc/OpenMontage"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "ring": "R6",
+      "also": [
+        "R0"
+      ],
+      "stars": 80563,
+      "tier": "S",
+      "license": null,
+      "skill_count": 864,
+      "skills": [
+        "artifacts-builder",
+        "brand-guidelines",
+        "canvas-design",
+        "changelog-generator",
+        "competitive-ads-extractor",
+        "-21risk-automation",
+        "-2chat-automation",
+        "ably-automation",
+        "abstract-automation",
+        "abuselpdb-automation"
+      ],
+      "fills": "生态索引（864 SKILL.md）",
+      "note": "80k★，清单",
+      "install": "npx skills add ComposioHQ/awesome-claude-skills"
+    },
+    {
+      "repo": "blader/humanizer",
+      "ring": "R10",
+      "also": [
+        "R2"
+      ],
+      "stars": 74875,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [],
+      "fills": "去 AI 味写作",
+      "note": "74k★",
+      "install": "npx skills add blader/humanizer"
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "ring": "R10",
+      "also": [
+        "R13"
+      ],
+      "stars": 63312,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 53,
+      "skills": [
+        "ab-testing",
+        "ad-creative",
+        "ads",
+        "ai-seo",
+        "analytics",
+        "aso",
+        "attribution",
+        "churn-prevention",
+        "co-marketing",
+        "cold-email"
+      ],
+      "fills": "CRO/文案/SEO/分析/增长工程",
+      "note": "63k★，53 skills，带触发评测",
+      "install": "npx skills add coreyhaines31/marketingskills"
+    },
+    {
+      "repo": "ayghri/i-have-adhd",
+      "ring": "R0",
+      "also": [],
+      "stars": 62974,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 2,
+      "skills": [
+        "i-have-adhd"
+      ],
+      "fills": "输出别埋答案：ADHD 友好格式",
+      "note": "62k★，单 skill",
+      "install": "npx skills add ayghri/i-have-adhd"
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "ring": "R13",
+      "also": [],
+      "stars": 62757,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [
+        "hallmark"
+      ],
+      "fills": "反 AI-slop 的设计技能",
+      "note": "62k★",
+      "install": "npx skills add Nutlope/hallmark"
+    },
+    {
+      "repo": "Imbad0202/academic-research-skills",
+      "ring": "R2",
+      "also": [],
+      "stars": 59000,
+      "tier": "S",
+      "license": "NOASSERTION",
+      "skill_count": 5,
+      "skills": [
+        "academic-paper-reviewer",
+        "academic-paper",
+        "academic-pipeline",
+        "deep-research",
+        "sr-screener"
+      ],
+      "fills": "research → write → review → revise",
+      "note": "58k★",
+      "install": "npx skills add Imbad0202/academic-research-skills"
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "ring": "R2",
+      "also": [
+        "R8"
+      ],
+      "stars": 58918,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 177,
+      "skills": [
+        "13c-metabolic-flux",
+        "adaptyv",
+        "aeon",
+        "alphagenome",
+        "analytical-method-validation",
+        "anndata",
+        "arbor",
+        "arboreto",
+        "astropy",
+        "autoskill"
+      ],
+      "fills": "AI Scientist：科研全流程技能",
+      "note": "177 skills，58k★",
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "ring": "R6",
+      "also": [],
+      "stars": 54877,
+      "tier": "S",
+      "license": "MIT",
+      "skill_count": 7,
+      "skills": [
+        "defuddle",
+        "json-canvas",
+        "knap",
+        "obsidian-bases",
+        "obsidian-cli",
+        "obsidian-headless",
+        "obsidian-markdown"
+      ],
+      "fills": "Obsidian 官方技能（Markdown/Bases/Canvas）",
+      "note": "54k★",
+      "install": "npx skills add obsidianmd/obsidian-skills"
+    },
+    {
+      "repo": "zhaoxuya520/reverse-skill",
+      "ring": "R1",
+      "also": [],
+      "stars": 45432,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 89,
+      "skills": [
+        "competition-ad-certificate-abuse",
+        "competition-agent-cloud",
+        "competition-android-hooking",
+        "competition-browser-persistence",
+        "competition-bundle-sourcemap-recovery",
+        "competition-cloud-metadata-path",
+        "competition-container-runtime",
+        "competition-crypto-mobile",
+        "competition-custom-protocol-replay",
+        "competition-dpapi-credential-chain"
+      ],
+      "fills": "逆向/授权渗透路由",
+      "note": "45k★；双用途，只做授权测试",
+      "install": "npx skills add zhaoxuya520/reverse-skill"
+    },
+    {
+      "repo": "wshobson/agents",
+      "ring": "R1",
+      "also": [
+        "R19"
+      ],
+      "stars": 43044,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 185,
+      "skills": [
+        "screen-reader-testing",
+        "wcag-audit-patterns",
+        "multi-reviewer-patterns",
+        "parallel-debugging",
+        "parallel-feature-development",
+        "task-coordination-strategies",
+        "team-communication-protocols",
+        "team-composition-patterns",
+        "fastapi-templates",
+        "avoid-ai-writing"
+      ],
+      "fills": "插件/agent/skill/命令合集",
+      "note": "185 skills，偏工程与基础设施",
+      "install": "npx skills add wshobson/agents"
+    },
+    {
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "ring": "R15",
+      "also": [
+        "R1"
+      ],
+      "stars": 41367,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 78,
+      "skills": [
+        "adopt",
+        "architecture-decision",
+        "architecture-review",
+        "art-bible",
+        "asset-audit",
+        "asset-spec",
+        "balance-check",
+        "brainstorm",
+        "bug-report",
+        "bug-triage"
+      ],
+      "fills": "游戏工作室：49 agents/75 skills",
+      "note": "41k★",
+      "install": "npx skills add Donchitos/Claude-Code-Game-Studios"
+    },
+    {
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "ring": "R1",
+      "also": [
+        "R16"
+      ],
+      "stars": 36917,
+      "tier": "A",
+      "license": "Apache-2.0",
+      "skill_count": 818,
+      "skills": [
+        "abusing-dpapi-for-credential-access",
+        "abusing-shadow-credentials-for-privesc",
+        "achieving-cmmc-level-2-compliance",
+        "acquiring-disk-image-with-dd-and-dcfldd",
+        "analyzing-active-directory-acl-abuse",
+        "analyzing-android-malware-with-apktool",
+        "analyzing-api-gateway-access-logs",
+        "analyzing-apt-group-with-mitre-navigator",
+        "analyzing-azure-activity-logs-for-threats",
+        "analyzing-bootkit-and-rootkit-samples"
+      ],
+      "fills": "817 个安全技能，映射 ATT&CK/NIST",
+      "note": "36k★，合规映射可直接用",
+      "install": "npx skills add mukul975/Anthropic-Cybersecurity-Skills"
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "ring": "R13",
+      "also": [
+        "R1"
+      ],
+      "stars": 35136,
+      "tier": "A",
+      "license": null,
+      "skill_count": 9,
+      "skills": [
+        "composition-patterns",
+        "deploy-to-vercel",
+        "react-best-practices",
+        "react-native-skills",
+        "react-view-transitions",
+        "vercel-cli-with-tokens",
+        "vercel-optimize",
+        "web-design-guidelines",
+        "writing-guidelines"
+      ],
+      "fills": "前端规范/React 性能/写作规范",
+      "note": "35k★，9 skills",
+      "install": "npx skills add vercel-labs/agent-skills"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "ring": "R7",
+      "also": [
+        "R6"
+      ],
+      "stars": 34587,
+      "tier": "A",
+      "license": "NOASSERTION",
+      "skill_count": 13,
+      "skills": [
+        "release",
+        "ctx-doctor",
+        "ctx-stats",
+        "ctx-upgrade"
+      ],
+      "fills": "把工具输出移出上下文（SQLite FTS5）",
+      "note": "34k★，本地插件",
+      "install": "npx skills add mksglu/context-mode"
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "ring": "R10",
+      "also": [],
+      "stars": 33200,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 40,
+      "skills": [
+        "seo-ahrefs",
+        "seo-image-gen",
+        "seo-bing",
+        "seo-dataforseo",
+        "seo-firecrawl",
+        "seo-matomo",
+        "seo-posthog",
+        "seo-profound",
+        "seo-seranking",
+        "seo-shopify"
+      ],
+      "fills": "26 子技能 + 19 子代理的 SEO",
+      "note": "33k★",
+      "install": "npx skills add AgriciDaniel/claude-seo"
+    },
+    {
+      "repo": "alchaincyf/huashu-design",
+      "ring": "R13",
+      "also": [
+        "R4"
+      ],
+      "stars": 31223,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [],
+      "fills": "中文交付设计：网页/原型/海报/PPTX",
+      "note": "31k★",
+      "install": "npx skills add alchaincyf/huashu-design"
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "ring": "R1",
+      "also": [
+        "R0"
+      ],
+      "stars": 30635,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 501,
+      "skills": [
+        "changelog",
+        "chaos-experiment",
+        "competitive-matrix",
+        "content-strategist",
+        "cs-aeo",
+        "cs-agile-product-owner",
+        "cs-backend-engineer",
+        "cs-backend-review",
+        "cs-ceo-advisor",
+        "cs-content-creator"
+      ],
+      "fills": "410+ skills 合集",
+      "note": "501 SKILL.md，杂而全",
+      "install": "npx skills add alirezarezvani/claude-skills"
+    },
+    {
+      "repo": "NVIDIA/SkillSpector",
+      "ring": "R0",
+      "also": [
+        "R1"
+      ],
+      "stars": 28151,
+      "tier": "A",
+      "license": "Apache-2.0",
+      "skill_count": 34,
+      "skills": [
+        "skill-inspector",
+        "as3_self_reference",
+        "e2_shell_env_harvest",
+        "malicious_skill",
+        "mcp_clean_skill",
+        "mcp_mismatched_skill",
+        "mcp_overprivileged_skill",
+        "mcp_poisoned_tool",
+        "mcp_underdeclared_skill",
+        "pe3_bare_keyring"
+      ],
+      "fills": "skill 安全扫描（漏洞/恶意模式/注入）",
+      "note": "装任何第三方 skill 前先跑它",
+      "install": "npx skills add NVIDIA/SkillSpector"
+    },
+    {
+      "repo": "JimLiu/baoyu-skills",
+      "ring": "R10",
+      "also": [
+        "R15",
+        "R4"
+      ],
+      "stars": 28046,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 23,
+      "skills": [
+        "release-skills",
+        "baoyu-article-illustrator",
+        "baoyu-comic",
+        "baoyu-compress-image",
+        "baoyu-cover-image",
+        "baoyu-danger-gemini-web",
+        "baoyu-danger-x-to-markdown",
+        "baoyu-diagram",
+        "baoyu-electron-extract",
+        "baoyu-format-markdown"
+      ],
+      "fills": "封面/文章配图/漫画/信息图",
+      "note": "28k★，中文友好",
+      "install": "npx skills add JimLiu/baoyu-skills"
+    },
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "ring": "R15",
+      "also": [
+        "R10"
+      ],
+      "stars": 23447,
+      "tier": "A",
+      "license": "Apache-2.0",
+      "skill_count": 1,
+      "skills": [],
+      "fills": "产品宣传片（Remotion）",
+      "note": "23k★",
+      "install": "npx skills add Vincentwei1021/video-shotcraft"
+    },
+    {
+      "repo": "heydamir/unslop",
+      "ring": "R13",
+      "also": [],
+      "stars": 23400,
+      "tier": "A",
+      "license": "CC-BY-4.0",
+      "skill_count": 1,
+      "skills": [
+        "unslop"
+      ],
+      "fills": "把 AI 味 UI 改成设计过的界面",
+      "note": "23k★",
+      "install": "npx skills add heydamir/unslop"
+    },
+    {
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "ring": "R2",
+      "also": [],
+      "stars": 20091,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 197,
+      "skills": [
+        "ablation-planner",
+        "alphaxiv",
+        "analyze-results",
+        "arxiv",
+        "auto-paper-improvement-loop",
+        "auto-review-loop-llm",
+        "auto-review-loop-minimax",
+        "auto-review-loop",
+        "citation-audit",
+        "citation-crosscheck"
+      ],
+      "fills": "自动 ML 研究（ARIS）",
+      "note": "197 skills，20k★",
+      "install": "npx skills add wanshuiyin/Auto-claude-code-research-in-sleep"
+    },
+    {
+      "repo": "AgriciDaniel/claude-obsidian",
+      "ring": "R6",
+      "also": [],
+      "stars": 16826,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 16,
+      "skills": [
+        "autoresearch",
+        "canvas",
+        "defuddle",
+        "obsidian-bases",
+        "obsidian-markdown",
+        "save",
+        "think",
+        "wiki-cli",
+        "wiki-fold",
+        "wiki-ingest"
+      ],
+      "fills": "自组织第二大脑",
+      "note": "16k★",
+      "install": "npx skills add AgriciDaniel/claude-obsidian"
+    },
+    {
+      "repo": "ConardLi/garden-skills",
+      "ring": "R13",
+      "also": [
+        "R10"
+      ],
+      "stars": 15999,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 6,
+      "skills": [
+        "beautiful-article",
+        "gpt-image-2",
+        "kb-retriever",
+        "motion-showreel",
+        "web-design-engineer",
+        "web-video-presentation"
+      ],
+      "fills": "网页设计/知识检索/生图",
+      "note": "16k★",
+      "install": "npx skills add ConardLi/garden-skills"
+    },
+    {
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "ring": "R2",
+      "also": [],
+      "stars": 14906,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 98,
+      "skills": [
+        "0-autoresearch-skill",
+        "litgpt",
+        "mamba",
+        "nanogpt",
+        "rwkv",
+        "torchtitan",
+        "huggingface-tokenizers",
+        "sentencepiece",
+        "axolotl",
+        "llama-factory"
+      ],
+      "fills": "AI 研究与工程技能库",
+      "note": "98 skills",
+      "install": "npx skills add Orchestra-Research/AI-Research-SKILLs"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "ring": "R13",
+      "also": [],
+      "stars": 14095,
+      "tier": "A",
+      "license": "Apache-2.0",
+      "skill_count": 16,
+      "skills": [
+        "react-components",
+        "react-native",
+        "react-vite-dashboard",
+        "remotion",
+        "shadcn-ui",
+        "code-to-design",
+        "extract-design-md",
+        "extract-static-html",
+        "generate-design",
+        "manage-design-system"
+      ],
+      "fills": "Stitch MCP 配套 UI 技能",
+      "note": "14k★",
+      "install": "npx skills add google-labs-code/stitch-skills"
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "ring": "R15",
+      "also": [],
+      "stars": 12507,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 19,
+      "skills": [
+        "build-artifacts",
+        "ci-pipeline-synthesizer",
+        "code-review",
+        "concurrent-branches",
+        "cross-surface-changes",
+        "defect-reports",
+        "destructive-operations",
+        "edge-probe",
+        "first-try-probe",
+        "git-hygiene"
+      ],
+      "fills": "42 个 FFmpeg 工具 + MCP",
+      "note": "12.5k★",
+      "install": "npx skills add kajisho5/ffmpeg-skill"
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "ring": "R1",
+      "also": [],
+      "stars": 11687,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 79,
+      "skills": [
+        "offensive-active-directory",
+        "offensive-netexec",
+        "offensive-ai-security",
+        "offensive-api-abuse",
+        "offensive-api-security",
+        "offensive-jwt",
+        "offensive-oauth",
+        "offensive-cicd-pipeline",
+        "offensive-cicd-secrets",
+        "offensive-cloud"
+      ],
+      "fills": "攻防技能库",
+      "note": "11k★；双用途",
+      "install": "npx skills add SnailSploit/Claude-Red"
+    },
+    {
+      "repo": "AgriciDaniel/claude-ads",
+      "ring": "R10",
+      "also": [
+        "R11"
+      ],
+      "stars": 11420,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 34,
+      "skills": [
+        "ads",
+        "ads-amazon",
+        "ads-apple",
+        "ads-attribution",
+        "ads-audit",
+        "ads-budget",
+        "ads-competitor",
+        "ads-create",
+        "ads-creative",
+        "ads-dna"
+      ],
+      "fills": "12 个广告平台的投放运营",
+      "note": "11k★",
+      "install": "npx skills add AgriciDaniel/claude-ads"
+    },
+    {
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+      "ring": "R10",
+      "also": [],
+      "stars": 10704,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 8,
+      "skills": [
+        "ai-visibility",
+        "backlink-check",
+        "competitor-gap",
+        "content-brief",
+        "keyword-research",
+        "rank-tracking",
+        "seo-audit",
+        "seo-vs-ads"
+      ],
+      "fills": "SEO/GEO MCP + 技能",
+      "note": "10.7k★",
+      "install": "npx skills add Ryze-AI-Adgent/open-seo-mcp-skills"
+    },
+    {
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "ring": "R10",
+      "also": [
+        "R11"
+      ],
+      "stars": 10273,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 13,
+      "skills": [
+        "ig-audit",
+        "ig-caption",
+        "ig-carousel",
+        "ig-comment",
+        "ig-dm",
+        "ig-human",
+        "ig-plan",
+        "ig-profile",
+        "ig-reel",
+        "ig-reply"
+      ],
+      "fills": "运营 Instagram：Reels/钩子/研究",
+      "note": "10k★",
+      "install": "npx skills add Jakeschincariol/instagram-agent-skill"
+    },
+    {
+      "repo": "Jakeschincariol/day-trader-skill",
+      "ring": "R9",
+      "also": [
+        "R8"
+      ],
+      "stars": 10100,
+      "tier": "A",
+      "license": "MIT",
+      "skill_count": 11,
+      "skills": [],
+      "fills": "日内交易分析",
+      "note": "10k★，11 skills",
+      "install": "npx skills add Jakeschincariol/day-trader-skill"
+    },
+    {
+      "repo": "rehan-remade/universal-modder",
+      "ring": "R15",
+      "also": [],
+      "stars": 9949,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 39,
+      "skills": [
+        "asset-pipeline",
+        "blitz3d-decomp",
+        "fal-assets",
+        "game-automation",
+        "game-recon",
+        "game-research-websearch",
+        "mashup-mods",
+        "mod-any-game",
+        "port-a-mod",
+        "publish-mod"
+      ],
+      "fills": "游戏 mod 技能",
+      "note": "9.9k★",
+      "install": "npx skills add rehan-remade/universal-modder"
+    },
+    {
+      "repo": "kaomei/stickman-video-director",
+      "ring": "R15",
+      "also": [
+        "R10"
+      ],
+      "stars": 9027,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [
+        "directing-stickman-videos"
+      ],
+      "fills": "脚本 → 火柴人动画",
+      "note": "9k★",
+      "install": "npx skills add kaomei/stickman-video-director"
+    },
+    {
+      "repo": "zenstory-ai/oh-story-claudecode",
+      "ring": "R10",
+      "also": [],
+      "stars": 8998,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 14,
+      "skills": [
+        "browser-cdp",
+        "story-cover",
+        "story-deslop",
+        "story-import",
+        "story-long-analyze",
+        "story-long-scan",
+        "story-long-write",
+        "story-publish",
+        "story-review",
+        "story-setup"
+      ],
+      "fills": "网文写作：扫榜/拆文/大纲/去 AI 味",
+      "note": "9k★，中文",
+      "install": "npx skills add zenstory-ai/oh-story-claudecode"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "ring": "R9",
+      "also": [
+        "R8"
+      ],
+      "stars": 8935,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 94,
+      "skills": [],
+      "fills": "交易分析技能集",
+      "note": "8.9k★，94 skills",
+      "install": "npx skills add tradermonty/claude-trading-skills"
+    },
+    {
+      "repo": "Master-cai/Research-Paper-Writing-Skills",
+      "ring": "R2",
+      "also": [],
+      "stars": 8661,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [
+        "research-paper-writing"
+      ],
+      "fills": "ML/CV/NLP 论文写作",
+      "note": "8.6k★",
+      "install": "npx skills add Master-cai/Research-Paper-Writing-Skills"
+    },
+    {
+      "repo": "irinabuht12-oss/marketing-skills",
+      "ring": "R10",
+      "also": [],
+      "stars": 8500,
+      "tier": "B",
+      "license": null,
+      "skill_count": 49,
+      "skills": [
+        "ab-test-analyzer",
+        "ab-test-setup-and-analysis",
+        "account-structure-review",
+        "ad-copy-variant-generator",
+        "ad-extension-audit",
+        "ad-spend-allocator",
+        "ai-visibility-audit",
+        "anomaly-detection",
+        "attribution-model-comparison",
+        "audience-overlap-analysis"
+      ],
+      "fills": "49 个营销技能",
+      "note": "8.5k★",
+      "install": "npx skills add irinabuht12-oss/marketing-skills"
+    },
+    {
+      "repo": "ScrapeCreators/social-media-research-skills",
+      "ring": "R10",
+      "also": [],
+      "stars": 8274,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 13,
+      "skills": [
+        "ad-library-teardown",
+        "audience-research",
+        "comment-mining",
+        "competitor-social-research",
+        "content-repurposing",
+        "creator-profile-teardown",
+        "influencer-prospecting",
+        "outlier-post-finder",
+        "product-demand-research",
+        "scrapecreators-api"
+      ],
+      "fills": "社交研究/评论挖掘/竞品拆解",
+      "note": "8.3k★",
+      "install": "npx skills add ScrapeCreators/social-media-research-skills"
+    },
+    {
+      "repo": "kaankiziltug/logo-design-skill",
+      "ring": "R13",
+      "also": [],
+      "stars": 8065,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [
+        "logo-design"
+      ],
+      "fills": "Logo 设计流程/SVG",
+      "note": "8k★",
+      "install": "npx skills add kaankiziltug/logo-design-skill"
+    },
+    {
+      "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
+      "ring": "R2",
+      "also": [
+        "R8"
+      ],
+      "stars": 5197,
+      "tier": "B",
+      "license": "NOASSERTION",
+      "skill_count": 1263,
+      "skills": [],
+      "fills": "实证研究自动化",
+      "note": "1263 SKILL.md，体量极大",
+      "install": "npx skills add brycewang-stanford/Auto-Empirical-Research-Skills"
+    },
+    {
+      "repo": "Paramchoudhary/ResumeSkills",
+      "ring": "R18",
+      "also": [],
+      "stars": 3387,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 29,
+      "skills": [],
+      "fills": "简历/面试/JD 分析/offer 对比/作品集",
+      "note": "3.4k★，29 skills",
+      "install": "npx skills add Paramchoudhary/ResumeSkills"
+    },
+    {
+      "repo": "AlphaGBM/skills",
+      "ring": "R9",
+      "also": [
+        "R8"
+      ],
+      "stars": 3224,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 28,
+      "skills": [],
+      "fills": "量化/因子技能",
+      "note": "3.2k★",
+      "install": "npx skills add AlphaGBM/skills"
+    },
+    {
+      "repo": "RKiding/Awesome-finance-skills",
+      "ring": "R9",
+      "also": [],
+      "stars": 3148,
+      "tier": "B",
+      "license": "Apache-2.0",
+      "skill_count": 10,
+      "skills": [],
+      "fills": "金融技能清单",
+      "note": "3.1k★，清单",
+      "install": "npx skills add RKiding/Awesome-finance-skills"
+    },
+    {
+      "repo": "ginlix-ai/LangAlpha",
+      "ring": "R9",
+      "also": [
+        "R8"
+      ],
+      "stars": 2351,
+      "tier": "B",
+      "license": "Apache-2.0",
+      "skill_count": 44,
+      "skills": [],
+      "fills": "金融分析 agent 技能",
+      "note": "2.3k★，44 skills",
+      "install": "npx skills add ginlix-ai/LangAlpha"
+    },
+    {
+      "repo": "aipoch/medical-research-skills",
+      "ring": "R17",
+      "also": [
+        "R2"
+      ],
+      "stars": 2098,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 605,
+      "skills": [],
+      "fills": "医学研究技能",
+      "note": "2k★，605 skills；需专业复核",
+      "install": "npx skills add aipoch/medical-research-skills"
+    },
+    {
+      "repo": "questflowai/investorskills",
+      "ring": "R9",
+      "also": [
+        "R19"
+      ],
+      "stars": 1950,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 63,
+      "skills": [],
+      "fills": "投资人视角分析",
+      "note": "1.9k★，63 skills",
+      "install": "npx skills add questflowai/investorskills"
+    },
+    {
+      "repo": "zubair-trabzada/ai-legal-claude",
+      "ring": "R16",
+      "also": [],
+      "stars": 1871,
+      "tier": "B",
+      "license": null,
+      "skill_count": 14,
+      "skills": [],
+      "fills": "法律文书/合同审阅",
+      "note": "1.8k★；只做初筛",
+      "install": "npx skills add zubair-trabzada/ai-legal-claude"
+    },
+    {
+      "repo": "mohitagw15856/pm-claude-skills",
+      "ring": "R19",
+      "also": [
+        "R1"
+      ],
+      "stars": 1616,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 3193,
+      "skills": [],
+      "fills": "产品管理技能",
+      "note": "1.6k★，3193 SKILL.md",
+      "install": "npx skills add mohitagw15856/pm-claude-skills"
+    },
+    {
+      "repo": "cookiy-ai/user-research-skill",
+      "ring": "R8",
+      "also": [
+        "R19"
+      ],
+      "stars": 1577,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [],
+      "fills": "用户研究：访谈/问卷/量化",
+      "note": "1.6k★，单 skill",
+      "install": "npx skills add cookiy-ai/user-research-skill"
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "ring": "R11",
+      "also": [
+        "R10"
+      ],
+      "stars": 1572,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 162,
+      "skills": [],
+      "fills": "电商运营技能集",
+      "note": "1.5k★，162 skills",
+      "install": "npx skills add nexscope-ai/eCommerce-Skills"
+    },
+    {
+      "repo": "feichanggege/ecommerce-visual-copywriting-skill",
+      "ring": "R11",
+      "also": [
+        "R10"
+      ],
+      "stars": 1553,
+      "tier": "B",
+      "license": "MIT",
+      "skill_count": 1,
+      "skills": [],
+      "fills": "电商视觉文案",
+      "note": "1.5k★，中文",
+      "install": "npx skills add feichanggege/ecommerce-visual-copywriting-skill"
+    },
+    {
+      "repo": "GarethManning/education-agent-skills",
+      "ring": "R12",
+      "also": [],
+      "stars": 1049,
+      "tier": "B",
+      "license": "NOASSERTION",
+      "skill_count": 165,
+      "skills": [],
+      "fills": "教育技能：备课/评估/课程",
+      "note": "1k★，165 skills",
+      "install": "npx skills add GarethManning/education-agent-skills"
+    }
+  ]
+}

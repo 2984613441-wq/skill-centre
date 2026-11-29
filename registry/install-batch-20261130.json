@@ -1,0 +1,184 @@
+[
+ {
+  "repo": "Leonxlnx/taste-skill",
+  "skill": "taste-skill",
+  "target": "taste-skill",
+  "status": "installed",
+  "files": 1631
+ },
+ {
+  "repo": "Graphify-Labs/graphify",
+  "skill": "graphify",
+  "target": "graphify",
+  "status": "installed",
+  "files": 9
+ },
+ {
+  "repo": "blader/humanizer",
+  "skill": "humanizer",
+  "target": "humanizer",
+  "status": "installed",
+  "files": 44
+ },
+ {
+  "repo": "heydamir/unslop",
+  "skill": "unslop",
+  "target": "unslop",
+  "status": "installed",
+  "files": 16
+ },
+ {
+  "repo": "kaomei/stickman-video-director",
+  "skill": "directing-stickman-videos",
+  "target": "directing-stickman-videos",
+  "status": "installed",
+  "files": 1993
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "skill": "archify-review",
+  "target": "archify-review",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "skill": "archify-tuning",
+  "target": "archify-tuning",
+  "status": "installed",
+  "files": 9
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "skill": "simplify-codebase",
+  "target": "simplify-codebase",
+  "status": "installed",
+  "files": 8
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "skill": "test-value",
+  "target": "test-value",
+  "status": "installed",
+  "files": 5
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "skill": "archify",
+  "target": "archify",
+  "status": "installed",
+  "files": 601
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "skill": "archify-pr",
+  "target": "archify-pr",
+  "status": "installed",
+  "files": 4
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "skill": "ai-visibility",
+  "target": "ai-visibility",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "skill": "backlink-check",
+  "target": "backlink-check",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "skill": "competitor-gap",
+  "target": "competitor-gap",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "skill": "content-brief",
+  "target": "content-brief",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "skill": "keyword-research",
+  "target": "keyword-research",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "skill": "rank-tracking",
+  "target": "rank-tracking",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "skill": "seo-audit",
+  "target": "seo-audit",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "skill": "seo-vs-ads",
+  "target": "seo-vs-ads",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "mattpocock/skills",
+  "skill": "code-review",
+  "target": "mp-code-review",
+  "status": "installed",
+  "files": 2
+ },
+ {
+  "repo": "mattpocock/skills",
+  "skill": "codebase-design",
+  "target": "mp-codebase-design",
+  "status": "installed",
+  "files": 4
+ },
+ {
+  "repo": "mattpocock/skills",
+  "skill": "diagnosing-bugs",
+  "target": "mp-diagnosing-bugs",
+  "status": "installed",
+  "files": 3
+ },
+ {
+  "repo": "mattpocock/skills",
+  "skill": "implement",
+  "target": "mp-implement",
+  "status": "installed",
+  "files": 2
+ },
+ {
+  "repo": "addyosmani/agent-skills",
+  "skill": "code-review-and-quality",
+  "target": "code-review-and-quality",
+  "status": "installed",
+  "files": 3
+ },
+ {
+  "repo": "addyosmani/agent-skills",
+  "skill": "debugging-and-error-recovery",
+  "target": "debugging-and-error-recovery",
+  "status": "installed",
+  "files": 1
+ },
+ {
+  "repo": "addyosmani/agent-skills",
+  "skill": "documentation-and-adrs",
+  "target": "documentation-and-adrs",
+  "status": "installed",
+  "files": 1
+ }
+]
