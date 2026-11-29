@@ -1,8 +1,8 @@
 # SKILLS — 能力地图（单页版）
 
-> 由 registry 自动生成。已装 215 个 skill，20 个能力圈，候选 67 个。
+> 由 registry 自动生成。已装 370 个 skill，20 个能力圈，候选 67 个。
 
-## R0（33）
+## R0（61）
 
 | id | 中文名 | 来源 |
 |---|---|---|
@@ -13,6 +13,24 @@
 | `ai-workbench-entry` |  | 本机/无上游 |
 | `ascetic-breaker` | 破执检索 | 本机/无上游 |
 | `capability-dispatch` | 匹配能力节点 | 本机/无上游 |
+| `cavecrew` |  | 本机/无上游 |
+| `cavecrew-juliusbrussee` |  | 本机/无上游 |
+| `caveman` |  | akramsystems/caveman |
+| `caveman-commit` |  | 本机/无上游 |
+| `caveman-compress` |  | 本机/无上游 |
+| `caveman-compress-juliusbrussee` |  | 本机/无上游 |
+| `caveman-discover` |  | 本机/无上游 |
+| `caveman-evidence-review` |  | 本机/无上游 |
+| `caveman-explore` |  | 本机/无上游 |
+| `caveman-help` |  | JuliusBrussee/caveman |
+| `caveman-juliusbrussee` |  | 本机/无上游 |
+| `caveman-learn` |  | 本机/无上游 |
+| `caveman-manage` |  | 本机/无上游 |
+| `caveman-optimize` |  | 本机/无上游 |
+| `caveman-review` |  | 本机/无上游 |
+| `caveman-setup` |  | 本机/无上游 |
+| `caveman-stats` |  | 本机/无上游 |
+| `caveman-stats-juliusbrussee` |  | 本机/无上游 |
 | `decision-clarity` | 理清决策 | 本机/无上游 |
 | `deep-reflect` | 深度复盘 | 本机/无上游 |
 | `define-goal` | 目标定义 | openai/skills |
@@ -22,10 +40,16 @@
 | `filing-bug-reports` | 提 bug 报告 | 本机/无上游 |
 | `find-skills` |  | 本机/无上游 |
 | `four-node-handoff` | 跨节点交接 | 本机/无上游 |
+| `investigate-first` |  | 本机/无上游 |
+| `lean-build` |  | 本机/无上游 |
+| `megacave` |  | 本机/无上游 |
+| `megacave-juliusbrussee` |  | 本机/无上游 |
+| `migration` |  | 本机/无上游 |
 | `neat-freak` | 整理文档 | 本机/无上游 |
 | `pre-work-alignment` |  | 本机/无上游 |
 | `project-conversation` |  | 本机/无上游 |
 | `proposal-discussion` | 讨论方案 | 本机/无上游 |
+| `safe-refactor` |  | 本机/无上游 |
 | `skill-comply` | 实测遵守率 | 本机/无上游 |
 | `skill-creator` |  | anthropics/skills |
 | `skill-issue` | 查为何不触发 | mishanefedov/skill-issue |
@@ -35,8 +59,12 @@
 | `skill-security-audit` | 装前安全审计 | 本机/无上游 |
 | `skill-selection` |  | 本机/无上游 |
 | `source-command-menu` |  | 本机/无上游 |
+| `surgical-patch` |  | 本机/无上游 |
+| `ultracave` |  | 本机/无上游 |
+| `ultracave-juliusbrussee` |  | 本机/无上游 |
 | `using-skills` |  | obra/superpowers |
 | `using-superpowers` | 开局找 skill | obra/superpowers |
+| `verify-and-stop` |  | 本机/无上游 |
 | `workflow-guidance` |  | 本机/无上游 |
 | `writing-skills` | 写/改 skill | obra/superpowers |
 
@@ -91,13 +119,16 @@
 | `winui-app` |  | openai/skills |
 | `yeet` |  | openai/skills |
 
-## R2（22）
+## R2（27）
 
 | id | 中文名 | 来源 |
 |---|---|---|
 | `academic-cite` | 加引用 | Yuan1z0825/nature-skills |
 | `academic-data` | 数据可用性声明 | Yuan1z0825/nature-skills |
 | `academic-figure` | 配图 | Yuan1z0825/nature-skills |
+| `academic-paper` |  | 本机/无上游 |
+| `academic-paper-reviewer` |  | 本机/无上游 |
+| `academic-pipeline` |  | 本机/无上游 |
 | `academic-polish` | 论文润色 | Yuan1z0825/nature-skills |
 | `academic-ppt` | 论文做 PPT | Yuan1z0825/nature-skills |
 | `academic-read` | 读论文 | Yuan1z0825/nature-skills |
@@ -105,6 +136,7 @@
 | `academic-review` | 模拟审稿 | Yuan1z0825/nature-skills |
 | `academic-search` | 找文献 | Yuan1z0825/nature-skills |
 | `academic-write` | 论文写作 | Yuan1z0825/nature-skills |
+| `deep-research` |  | 本机/无上游 |
 | `nature-downloader` | 文献下载 | Yuan1z0825/nature-skills |
 | `nature-image2ppt` | 图片转 PPT | Yuan1z0825/nature-skills |
 | `nature-literature-pipeline` | 文献流水线 | Yuan1z0825/nature-skills |
@@ -117,6 +149,7 @@
 | `nature-shared` | （共享包） | Yuan1z0825/nature-skills |
 | `nature-statistics` | 统计审查 | Yuan1z0825/nature-skills |
 | `paper-spine` | 搭论文骨架 | 本机/无上游 |
+| `sr-screener` |  | 本机/无上游 |
 
 ## R3（14）
 
@@ -186,7 +219,7 @@
 | `specifying-plant-models` | 被控对象规格 | matlab/simulink-agentic-toolkit |
 | `testing-simulink-models` | Simulink 测试 | matlab/simulink-agentic-toolkit |
 
-## R6（12）
+## R6（21）
 
 | id | 中文名 | 来源 |
 |---|---|---|
@@ -201,14 +234,29 @@
 | `obsidian-cli` | Obsidian 笔记 | kepano/obsidian-skills |
 | `obsidian-headless` | Obsidian 无头同步 | obsidianmd/obsidian-skills |
 | `obsidian-markdown` | Obsidian 语法 | kepano/obsidian-skills |
+| `understand` |  | 本机/无上游 |
+| `understand-chat` |  | 本机/无上游 |
+| `understand-dashboard` |  | Egonex-AI/Understand-Anything |
+| `understand-diff` |  | 本机/无上游 |
+| `understand-domain` |  | 本机/无上游 |
+| `understand-explain` |  | 本机/无上游 |
+| `understand-figma` |  | 本机/无上游 |
+| `understand-knowledge` |  | 本机/无上游 |
+| `understand-onboard` |  | 本机/无上游 |
 | `weread-skills` | 微信读书 | Tencent/WeChatReading |
 
-## R7（14）
+## R7（21）
 
 | id | 中文名 | 来源 |
 |---|---|---|
 | `agent-bus` | 跨会话协作 | MustaphaSteph/agent-bus |
 | `browser-skill` | 浏览器自动化 | 本机/无上游 |
+| `ctx-doctor` |  | 本机/无上游 |
+| `ctx-doctor-mksglu` |  | 本机/无上游 |
+| `ctx-stats` |  | 本机/无上游 |
+| `ctx-stats-mksglu` |  | 本机/无上游 |
+| `ctx-upgrade` |  | 本机/无上游 |
+| `ctx-upgrade-mksglu` |  | 本机/无上游 |
 | `dingtalk-unified` | 钉钉 CLI 套件 | 本机/无上游 |
 | `distilly` | 人物蒸馏 | titanwings/distilly |
 | `dsh-genui` |  | Max-Null/dsh-genui |
@@ -218,33 +266,68 @@
 | `nocobase` |  | nocobase/nocobase |
 | `openai-docs` |  | openai/skills |
 | `openviking` |  | 本机/无上游 |
+| `release` |  | 本机/无上游 |
 | `ruflo` |  | ruvnet/ruflo |
 | `xiaoe-entitlement-query` |  | 本机/无上游 |
 | `yao-engine` |  | yaoapp/yao |
 
-## R8（3）
+## R8（4）
 
 | id | 中文名 | 来源 |
 |---|---|---|
 | `math-modeling-figures` | 出图 | jihe520/MathModelAgent |
 | `officecli-data-dashboard` | 数据看板 | iOfficeAI/OfficeCLI |
+| `user-research-skill` |  | cookiy-ai/user-research-skill |
 | `xlsx` |  | anthropics/skills |
 
-## R9（3）
+## R9（14）
 
 | id | 中文名 | 来源 |
 |---|---|---|
 | `a-stock-data` |  | simonlin1212/a-stock-data |
 | `officecli-financial-model` | 财务模型 | iOfficeAI/OfficeCLI |
+| `trader-alerts` |  | 本机/无上游 |
+| `trader-analyst` |  | 本机/无上游 |
+| `trader-broker` |  | 本机/无上游 |
+| `trader-budget` |  | 本机/无上游 |
+| `trader-entry` |  | 本机/无上游 |
+| `trader-exit` |  | 本机/无上游 |
+| `trader-news` |  | 本机/无上游 |
+| `trader-pelosi` |  | 本机/无上游 |
+| `trader-risk` |  | 本机/无上游 |
+| `trader-scanner` |  | 本机/无上游 |
+| `trader-timemachine` |  | 本机/无上游 |
 | `zhengxi-views` | 投资观点 | 本机/无上游 |
 
-## R10（13）
+## R10（36）
 
 | id | 中文名 | 来源 |
 |---|---|---|
 | `ai-visibility` |  | Ryze-AI-Adgent/open-seo-mcp-skills |
 | `aihot` | AI 日报 | 本机/无上游 |
 | `backlink-check` |  | Ryze-AI-Adgent/open-seo-mcp-skills |
+| `baoyu-article-illustrator` |  | JimLiu/baoyu-skills |
+| `baoyu-comic` |  | JimLiu/baoyu-skills |
+| `baoyu-compress-image` |  | JimLiu/baoyu-skills |
+| `baoyu-cover-image` |  | JimLiu/baoyu-skills |
+| `baoyu-danger-gemini-web` |  | JimLiu/baoyu-skills |
+| `baoyu-danger-x-to-markdown` |  | JimLiu/baoyu-skills |
+| `baoyu-diagram` |  | 本机/无上游 |
+| `baoyu-electron-extract` |  | JimLiu/baoyu-skills |
+| `baoyu-format-markdown` |  | JimLiu/baoyu-skills |
+| `baoyu-image-gen` |  | JimLiu/baoyu-skills |
+| `baoyu-infographic` |  | JimLiu/baoyu-skills |
+| `baoyu-markdown-to-html` |  | JimLiu/baoyu-skills |
+| `baoyu-podcast-summary` |  | JimLiu/baoyu-skills |
+| `baoyu-post-to-wechat` |  | JimLiu/baoyu-skills |
+| `baoyu-post-to-weibo` |  | JimLiu/baoyu-skills |
+| `baoyu-post-to-x` |  | JimLiu/baoyu-skills |
+| `baoyu-slide-deck` |  | JimLiu/baoyu-skills |
+| `baoyu-translate` |  | JimLiu/baoyu-skills |
+| `baoyu-url-to-markdown` |  | JimLiu/baoyu-skills |
+| `baoyu-wechat-summary` |  | JimLiu/baoyu-skills |
+| `baoyu-xhs-images` |  | JimLiu/baoyu-skills |
+| `baoyu-youtube-transcript` |  | JimLiu/baoyu-skills |
 | `competitor-gap` |  | Ryze-AI-Adgent/open-seo-mcp-skills |
 | `content-brief` |  | Ryze-AI-Adgent/open-seo-mcp-skills |
 | `humanizer` |  | blader/humanizer |
@@ -252,14 +335,16 @@
 | `keyword-research` |  | Ryze-AI-Adgent/open-seo-mcp-skills |
 | `khazix-writer` | 写公众号 | 本机/无上游 |
 | `rank-tracking` |  | Ryze-AI-Adgent/open-seo-mcp-skills |
+| `release-skills` |  | 本机/无上游 |
 | `seo-audit` |  | Ryze-AI-Adgent/open-seo-mcp-skills |
 | `seo-vs-ads` |  | Ryze-AI-Adgent/open-seo-mcp-skills |
 | `skill-comply` | 实测遵守率 | 本机/无上游 |
 
-## R11（1）
+## R11（2）
 
 | id | 中文名 | 来源 |
 |---|---|---|
+| `ecommerce-visual-copywriting-skill` |  | 本机/无上游 |
 | `xiaoe-entitlement-query` |  | 本机/无上游 |
 
 ## R12（4）
@@ -271,7 +356,7 @@
 | `special-language-weak` |  | 本机/无上游 |
 | `trae-learning-prompts` | 怎么学 | 本机/无上游 |
 
-## R13（9）
+## R13（22）
 
 | id | 中文名 | 来源 |
 |---|---|---|
@@ -279,10 +364,23 @@
 | `archify-pr` |  | tt-a1i/archify |
 | `archify-review` |  | tt-a1i/archify |
 | `archify-tuning` |  | tt-a1i/archify |
+| `banner-design` |  | 本机/无上游 |
+| `banner-design-nextlevelbuilder` |  | 本机/无上游 |
+| `brand` |  | 本机/无上游 |
+| `brand-nextlevelbuilder` |  | 本机/无上游 |
+| `design` |  | anthropics/knowledge-work-plugins |
+| `design-nextlevelbuilder` |  | 本机/无上游 |
+| `design-system` |  | 本机/无上游 |
+| `design-system-nextlevelbuilder` |  | 本机/无上游 |
 | `drawio` | 画图 | 本机/无上游 |
 | `dsh-genui` |  | Max-Null/dsh-genui |
 | `screenshot` |  | openai/skills |
+| `slides` |  | 本机/无上游 |
+| `slides-nextlevelbuilder` |  | 本机/无上游 |
 | `taste-skill` |  | Leonxlnx/taste-skill |
+| `ui-styling` |  | 本机/无上游 |
+| `ui-styling-nextlevelbuilder` |  | 本机/无上游 |
+| `ui-ux-pro-max` |  | 本机/无上游 |
 | `unslop` |  | heydamir/unslop |
 
 ## R14（2）
@@ -292,21 +390,78 @@
 | `ros-shoot-race-method` |  | 本机/无上游 |
 | `simulink-interactions` | Simulink 当前上下文 | matlab/simulink-agentic-toolkit |
 
-## R15（6）
+## R15（34）
 
 | id | 中文名 | 来源 |
 |---|---|---|
+| `canopy-part-title` |  | 本机/无上游 |
+| `captions-overlay` |  | 本机/无上游 |
+| `captions-overlay-heygen-com` |  | 本机/无上游 |
+| `changelog-video` |  | 本机/无上游 |
+| `changelog-video-heygen-com` |  | 本机/无上游 |
+| `code-slice-hero` |  | 本机/无上游 |
+| `cuboid-carousel` |  | 本机/无上游 |
+| `cut-the-curve` |  | 本机/无上游 |
+| `cut-the-curve-heygen-com` |  | 本机/无上游 |
 | `directing-stickman-videos` |  | kaomei/stickman-video-director |
+| `figma` |  | figma/mcp-server-guide |
+| `frost-sequence-camera-orbit` |  | 本机/无上游 |
+| `glass-shard-title` |  | 本机/无上游 |
+| `hyperframes` |  | 本机/无上游 |
+| `hyperframes-cli` |  | 本机/无上游 |
+| `hyperframes-registry` |  | 本机/无上游 |
+| `media-use` |  | 本机/无上游 |
 | `modlens` | 视觉桥接 | liustack/modlens |
 | `morph-ppt` | 动效 PPT | 本机/无上游 |
 | `morph-ppt-3d` | 3D PPT | 本机/无上游 |
+| `motion-doctrine` |  | 本机/无上游 |
+| `motion-doctrine-heygen-com` |  | 本机/无上游 |
+| `orbit-card` |  | 本机/无上游 |
+| `oversized-cursor` |  | 本机/无上游 |
+| `oversized-cursor-heygen-com` |  | 本机/无上游 |
+| `remotion-to-hyperframes` |  | 本机/无上游 |
+| `reverse-any-video` |  | 本机/无上游 |
+| `seam-craft` |  | 本机/无上游 |
+| `seam-craft-heygen-com` |  | 本机/无上游 |
+| `slideshow` |  | 本机/无上游 |
 | `speech` |  | openai/skills |
+| `style-sampling` |  | 本机/无上游 |
 | `transcribe` |  | openai/skills |
+| `wireframe-portal-title` |  | 本机/无上游 |
 
-## R18（1）
+## R18（30）
 
 | id | 中文名 | 来源 |
 |---|---|---|
+| `academic-cv-builder` |  | 本机/无上游 |
+| `application-form-filler` |  | 本机/无上游 |
+| `career-changer-translator` |  | 本机/无上游 |
+| `cold-email-writer` |  | 本机/无上游 |
+| `cover-letter-generator` |  | 本机/无上游 |
+| `creative-portfolio-resume` |  | 本机/无上游 |
+| `executive-resume-writer` |  | 本机/无上游 |
+| `executive-resume-writer-paramchoudhary` |  | 本机/无上游 |
+| `interview-prep-generator` |  | 本机/无上游 |
+| `interview-prep-generator-paramchoudhary` |  | 本机/无上游 |
+| `job-description-analyzer` |  | 本机/无上游 |
+| `job-description-analyzer-paramchoudhary` |  | 本机/无上游 |
+| `linkedin-profile-optimizer` |  | 本机/无上游 |
+| `linkedin-profile-optimizer-paramchoudhary` |  | 本机/无上游 |
+| `offer-comparison-analyzer` |  | 本机/无上游 |
+| `offer-comparison-analyzer-paramchoudhary` |  | 本机/无上游 |
+| `portfolio-case-study-writer` |  | 本机/无上游 |
+| `portfolio-case-study-writer-paramchoudhary` |  | 本机/无上游 |
+| `reference-list-builder` |  | 本机/无上游 |
+| `reference-list-builder-paramchoudhary` |  | 本机/无上游 |
+| `resume-ats-optimizer` |  | 本机/无上游 |
+| `resume-bullet-writer` |  | 本机/无上游 |
+| `resume-formatter` |  | 本机/无上游 |
+| `resume-quantifier` |  | 本机/无上游 |
+| `resume-section-builder` |  | 本机/无上游 |
+| `resume-tailor` |  | 本机/无上游 |
+| `resume-version-manager` |  | 本机/无上游 |
+| `salary-negotiation-prep` |  | 本机/无上游 |
+| `tech-resume-optimizer` |  | 本机/无上游 |
 | `user-speaking-style` |  | 本机/无上游 |
 
 ## R19（7）

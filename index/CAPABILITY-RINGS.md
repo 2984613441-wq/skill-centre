@@ -33,7 +33,7 @@
 
 **定位**：把「想清楚 → 派活 → 交接 → 沉淀」固定成流程。
 
-**现有**：`ai-collab-v2`、`ai-kingdom`、`four-node-handoff`、`project-conversation`、`skill-selection`、`ai-workbench-entry`、`source-command-menu`、`4-role-dev-pipeline`、`pre-work-alignment`、`design-and-plan`、`adaptive-dispatch`、`capability-dispatch`、`experience-capture`、`experience-retrieve`、`neat-freak`、`deep-reflect`、`proposal-discussion`、`decision-clarity`、`ascetic-breaker`、`skill-comply`、`skill-optimizer`、`skill-router`、`skill-security-audit`、`workflow-guidance`、`skill-list-docx`、`filing-bug-reports`、`using-skills`、`using-superpowers`、`writing-skills`、`skill-creator`、`skill-issue`、`find-skills`、`define-goal`
+**现有**：`ai-collab-v2`、`ai-kingdom`、`four-node-handoff`、`project-conversation`、`skill-selection`、`ai-workbench-entry`、`source-command-menu`、`4-role-dev-pipeline`、`pre-work-alignment`、`design-and-plan`、`adaptive-dispatch`、`capability-dispatch`、`experience-capture`、`experience-retrieve`、`neat-freak`、`deep-reflect`、`proposal-discussion`、`decision-clarity`、`ascetic-breaker`、`skill-comply`、`skill-optimizer`、`skill-router`、`skill-security-audit`、`workflow-guidance`、`skill-list-docx`、`filing-bug-reports`、`using-skills`、`using-superpowers`、`writing-skills`、`skill-creator`、`skill-issue`、`find-skills`、`define-goal`、`cavecrew`、`caveman`、`caveman-compress`、`caveman-stats`、`megacave`、`ultracave`、`cavecrew-juliusbrussee`、`caveman-juliusbrussee`、`caveman-commit`、`caveman-compress-juliusbrussee`、`caveman-discover`、`caveman-evidence-review`、`caveman-explore`、`caveman-help`、`caveman-learn`、`caveman-manage`、`caveman-optimize`、`caveman-review`、`caveman-setup`、`caveman-stats-juliusbrussee`、`investigate-first`、`lean-build`、`megacave-juliusbrussee`、`migration`、`safe-refactor`、`surgical-patch`、`ultracave-juliusbrussee`、`verify-and-stop`
 
 **输入自 / 输出到**：— → 全部
 
@@ -96,7 +96,7 @@
 
 **定位**：检索→精读→写作→配图→润色→审稿→回复→转 Word/PPT。
 
-**现有**：`academic-search`、`academic-cite`、`academic-read`、`academic-write`、`academic-polish`、`academic-figure`、`academic-review`、`academic-response`、`academic-data`、`academic-ppt`、`nature-downloader`、`nature-ref-verifier`、`nature-paper-xray`、`nature-paper-card`、`nature-paper-trans`、`nature-literature-pipeline`、`nature-statistics`、`nature-paper2word`、`nature-image2ppt`、`nature-shared`、`nature-proposal-writer`、`paper-spine`
+**现有**：`academic-search`、`academic-cite`、`academic-read`、`academic-write`、`academic-polish`、`academic-figure`、`academic-review`、`academic-response`、`academic-data`、`academic-ppt`、`nature-downloader`、`nature-ref-verifier`、`nature-paper-xray`、`nature-paper-card`、`nature-paper-trans`、`nature-literature-pipeline`、`nature-statistics`、`nature-paper2word`、`nature-image2ppt`、`nature-shared`、`nature-proposal-writer`、`paper-spine`、`academic-paper`、`academic-paper-reviewer`、`academic-pipeline`、`deep-research`、`sr-screener`
 
 **输入自 / 输出到**：R8 → R4、R13、R15
 
@@ -156,7 +156,7 @@
 
 **定位**：笔记、画布、网页提取、读书、资讯、第二大脑。
 
-**现有**：`obsidian`、`obsidian-cli`、`obsidian-bases`、`obsidian-markdown`、`obsidian-headless`、`json-canvas`、`defuddle`、`weread-skills`、`aihot`、`github-ip-finder`、`knap`、`graphify`
+**现有**：`obsidian`、`obsidian-cli`、`obsidian-bases`、`obsidian-markdown`、`obsidian-headless`、`json-canvas`、`defuddle`、`weread-skills`、`aihot`、`github-ip-finder`、`knap`、`graphify`、`understand`、`understand-chat`、`understand-dashboard`、`understand-diff`、`understand-domain`、`understand-explain`、`understand-figma`、`understand-knowledge`、`understand-onboard`
 
 **输入自 / 输出到**：R7 → R0、R2、R10、R12
 
@@ -188,7 +188,7 @@
 
 **定位**：把能力接到 DSH 本体、浏览器、钉钉、低代码、n8n。
 
-**现有**：`dsh-genui`、`dsh-plugin-install`、`ruflo`、`agent-bus`、`browser-skill`、`dingtalk-unified`、`openviking`、`yao-engine`、`nocobase`、`modlens`、`distilly`、`xiaoe-entitlement-query`、`ima-skills`、`openai-docs`
+**现有**：`dsh-genui`、`dsh-plugin-install`、`ruflo`、`agent-bus`、`browser-skill`、`dingtalk-unified`、`openviking`、`yao-engine`、`nocobase`、`modlens`、`distilly`、`xiaoe-entitlement-query`、`ima-skills`、`openai-docs`、`release`、`ctx-doctor`、`ctx-stats`、`ctx-upgrade`、`ctx-doctor-mksglu`、`ctx-stats-mksglu`、`ctx-upgrade-mksglu`
 
 **输入自 / 输出到**：R1 → R6、R8、R10、R11
 
@@ -205,7 +205,7 @@
 
 **定位**：SQL/表格 → 清洗 → 指标 → 图 → 业务结论/看板。
 
-**现有**：`officecli-data-dashboard`、`math-modeling-figures`、`xlsx`
+**现有**：`officecli-data-dashboard`、`math-modeling-figures`、`xlsx`、`user-research-skill`
 
 **输入自 / 输出到**：R2、R3、R9、R11、R17 → R4、R9、R19
 
@@ -220,7 +220,7 @@
 
 **定位**：行情/财报/基金/估值/组合，从数据到决策备忘录。
 
-**现有**：`a-stock-data`、`zhengxi-views`、`officecli-financial-model`
+**现有**：`a-stock-data`、`zhengxi-views`、`officecli-financial-model`、`trader-alerts`、`trader-analyst`、`trader-broker`、`trader-budget`、`trader-entry`、`trader-exit`、`trader-news`、`trader-pelosi`、`trader-risk`、`trader-scanner`、`trader-timemachine`
 
 **输入自 / 输出到**：R8 → R4、R10、R19
 
@@ -240,7 +240,7 @@
 
 **定位**：选题→写稿→配图→分发→投放→归因→留存。
 
-**现有**：`khazix-writer`、`aihot`、`hv-analysis`、`skill-comply`、`humanizer`、`ai-visibility`、`backlink-check`、`competitor-gap`、`content-brief`、`keyword-research`、`rank-tracking`、`seo-audit`、`seo-vs-ads`
+**现有**：`khazix-writer`、`aihot`、`hv-analysis`、`skill-comply`、`humanizer`、`ai-visibility`、`backlink-check`、`competitor-gap`、`content-brief`、`keyword-research`、`rank-tracking`、`seo-audit`、`seo-vs-ads`、`release-skills`、`baoyu-article-illustrator`、`baoyu-comic`、`baoyu-compress-image`、`baoyu-cover-image`、`baoyu-danger-gemini-web`、`baoyu-danger-x-to-markdown`、`baoyu-diagram`、`baoyu-electron-extract`、`baoyu-format-markdown`、`baoyu-image-gen`、`baoyu-infographic`、`baoyu-markdown-to-html`、`baoyu-podcast-summary`、`baoyu-post-to-wechat`、`baoyu-post-to-weibo`、`baoyu-post-to-x`、`baoyu-slide-deck`、`baoyu-translate`、`baoyu-url-to-markdown`、`baoyu-wechat-summary`、`baoyu-xhs-images`、`baoyu-youtube-transcript`
 
 **输入自 / 输出到**：R6、R8、R9、R13、R15 → R11、R18、R19
 
@@ -282,7 +282,7 @@
 
 **定位**：选品/投放/详情页/库存/履约/利润，DTC 全链路。
 
-**现有**：`xiaoe-entitlement-query`
+**现有**：`xiaoe-entitlement-query`、`ecommerce-visual-copywriting-skill`
 
 **输入自 / 输出到**：R8、R10 → R8、R9、R18
 
@@ -313,7 +313,7 @@
 
 **定位**：设计系统、视觉规范、React/Next 性能、可访问性、UI 验收。
 
-**现有**：`drawio`、`dsh-genui`、`screenshot`、`taste-skill`、`unslop`、`archify`、`archify-review`、`archify-tuning`、`archify-pr`
+**现有**：`drawio`、`dsh-genui`、`screenshot`、`taste-skill`、`unslop`、`archify`、`archify-review`、`archify-tuning`、`archify-pr`、`banner-design`、`brand`、`design`、`design-system`、`slides`、`ui-styling`、`ui-ux-pro-max`、`banner-design-nextlevelbuilder`、`brand-nextlevelbuilder`、`design-nextlevelbuilder`、`design-system-nextlevelbuilder`、`slides-nextlevelbuilder`、`ui-styling-nextlevelbuilder`
 
 **输入自 / 输出到**：R1、R2、R3、R10、R15 → R4、R10、R11
 
@@ -371,7 +371,7 @@
 
 **定位**：3D、游戏、音乐、视频、动效、图片生成与理解。
 
-**现有**：`morph-ppt`、`morph-ppt-3d`、`speech`、`transcribe`、`modlens`、`directing-stickman-videos`
+**现有**：`morph-ppt`、`morph-ppt-3d`、`speech`、`transcribe`、`modlens`、`directing-stickman-videos`、`captions-overlay`、`changelog-video`、`cut-the-curve`、`motion-doctrine`、`oversized-cursor`、`seam-craft`、`captions-overlay-heygen-com`、`changelog-video-heygen-com`、`cut-the-curve-heygen-com`、`motion-doctrine-heygen-com`、`oversized-cursor-heygen-com`、`seam-craft-heygen-com`、`canopy-part-title`、`code-slice-hero`、`cuboid-carousel`、`frost-sequence-camera-orbit`、`glass-shard-title`、`orbit-card`、`wireframe-portal-title`、`figma`、`hyperframes`、`hyperframes-cli`、`hyperframes-registry`、`media-use`、`remotion-to-hyperframes`、`reverse-any-video`、`slideshow`、`style-sampling`
 
 **输入自 / 输出到**：R2、R4、R13 → R10、R13、R4
 
@@ -434,7 +434,7 @@
 
 **定位**：简历/面试/作品集；招聘侧 JD/筛选/面试题。
 
-**现有**：`user-speaking-style`
+**现有**：`user-speaking-style`、`executive-resume-writer`、`interview-prep-generator`、`job-description-analyzer`、`linkedin-profile-optimizer`、`offer-comparison-analyzer`、`portfolio-case-study-writer`、`reference-list-builder`、`academic-cv-builder`、`application-form-filler`、`career-changer-translator`、`cold-email-writer`、`cover-letter-generator`、`creative-portfolio-resume`、`executive-resume-writer-paramchoudhary`、`interview-prep-generator-paramchoudhary`、`job-description-analyzer-paramchoudhary`、`linkedin-profile-optimizer-paramchoudhary`、`offer-comparison-analyzer-paramchoudhary`、`portfolio-case-study-writer-paramchoudhary`、`reference-list-builder-paramchoudhary`、`resume-ats-optimizer`、`resume-bullet-writer`、`resume-formatter`、`resume-quantifier`、`resume-section-builder`、`resume-tailor`、`resume-version-manager`、`salary-negotiation-prep`、`tech-resume-optimizer`
 
 **输入自 / 输出到**：R10、R12 → R10、R19
 
