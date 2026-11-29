@@ -60,10 +60,14 @@
   "baoyu comic"
  ],
  "baoyu-compress-image": [
-  "baoyu compress image"
+  "baoyu compress image",
+  "压缩这张图片",
+  "图片压缩"
  ],
  "baoyu-cover-image": [
-  "baoyu cover image"
+  "baoyu cover image",
+  "做个封面图",
+  "文章封面"
  ],
  "baoyu-danger-gemini-web": [
   "baoyu danger gemini web"
@@ -190,7 +194,9 @@
   "系统性文献调研"
  ],
  "design": [
-  "design"
+  "design",
+  "设计一个 logo",
+  "brand logo design"
  ],
  "design-system": [
   "design system"
@@ -1074,7 +1080,9 @@
   "pdf",
   "提取 PDF 文字",
   "merge pdf files",
-  "pdf 转图片"
+  "pdf 转图片",
+  "把这份 PDF 转成 Word",
+  "pdf 转 word"
  ],
  "ppt-master": [
   "ppt master",

@@ -28,6 +28,10 @@ CASES = [
     ("给这篇文章配图", "baoyu-article-illustrator"),
     ("把论文做成 PPT", "academic-ppt"),
     ("做个信息图", "baoyu-infographic"),
+    ("把这份 PDF 转成 Word", "pdf"),
+    ("压缩这张图片", "baoyu-compress-image"),
+    ("做个封面图", "baoyu-cover-image"),
+    ("设计一个 logo", "design"),
 ]
 
 skills, _, rings = cb.load()
