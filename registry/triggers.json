@@ -82,7 +82,10 @@
   "baoyu image gen"
  ],
  "baoyu-infographic": [
-  "baoyu infographic"
+  "baoyu infographic",
+  "做信息图",
+  "make an infographic",
+  "高密度信息大图"
  ],
  "baoyu-markdown-to-html": [
   "baoyu markdown html"
@@ -91,7 +94,10 @@
   "baoyu podcast summary"
  ],
  "baoyu-post-to-wechat": [
-  "baoyu post wechat"
+  "baoyu post wechat",
+  "发公众号",
+  "publish to wechat",
+  "公众号排版发布"
  ],
  "baoyu-post-to-weibo": [
   "baoyu post weibo"
@@ -109,7 +115,10 @@
   "整套幻灯片图片"
  ],
  "baoyu-translate": [
-  "baoyu translate"
+  "baoyu translate",
+  "翻译这篇文章",
+  "translate to Chinese",
+  "精翻"
  ],
  "baoyu-url-to-markdown": [
   "baoyu url markdown"
@@ -118,7 +127,10 @@
   "baoyu wechat summary"
  ],
  "baoyu-xhs-images": [
-  "baoyu xhs images"
+  "baoyu xhs images",
+  "做小红书图片",
+  "xiaohongshu image cards",
+  "种草图文"
  ],
  "baoyu-youtube-transcript": [
   "baoyu youtube transcript"
@@ -160,10 +172,16 @@
   "ctx upgrade"
  ],
  "debugging-and-error-recovery": [
-  "debugging and error recovery"
+  "debugging and error recovery",
+  "这个报错怎么修",
+  "why is this failing",
+  "调试排查"
  ],
  "deep-research": [
-  "deep research"
+  "deep research",
+  "深度调研一个主题",
+  "deep research on X",
+  "系统性文献调研"
  ],
  "design": [
   "design"
@@ -181,7 +199,10 @@
   "documentation and adrs"
  ],
  "docx": [
-  "docx"
+  "docx",
+  "生成 Word 文档",
+  "create a docx report",
+  "python-docx 写报告"
  ],
  "dsh-genui": [
   "dsh genui"
@@ -263,7 +284,10 @@
   "nocobase"
  ],
  "notion-knowledge-capture": [
-  "notion knowledge capture"
+  "notion knowledge capture",
+  "把这段存进 Notion",
+  "capture to notion",
+  "notion 页面"
  ],
  "notion-meeting-intelligence": [
   "notion meeting intelligence"
@@ -275,7 +299,10 @@
   "notion spec implementation"
  ],
  "obsidian": [
-  "obsidian"
+  "obsidian",
+  "往 Obsidian 记笔记",
+  "obsidian vault 操作",
+  "obsidian 搜索"
  ],
  "officecli": [
   "officecli"
@@ -358,7 +385,10 @@
   "ruflo"
  ],
  "screenshot": [
-  "screenshot"
+  "screenshot",
+  "截个屏",
+  "take a screenshot",
+  "屏幕截图"
  ],
  "security-best-practices": [
   "security best practices"
@@ -382,7 +412,10 @@
   "simplify codebase"
  ],
  "skill-creator": [
-  "skill creator"
+  "skill creator",
+  "做一个新 skill",
+  "create a skill",
+  "写 SKILL.md"
  ],
  "skill-list-docx": [
   "skill list docx"
@@ -473,7 +506,10 @@
   "using skills"
  ],
  "vercel-deploy": [
-  "vercel deploy"
+  "vercel deploy",
+  "部署到 Vercel",
+  "deploy to vercel",
+  "vercel 上线"
  ],
  "winui-app": [
   "winui app"
@@ -488,7 +524,10 @@
   "xiaoe entitlement query"
  ],
  "xlsx": [
-  "xlsx"
+  "xlsx",
+  "用代码生成 Excel",
+  "openpyxl 写表格",
+  "create xlsx with python"
  ],
  "yao-engine": [
   "yao engine"
@@ -510,7 +549,9 @@
  ],
  "github-ip-finder": [
   "github finder",
-  "GitHub 连不上"
+  "GitHub 连不上",
+  "github dns 配置",
+  "hosts 加 github"
  ],
  "interrogative-learning": [
   "interrogative learning",
@@ -592,7 +633,10 @@
  ],
  "academic-cite": [
   "academic cite",
-  "加引用"
+  "加引用",
+  "给这段加引用",
+  "add citations to this text",
+  "找 Nature 文献支持"
  ],
  "academic-data": [
   "academic data",
@@ -600,15 +644,24 @@
  ],
  "academic-figure": [
   "academic figure",
-  "配图"
+  "配图",
+  "画论文配图",
+  "make a publication figure",
+  "科研绘图"
  ],
  "academic-polish": [
   "academic polish",
-  "论文润色"
+  "论文润色",
+  "润色这段英文",
+  "polish this paragraph",
+  "改写学术表达"
  ],
  "academic-ppt": [
   "academic ppt",
-  "论文做 PPT"
+  "论文做 PPT",
+  "把论文做成 PPT",
+  "journal club slides",
+  "论文汇报幻灯片"
  ],
  "academic-read": [
   "academic read",
@@ -620,7 +673,10 @@
  ],
  "academic-response": [
   "academic response",
-  "回审稿意见"
+  "回审稿意见",
+  "回复审稿意见",
+  "respond to reviewers",
+  "逐点回复"
  ],
  "academic-review": [
   "academic review",
@@ -737,7 +793,10 @@
  ],
  "code-review": [
   "code review",
-  "代码审查"
+  "代码审查",
+  "帮我 review 这段代码",
+  "review my diff",
+  "代码评审"
  ],
  "define-goal": [
   "define goal",
@@ -857,7 +916,10 @@
  ],
  "test-driven-development": [
   "test driven development",
-  "测试驱动"
+  "测试驱动",
+  "先写测试再实现",
+  "TDD this feature",
+  "补单元测试"
  ],
  "testing-simulink-models": [
   "testing simulink models",
@@ -901,7 +963,10 @@
  ],
  "cloudflare-deploy": [
   "cloudflare deploy",
-  "Cloudflare 部署"
+  "Cloudflare 部署",
+  "部署到 Cloudflare",
+  "deploy workers",
+  "cloudflare pages"
  ],
  "decision-clarity": [
   "decision clarity",
@@ -992,7 +1057,10 @@
   "Word 表单"
  ],
  "pdf": [
-  "pdf"
+  "pdf",
+  "提取 PDF 文字",
+  "merge pdf files",
+  "pdf 转图片"
  ],
  "ppt-master": [
   "ppt master",
@@ -1012,7 +1080,10 @@
  ],
  "skill-issue": [
   "skill issue",
-  "查为何不触发"
+  "查为何不触发",
+  "为什么这个 skill 不触发",
+  "why is my skill not firing",
+  "skill 碰撞检查"
  ],
  "skill-optimizer": [
   "skill optimizer",
@@ -1038,5 +1109,15 @@
  "writing-skills": [
   "writing skills",
   "写/改 skill"
+ ],
+ "office": [
+  "处理 Office 文件",
+  "convert docx to pdf",
+  "office 文件转换"
+ ],
+ "mermaid": [
+  "画流程图",
+  "mermaid diagram",
+  "时序图"
  ]
 }
