@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+﻿#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
 capability-broker MCP server (stdio, zero-dependency, read-only).
@@ -37,6 +37,7 @@ TOOLS = [
                 "query": {"type": "string", "minLength": 1, "maxLength": 512},
                 "ring": {"type": "string", "pattern": "^R([0-9]|1[0-9])$"},
                 "limit": {"type": "integer", "minimum": 1, "maximum": 20, "default": 5},
+                "include_archived": {"type": "boolean", "default": False},
             },
             "required": ["query"],
         },
@@ -57,6 +58,15 @@ TOOLS = [
             "type": "object",
             "properties": {"goal": {"type": "string", "minLength": 1, "maxLength": 2048}},
             "required": ["goal"],
+        },
+    },
+    {
+        "name": "load_skill",
+        "description": "启用一个已归档 skill：移回 .agents/skills 并在 .claude/.codex 建 junction。会改文件系统。",
+        "inputSchema": {
+            "type": "object",
+            "properties": {"skill_id": {"type": "string", "minLength": 1, "maxLength": 128}},
+            "required": ["skill_id"],
         },
     },
     {
@@ -94,7 +104,9 @@ def call_tool(name, args):
             limit = int(args.get("limit", 5))
         except Exception:
             return {"ok": False, "code": "BAD_LIMIT", "detail": "limit 必须是整数"}
-        return cb.search(q, ring, limit, skills, rings)
+        return cb.search(q, ring, limit, skills, rings, bool(args.get("include_archived")))
+    if name == "load_skill":
+        return cb.load_skill(args.get("skill_id", ""))
     if name == "check_overlap":
         return cb.overlap(args.get("target", ""), skills, cands)
     if name == "plan_task":
@@ -169,3 +181,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+

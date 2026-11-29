@@ -1,19 +1,20 @@
 ﻿id,name_zh,category,repo,confidence,license,drift,roots,broken,canonical_root,basis
 _references,,,,LOCAL,,identical,1,False,claude,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 a-stock-data,,,simonlin1212/a-stock-data,CITED,UNVERIFIED,identical,4,False,agents,SKILL.md 引用
+academic-cv-builder,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 academic-paper,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 academic-paper-reviewer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 academic-pipeline,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-ai-kingdom,,,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
+ai-kingdom,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 ai-visibility,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 ai-workbench-entry,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
+application-form-filler,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 archify,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 archify-pr,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 archify-review,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 archify-tuning,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 backlink-check,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 banner-design,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-banner-design-nextlevelbuilder,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 baoyu-article-illustrator,,,JimLiu/baoyu-skills,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
 baoyu-comic,,,JimLiu/baoyu-skills,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
 baoyu-compress-image,,,JimLiu/baoyu-skills,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
@@ -37,7 +38,6 @@ baoyu-wechat-summary,,,JimLiu/baoyu-skills,CITED,,identical,3,False,agents,SKILL
 baoyu-xhs-images,,,JimLiu/baoyu-skills,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
 baoyu-youtube-transcript,,,JimLiu/baoyu-skills,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
 brand,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-brand-nextlevelbuilder,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 caveman,,,akramsystems/caveman,MARKETPLACE_EXACT,,identical,3,False,agents,plugin-directory 精确同名: caveman
 caveman-commit,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 caveman-help,,,JuliusBrussee/caveman,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
@@ -47,17 +47,12 @@ competitor-gap,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical
 content-brief,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 cover-letter-generator,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-doctor,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-ctx-doctor-mksglu,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-stats,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-ctx-stats-mksglu,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-upgrade,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-ctx-upgrade-mksglu,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 debugging-and-error-recovery,,,addyosmani/agent-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 deep-research,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 design,,,anthropics/knowledge-work-plugins,MARKETPLACE_EXACT,MIT,identical,3,False,agents,plugin-directory 精确同名: Design
-design-nextlevelbuilder,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 design-system,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-design-system-nextlevelbuilder,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 directing-stickman-videos,,,kaomei/stickman-video-director,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 dispatching-parallel-agents,,,obra/superpowers,REPO_LISTED,MIT,identical,5,False,agents,本地 clone skills/*（using-skills、plan-execute 为本地改名）
 documentation-and-adrs,,,addyosmani/agent-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
@@ -78,11 +73,10 @@ interview-prep-generator,,,,UNKNOWN,,identical,3,False,agents,无安装记录、
 jupyter-notebook,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 keyword-research,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 linear,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-math-auto-max,,,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,4,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
-math-modeling-thinking,,,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
+math-auto-max,,,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,4,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
+math-modeling-thinking,,,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 media-use,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 migrate-to-codex,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-mp-code-review,,,mattpocock/skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 mp-codebase-design,,,mattpocock/skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 mp-diagnosing-bugs,,,mattpocock/skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 mp-implement,,,mattpocock/skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
@@ -104,7 +98,7 @@ picgo-upload,,,Molunerfinn/PicGo,INFERRED,UNVERIFIED,identical,4,False,agents,Pi
 playwright-interactive,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 ppt-fast-delivery,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 pptx,,,anthropics/skills,REPO_LISTED,mixed: document skills Proprietary; rest Apache-2.0,different,5,False,agents,repo tree skills/ 列出同名目录；document skills 为 Proprietary
-pre-work-alignment,,,,LOCAL,,different,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
+pre-work-alignment,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 project-conversation,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 rank-tracking,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 release,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
@@ -125,11 +119,10 @@ sentry,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree
 seo-audit,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 seo-vs-ads,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 simplify-codebase,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
-skill-creator,,,anthropics/skills,REPO_LISTED,mixed: document skills Proprietary; rest Apache-2.0,different,5,False,agents,repo tree skills/ 列出同名目录；document skills 为 Proprietary
+skill-creator,,,anthropics/skills,REPO_LISTED,mixed: document skills Proprietary; rest Apache-2.0,identical,5,False,agents,repo tree skills/ 列出同名目录；document skills 为 Proprietary
 skill-list-docx,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
-skill-selection,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
+skill-selection,,,,LOCAL,,different,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 slides,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-slides-nextlevelbuilder,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 slideshow,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 source-command-menu,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 special-language-weak,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
@@ -139,7 +132,6 @@ taste-skill,,,Leonxlnx/taste-skill,VERIFIED_LOCAL,MIT,identical,3,False,agents,2
 test-value,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 transcribe,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 ui-styling,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-ui-styling-nextlevelbuilder,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ui-ux-pro-max,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 understand,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 understand-chat,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
@@ -151,18 +143,17 @@ understand-figma,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本�
 understand-knowledge,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 understand-onboard,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 unslop,,,heydamir/unslop,VERIFIED_LOCAL,CC-BY-4.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
-user-research-skill,,,cookiy-ai/user-research-skill,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
 user-speaking-style,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 using-skills,,,obra/superpowers,REPO_LISTED,MIT,identical,5,False,agents,本地 clone skills/*（using-skills、plan-execute 为本地改名）
 vercel-deploy,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 winui-app,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-workflow-guidance,,,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
+workflow-guidance,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 wps-office-suite__skillhub,,,,MARKETPLACE,,identical,4,False,agents,目录后缀 __skillhub；skillhub.cn 有同名 skill 页
 xiaoe-entitlement-query,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
-xlsx,,,anthropics/skills,REPO_LISTED,mixed: document skills Proprietary; rest Apache-2.0,identical,5,False,agents,repo tree skills/ 列出同名目录；document skills 为 Proprietary
+xlsx,,,anthropics/skills,REPO_LISTED,mixed: document skills Proprietary; rest Apache-2.0,different,5,False,agents,repo tree skills/ 列出同名目录；document skills 为 Proprietary
 yao-engine,,,yaoapp/yao,INFERRED,UNVERIFIED,identical,4,False,agents,yao 低代码引擎上游，仓库名推断
 yeet,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-aihot,AI 日报,🌱 生活,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
+aihot,AI 日报,🌱 生活,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 cangjie-skill,拆书成技能,🌱 生活,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 defuddle,网页提取,🌱 生活,kepano/obsidian-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone skills/* 同名
 github-ip-finder,GitHub 连不上,🌱 生活,521xueweihan/GitHub520,VERIFIED_LOCAL,,identical,5,False,agents,.claude/skill-sources.json
@@ -175,9 +166,9 @@ obsidian-cli,Obsidian 笔记,🌱 生活,kepano/obsidian-skills,REPO_LISTED,MIT,
 obsidian-headless,Obsidian 无头同步,🌱 生活,obsidianmd/obsidian-skills,INFERRED,UNVERIFIED,identical,5,False,agents,plugin-directory listing obsidian / obsidian-headless
 obsidian-markdown,Obsidian 语法,🌱 生活,kepano/obsidian-skills,REPO_LISTED,MIT,different,5,False,agents,本地 clone skills/* 同名
 trae-learning-prompts,怎么学,🌱 生活,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
-weread-skills,微信读书,🌱 生活,Tencent/WeChatReading,VERIFIED_LOCAL,UNVERIFIED,different,5,False,agents,.skill-lock.json
+weread-skills,微信读书,🌱 生活,Tencent/WeChatReading,VERIFIED_LOCAL,UNVERIFIED,identical,5,False,agents,.skill-lock.json
 zhengxi-views,投资观点,🌱 生活,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
-1start-mathmodel,启动数模流程,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
+1start-mathmodel,启动数模流程,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 2analysis-modeling,赛题分析建模,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 3coding-visual,编程求解出图,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 4drawio,技术路线图,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
@@ -185,30 +176,30 @@ zhengxi-views,投资观点,🌱 生活,,LOCAL,,identical,5,False,agents,机器�
 6verity,验证验收,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 academic-cite,加引用,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 academic-data,数据可用性声明,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
-academic-figure,配图,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
+academic-figure,配图,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,different,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 academic-polish,论文润色,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 academic-ppt,论文做 PPT,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
-academic-read,读论文,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
+academic-read,读论文,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,different,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 academic-response,回审稿意见,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
-academic-review,模拟审稿,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
+academic-review,模拟审稿,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,different,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 academic-search,找文献,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
-academic-write,论文写作,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
+academic-write,论文写作,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,different,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 math-modeling-algorithms,算法选型,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 math-modeling-code-library,代码库,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
-math-modeling-figures,出图,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
-math-modeling-prompt-templates,提示词模板,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
-math-modeling-prompts,调 DeepSeek 求解,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
+math-modeling-figures,出图,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
+math-modeling-prompt-templates,提示词模板,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
+math-modeling-prompts,调 DeepSeek 求解,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 nature-downloader,文献下载,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,different,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 nature-image2ppt,图片转 PPT,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 nature-literature-pipeline,文献流水线,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 nature-paper-card,精读卡,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
-nature-paper-trans,论文翻译,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
+nature-paper-trans,论文翻译,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,different,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 nature-paper-xray,精读 X-ray,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 nature-paper2word,转 Word,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 nature-ref-verifier,引用验证,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 nature-shared,（共享包）,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
 nature-statistics,统计审查,🏆 比赛,Yuan1z0825/nature-skills,REPO_LISTED,MIT,identical,5,False,agents,本地 clone + 仓库 skills/ 列表（nature-downloader / nature-paper2word 已核实）
-paper-figure-mining,挖别人论文的图,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
+paper-figure-mining,挖别人论文的图,🏆 比赛,jihe520/MathModelAgent,INFERRED,UNVERIFIED,different,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 paper-spine,搭论文骨架,🏆 比赛,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 4-role-dev-pipeline,四角色流水线,💻 代码,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 aspnet-core,ASP.NET Core,💻 代码,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
@@ -236,7 +227,7 @@ ponytail-debt,收技术债,💻 代码,DietrichGebert/ponytail,REPO_LISTED,MIT,i
 ponytail-gain,ponytail 收益,💻 代码,DietrichGebert/ponytail,REPO_LISTED,MIT,identical,5,False,agents,本地 marketplace clone skills/* 同名
 ponytail-help,ponytail 速查,💻 代码,DietrichGebert/ponytail,REPO_LISTED,MIT,identical,5,False,agents,本地 marketplace clone skills/* 同名
 ponytail-review,查过度工程,💻 代码,DietrichGebert/ponytail,REPO_LISTED,MIT,identical,5,False,agents,本地 marketplace clone skills/* 同名
-simulating-simulink-models,跑 Simulink,💻 代码,matlab/simulink-agentic-toolkit,INFERRED,MathWorks BSD-3-Clause,identical,5,False,agents,MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks
+simulating-simulink-models,跑 Simulink,💻 代码,matlab/simulink-agentic-toolkit,INFERRED,MathWorks BSD-3-Clause,different,5,False,agents,MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks
 simulink-debug-commandline,Simulink 调试,💻 代码,matlab/simulink-agentic-toolkit,INFERRED,MathWorks BSD-3-Clause,identical,5,False,agents,MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks
 simulink-interactions,Simulink 当前上下文,💻 代码,matlab/simulink-agentic-toolkit,INFERRED,MathWorks BSD-3-Clause,identical,5,False,agents,MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks
 simulink-profile-initialization,Simulink 初始化分析,💻 代码,matlab/simulink-agentic-toolkit,INFERRED,MathWorks BSD-3-Clause,identical,5,False,agents,MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks
@@ -246,7 +237,7 @@ specifying-mbd-algorithms,算法规格（MBD）,💻 代码,matlab/simulink-agen
 specifying-plant-models,被控对象规格,💻 代码,matlab/simulink-agentic-toolkit,INFERRED,MathWorks BSD-3-Clause,identical,5,False,agents,MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks
 systematic-debugging,系统性调试,💻 代码,obra/superpowers,REPO_LISTED,MIT,different,5,False,agents,本地 clone skills/*（using-skills、plan-execute 为本地改名）
 test-driven-development,测试驱动,💻 代码,obra/superpowers,REPO_LISTED,MIT,different,5,False,agents,本地 clone skills/*（using-skills、plan-execute 为本地改名）
-testing-simulink-models,Simulink 测试,💻 代码,matlab/simulink-agentic-toolkit,INFERRED,MathWorks BSD-3-Clause,identical,5,False,agents,MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks
+testing-simulink-models,Simulink 测试,💻 代码,matlab/simulink-agentic-toolkit,INFERRED,MathWorks BSD-3-Clause,different,5,False,agents,MathWorks 官方 agentic toolkit（skills-catalog），技能 frontmatter 署名 MathWorks
 using-git-worktrees,隔离工作区,💻 代码,obra/superpowers,REPO_LISTED,MIT,different,5,False,agents,本地 clone skills/*（using-skills、plan-execute 为本地改名）
 verification-before-completion,完工前验证,💻 代码,obra/superpowers,REPO_LISTED,MIT,identical,5,False,agents,本地 clone skills/*（using-skills、plan-execute 为本地改名）
 nature-proposal-writer,开题报告,📚 学术论文,,LOCAL,MIT,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
@@ -270,14 +261,14 @@ hv-analysis,横纵分析,🛠️ 干活,,LOCAL,,different,5,False,agents,机器�
 markitdown-skill,文档转 MD,🛠️ 干活,microsoft/markitdown,CITED,MIT,identical,4,False,agents,SKILL.md 引用
 minimax-docx,Word（.NET OpenXML）,🛠️ 干活,MiniMaxAI/minimax-docx,INFERRED,MIT,identical,4,False,agents,frontmatter metadata.author: MiniMaxAI；未找到公开仓库
 modlens,视觉桥接,🛠️ 干活,liustack/modlens,INFERRED,UNVERIFIED,identical,4,False,agents,npm @liustack/modlens，仓库名按 scope 推断
-morph-ppt,动效 PPT,🛠️ 干活,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
-morph-ppt-3d,3D PPT,🛠️ 干活,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
+morph-ppt,动效 PPT,🛠️ 干活,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
+morph-ppt-3d,3D PPT,🛠️ 干活,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 neat-freak,整理文档,🛠️ 干活,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
-officecli-academic-paper,学术 Word 论文,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,different,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
-officecli-data-dashboard,数据看板,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,different,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
-officecli-financial-model,财务模型,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,different,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
-officecli-pitch-deck,融资 PPT,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,different,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
-officecli-word-form,Word 表单,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,different,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
+officecli-academic-paper,学术 Word 论文,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,identical,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
+officecli-data-dashboard,数据看板,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,identical,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
+officecli-financial-model,财务模型,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,identical,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
+officecli-pitch-deck,融资 PPT,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,identical,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
+officecli-word-form,Word 表单,🛠️ 干活,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,identical,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
 pdf,PDF,🛠️ 干活,anthropics/skills,REPO_LISTED,mixed: document skills Proprietary; rest Apache-2.0,identical,5,False,agents,repo tree skills/ 列出同名目录；document skills 为 Proprietary
 ppt-master,PPT 工作流,🛠️ 干活,hugohe3/ppt-master,CITED,UNVERIFIED,identical,5,False,agents,SKILL.md 引用
 prd,产品需求文档,🛠️ 干活,snarktank/ralph,VERIFIED_LOCAL,MIT,identical,5,False,agents,本地 clone skills/prd

@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-29",
-  "count": 290,
+  "count": 281,
   "skills": [
     {
       "id": "_references",
@@ -97,6 +97,55 @@
       ]
     },
     {
+      "id": "academic-cv-builder",
+      "name_zh": "",
+      "category": "",
+      "subcategory": "",
+      "one_liner": "",
+      "description": "Format CVs for academic positions with publications, grants, and teaching",
+      "version_field": "",
+      "license_field": "",
+      "broken": false,
+      "canonical_root": "agents",
+      "present_roots": [
+        "agents",
+        "claude",
+        "codex"
+      ],
+      "root_count": 3,
+      "distinct_hashes": 1,
+      "drift": "identical",
+      "roots": {
+        "agents": {
+          "sha256": "31fec0edc0db38bba95f305574443eecc88de319c0ea9c38b87ccd818b768a4b",
+          "files": 1,
+          "bytes": 10012
+        },
+        "claude": {
+          "sha256": "31fec0edc0db38bba95f305574443eecc88de319c0ea9c38b87ccd818b768a4b",
+          "files": 1,
+          "bytes": 10012
+        },
+        "codex": {
+          "sha256": "31fec0edc0db38bba95f305574443eecc88de319c0ea9c38b87ccd818b768a4b",
+          "files": 1,
+          "bytes": 10012
+        }
+      },
+      "source": {
+        "repo": null,
+        "repo_url": null,
+        "commit": "",
+        "license": null,
+        "license_basis": null,
+        "local_clone": "",
+        "confidence": "UNKNOWN",
+        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
+        "marketplace": null
+      },
+      "cited_repos": []
+    },
+    {
       "id": "academic-paper",
       "name_zh": "",
       "category": "",
@@ -117,19 +166,19 @@
       "drift": "identical",
       "roots": {
         "agents": {
-          "sha256": "21b70d8df9c1d33dad71ccb119f3819c8a98579e88f56ba1645de38da2a96e37",
-          "files": 63,
-          "bytes": 1120972
+          "sha256": "1f9d3fe042817f7a5f11189a1119724d898bffd7ff4d3245511a648685d18924",
+          "files": 65,
+          "bytes": 1264751
         },
         "claude": {
-          "sha256": "21b70d8df9c1d33dad71ccb119f3819c8a98579e88f56ba1645de38da2a96e37",
-          "files": 63,
-          "bytes": 1120972
+          "sha256": "1f9d3fe042817f7a5f11189a1119724d898bffd7ff4d3245511a648685d18924",
+          "files": 65,
+          "bytes": 1264751
         },
         "codex": {
-          "sha256": "21b70d8df9c1d33dad71ccb119f3819c8a98579e88f56ba1645de38da2a96e37",
-          "files": 63,
-          "bytes": 1120972
+          "sha256": "1f9d3fe042817f7a5f11189a1119724d898bffd7ff4d3245511a648685d18924",
+          "files": 65,
+          "bytes": 1264751
         }
       },
       "source": {
@@ -166,19 +215,19 @@
       "drift": "identical",
       "roots": {
         "agents": {
-          "sha256": "512c828df5409402d7687e220dc60149588cdd1f70458fc7c21a7bfb1a22cd26",
-          "files": 29,
-          "bytes": 681610
+          "sha256": "c3321e020727619cb8badfd378cd9939022630fa38d6720f477d0d48255a1ea4",
+          "files": 30,
+          "bytes": 737629
         },
         "claude": {
-          "sha256": "512c828df5409402d7687e220dc60149588cdd1f70458fc7c21a7bfb1a22cd26",
-          "files": 29,
-          "bytes": 681610
+          "sha256": "c3321e020727619cb8badfd378cd9939022630fa38d6720f477d0d48255a1ea4",
+          "files": 30,
+          "bytes": 737629
         },
         "codex": {
-          "sha256": "512c828df5409402d7687e220dc60149588cdd1f70458fc7c21a7bfb1a22cd26",
-          "files": 29,
-          "bytes": 681610
+          "sha256": "c3321e020727619cb8badfd378cd9939022630fa38d6720f477d0d48255a1ea4",
+          "files": 30,
+          "bytes": 737629
         }
       },
       "source": {
@@ -262,8 +311,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "580e40242dfd7a4e14df18f6f2ab1be610cbe4c52144c1b96bb67207f32e5960",
@@ -271,9 +320,9 @@
           "bytes": 18754
         },
         "claude": {
-          "sha256": "c1e4d0854aff5473dc39e90cd2d4f5fae1272652a366dfe74f6d9a125c5e8066",
+          "sha256": "580e40242dfd7a4e14df18f6f2ab1be610cbe4c52144c1b96bb67207f32e5960",
           "files": 11,
-          "bytes": 18755
+          "bytes": 18754
         },
         "ccswitch": {
           "sha256": "580e40242dfd7a4e14df18f6f2ab1be610cbe4c52144c1b96bb67207f32e5960",
@@ -410,6 +459,55 @@
         "local_clone": "",
         "confidence": "LOCAL",
         "basis": "机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）",
+        "marketplace": null
+      },
+      "cited_repos": []
+    },
+    {
+      "id": "application-form-filler",
+      "name_zh": "",
+      "category": "",
+      "subcategory": "",
+      "one_liner": "",
+      "description": "Fill out job application form fields with context-aware, tailored answers drawn from the candidate's CV and the job description",
+      "version_field": "",
+      "license_field": "",
+      "broken": false,
+      "canonical_root": "agents",
+      "present_roots": [
+        "agents",
+        "claude",
+        "codex"
+      ],
+      "root_count": 3,
+      "distinct_hashes": 1,
+      "drift": "identical",
+      "roots": {
+        "agents": {
+          "sha256": "5ff945677afdabbcd3893420f01de1f4935482f1901fe67eb44cc98222d181af",
+          "files": 1,
+          "bytes": 8331
+        },
+        "claude": {
+          "sha256": "5ff945677afdabbcd3893420f01de1f4935482f1901fe67eb44cc98222d181af",
+          "files": 1,
+          "bytes": 8331
+        },
+        "codex": {
+          "sha256": "5ff945677afdabbcd3893420f01de1f4935482f1901fe67eb44cc98222d181af",
+          "files": 1,
+          "bytes": 8331
+        }
+      },
+      "source": {
+        "repo": null,
+        "repo_url": null,
+        "commit": "",
+        "license": null,
+        "license_basis": null,
+        "local_clone": "",
+        "confidence": "UNKNOWN",
+        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
         "marketplace": null
       },
       "cited_repos": []
@@ -661,55 +759,6 @@
     },
     {
       "id": "banner-design",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn",
-      "version_field": "",
-      "license_field": "MIT",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "7dcd32451ad9d68e79d5bd8ac5124c34e296c91ffccff8513ed4f084f97cfede",
-          "files": 2,
-          "bytes": 12327
-        },
-        "claude": {
-          "sha256": "7dcd32451ad9d68e79d5bd8ac5124c34e296c91ffccff8513ed4f084f97cfede",
-          "files": 2,
-          "bytes": 12327
-        },
-        "codex": {
-          "sha256": "7dcd32451ad9d68e79d5bd8ac5124c34e296c91ffccff8513ed4f084f97cfede",
-          "files": 2,
-          "bytes": 12327
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": "MIT",
-        "license_basis": "SKILL.md frontmatter license",
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
-      "id": "banner-design-nextlevelbuilder",
       "name_zh": "",
       "category": "",
       "subcategory": "",
@@ -1577,7 +1626,7 @@
       "category": "",
       "subcategory": "",
       "one_liner": "",
-      "description": "Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to \"create slides\", \"make a presentation\", \"generate deck\", \"slide deck\", or \"PPT\".",
+      "description": "Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to \"create slides\", \"make a presentation\", \"generate deck\", \"slide deck\", or \"PPT\". ",
       "version_field": "1.117.4",
       "license_field": "",
       "broken": false,
@@ -1592,19 +1641,19 @@
       "drift": "identical",
       "roots": {
         "agents": {
-          "sha256": "ddee7e70826a7351cf8d7375a066eed9d1a560e466166d82d0634931b9bc4fd5",
-          "files": 35,
-          "bytes": 129825
+          "sha256": "49b352f3d40d7ce692e92b8c9caba6cd5e49f53cd7e18e5ab7bcb9b8cd1cbb75",
+          "files": 36,
+          "bytes": 149930
         },
         "claude": {
-          "sha256": "ddee7e70826a7351cf8d7375a066eed9d1a560e466166d82d0634931b9bc4fd5",
-          "files": 35,
-          "bytes": 129825
+          "sha256": "49b352f3d40d7ce692e92b8c9caba6cd5e49f53cd7e18e5ab7bcb9b8cd1cbb75",
+          "files": 36,
+          "bytes": 149930
         },
         "codex": {
-          "sha256": "ddee7e70826a7351cf8d7375a066eed9d1a560e466166d82d0634931b9bc4fd5",
-          "files": 35,
-          "bytes": 129825
+          "sha256": "49b352f3d40d7ce692e92b8c9caba6cd5e49f53cd7e18e5ab7bcb9b8cd1cbb75",
+          "files": 36,
+          "bytes": 149930
         }
       },
       "source": {
@@ -1928,55 +1977,6 @@
       "cited_repos": []
     },
     {
-      "id": "brand-nextlevelbuilder",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
-      "version_field": "",
-      "license_field": "",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "84da888d23301534e5fdd3ae27a51323bfb75a446df13f0f242934c03eb0046a",
-          "files": 18,
-          "bytes": 112670
-        },
-        "claude": {
-          "sha256": "84da888d23301534e5fdd3ae27a51323bfb75a446df13f0f242934c03eb0046a",
-          "files": 18,
-          "bytes": 112670
-        },
-        "codex": {
-          "sha256": "84da888d23301534e5fdd3ae27a51323bfb75a446df13f0f242934c03eb0046a",
-          "files": 18,
-          "bytes": 112670
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": null,
-        "license_basis": null,
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
       "id": "caveman",
       "name_zh": "",
       "category": "",
@@ -2196,18 +2196,18 @@
       "roots": {
         "agents": {
           "sha256": "bf8aed920c98c5636a6d3417a09ab23cc33b0e5fc05853fc9744e12f36183366",
-          "files": 3,
-          "bytes": 49935
+          "files": 4,
+          "bytes": 71585
         },
         "claude": {
           "sha256": "bf8aed920c98c5636a6d3417a09ab23cc33b0e5fc05853fc9744e12f36183366",
-          "files": 3,
-          "bytes": 49935
+          "files": 4,
+          "bytes": 71585
         },
         "codex": {
           "sha256": "bf8aed920c98c5636a6d3417a09ab23cc33b0e5fc05853fc9744e12f36183366",
-          "files": 3,
-          "bytes": 49935
+          "files": 4,
+          "bytes": 71585
         }
       },
       "source": {
@@ -2420,55 +2420,6 @@
       "cited_repos": []
     },
     {
-      "id": "ctx-doctor-mksglu",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Check that context-mode is installed and working, as a table.",
-      "version_field": "",
-      "license_field": "",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "8712881622c9905aa4836af50d903042d34a91506264e459bc7839331f6f0192",
-          "files": 1,
-          "bytes": 250
-        },
-        "claude": {
-          "sha256": "8712881622c9905aa4836af50d903042d34a91506264e459bc7839331f6f0192",
-          "files": 1,
-          "bytes": 250
-        },
-        "codex": {
-          "sha256": "8712881622c9905aa4836af50d903042d34a91506264e459bc7839331f6f0192",
-          "files": 1,
-          "bytes": 250
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": null,
-        "license_basis": null,
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
       "id": "ctx-stats",
       "name_zh": "",
       "category": "",
@@ -2502,55 +2453,6 @@
           "sha256": "5652e791d5fa00033aebb0f6f85b6a3c9db8ab45cfc402e74ffc5f87bdc08922",
           "files": 1,
           "bytes": 341
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": null,
-        "license_basis": null,
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
-      "id": "ctx-stats-mksglu",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Show how much context context-mode saved, as a detailed report.",
-      "version_field": "",
-      "license_field": "",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "4ff03de9581acbb827266eb9461aa34c8da5c3d01d51a3738064e582bf466a79",
-          "files": 1,
-          "bytes": 322
-        },
-        "claude": {
-          "sha256": "4ff03de9581acbb827266eb9461aa34c8da5c3d01d51a3738064e582bf466a79",
-          "files": 1,
-          "bytes": 322
-        },
-        "codex": {
-          "sha256": "4ff03de9581acbb827266eb9461aa34c8da5c3d01d51a3738064e582bf466a79",
-          "files": 1,
-          "bytes": 322
         }
       },
       "source": {
@@ -2616,55 +2518,6 @@
       "cited_repos": []
     },
     {
-      "id": "ctx-upgrade-mksglu",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Update context-mode to the latest release.",
-      "version_field": "",
-      "license_field": "",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "db6f9c006bc864a7271f1eeffb1e316ebb537a3414f1c22f8b9de0a896e8e3c5",
-          "files": 1,
-          "bytes": 260
-        },
-        "claude": {
-          "sha256": "db6f9c006bc864a7271f1eeffb1e316ebb537a3414f1c22f8b9de0a896e8e3c5",
-          "files": 1,
-          "bytes": 260
-        },
-        "codex": {
-          "sha256": "db6f9c006bc864a7271f1eeffb1e316ebb537a3414f1c22f8b9de0a896e8e3c5",
-          "files": 1,
-          "bytes": 260
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": null,
-        "license_basis": null,
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
       "id": "debugging-and-error-recovery",
       "name_zh": "",
       "category": "",
@@ -2686,18 +2539,18 @@
       "roots": {
         "agents": {
           "sha256": "95e393819043b50b3ba6f4d89f0fea620d03e560eb52b592b3eb7a41836aaea1",
-          "files": 1,
-          "bytes": 11169
+          "files": 2,
+          "bytes": 22338
         },
         "claude": {
           "sha256": "95e393819043b50b3ba6f4d89f0fea620d03e560eb52b592b3eb7a41836aaea1",
-          "files": 1,
-          "bytes": 11169
+          "files": 2,
+          "bytes": 22338
         },
         "codex": {
           "sha256": "95e393819043b50b3ba6f4d89f0fea620d03e560eb52b592b3eb7a41836aaea1",
-          "files": 1,
-          "bytes": 11169
+          "files": 2,
+          "bytes": 22338
         }
       },
       "source": {
@@ -2783,19 +2636,19 @@
       "drift": "identical",
       "roots": {
         "agents": {
-          "sha256": "96a700a7e0405e1231d8dfec94b57f782579aa6296026343b789613b55a50da3",
-          "files": 41,
-          "bytes": 313978
+          "sha256": "af342c1b6b6c8906228d65a9dacbbb88d2e08b310a416327490336ba820cb41f",
+          "files": 42,
+          "bytes": 329119
         },
         "claude": {
-          "sha256": "96a700a7e0405e1231d8dfec94b57f782579aa6296026343b789613b55a50da3",
-          "files": 41,
-          "bytes": 313978
+          "sha256": "af342c1b6b6c8906228d65a9dacbbb88d2e08b310a416327490336ba820cb41f",
+          "files": 42,
+          "bytes": 329119
         },
         "codex": {
-          "sha256": "96a700a7e0405e1231d8dfec94b57f782579aa6296026343b789613b55a50da3",
-          "files": 41,
-          "bytes": 313978
+          "sha256": "af342c1b6b6c8906228d65a9dacbbb88d2e08b310a416327490336ba820cb41f",
+          "files": 42,
+          "bytes": 329119
         }
       },
       "source": {
@@ -2807,55 +2660,6 @@
         "local_clone": "",
         "confidence": "MARKETPLACE_EXACT",
         "basis": "plugin-directory 精确同名: Design",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
-      "id": "design-nextlevelbuilder",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner ",
-      "version_field": "",
-      "license_field": "MIT",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "96a700a7e0405e1231d8dfec94b57f782579aa6296026343b789613b55a50da3",
-          "files": 41,
-          "bytes": 313978
-        },
-        "claude": {
-          "sha256": "96a700a7e0405e1231d8dfec94b57f782579aa6296026343b789613b55a50da3",
-          "files": 41,
-          "bytes": 313978
-        },
-        "codex": {
-          "sha256": "96a700a7e0405e1231d8dfec94b57f782579aa6296026343b789613b55a50da3",
-          "files": 41,
-          "bytes": 313978
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": "MIT",
-        "license_basis": "SKILL.md frontmatter license",
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
         "marketplace": null
       },
       "cited_repos": []
@@ -2881,68 +2685,19 @@
       "drift": "identical",
       "roots": {
         "agents": {
-          "sha256": "b335d0e957a8241c28e5c2a6c3341fbedd6252a0f5356ccbb52e1ec84db3a00d",
-          "files": 28,
-          "bytes": 190341
+          "sha256": "31f11a6cd4f09abfc5ea51e82506e80b1f229320c95ecd1b95c7acca288bf1fa",
+          "files": 30,
+          "bytes": 205775
         },
         "claude": {
-          "sha256": "b335d0e957a8241c28e5c2a6c3341fbedd6252a0f5356ccbb52e1ec84db3a00d",
-          "files": 28,
-          "bytes": 190341
+          "sha256": "31f11a6cd4f09abfc5ea51e82506e80b1f229320c95ecd1b95c7acca288bf1fa",
+          "files": 30,
+          "bytes": 205775
         },
         "codex": {
-          "sha256": "b335d0e957a8241c28e5c2a6c3341fbedd6252a0f5356ccbb52e1ec84db3a00d",
-          "files": 28,
-          "bytes": 190341
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": "MIT",
-        "license_basis": "SKILL.md frontmatter license",
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
-      "id": "design-system-nextlevelbuilder",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic de",
-      "version_field": "",
-      "license_field": "MIT",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "b335d0e957a8241c28e5c2a6c3341fbedd6252a0f5356ccbb52e1ec84db3a00d",
-          "files": 28,
-          "bytes": 190341
-        },
-        "claude": {
-          "sha256": "b335d0e957a8241c28e5c2a6c3341fbedd6252a0f5356ccbb52e1ec84db3a00d",
-          "files": 28,
-          "bytes": 190341
-        },
-        "codex": {
-          "sha256": "b335d0e957a8241c28e5c2a6c3341fbedd6252a0f5356ccbb52e1ec84db3a00d",
-          "files": 28,
-          "bytes": 190341
+          "sha256": "31f11a6cd4f09abfc5ea51e82506e80b1f229320c95ecd1b95c7acca288bf1fa",
+          "files": 30,
+          "bytes": 205775
         }
       },
       "source": {
@@ -3140,29 +2895,29 @@
       "drift": "different",
       "roots": {
         "agents": {
+          "sha256": "9785ae635ff7ad690dff15b966337c4b0b5fe2cb672e44922e54ee13af169487",
+          "files": 70,
+          "bytes": 1257385
+        },
+        "claude": {
+          "sha256": "9785ae635ff7ad690dff15b966337c4b0b5fe2cb672e44922e54ee13af169487",
+          "files": 70,
+          "bytes": 1257385
+        },
+        "ccswitch": {
           "sha256": "671ae885ea1affa460b1f71f2417c61ca1d118548b3252a72ad5e3107c18850d",
           "files": 69,
           "bytes": 1237023
         },
-        "claude": {
-          "sha256": "cfbabd72b1aec7dfaad988fb6e5e16b27dc744b9a00cae15db9045e95f53903e",
-          "files": 69,
-          "bytes": 1237033
-        },
-        "ccswitch": {
-          "sha256": "cfbabd72b1aec7dfaad988fb6e5e16b27dc744b9a00cae15db9045e95f53903e",
-          "files": 69,
-          "bytes": 1237033
-        },
         "dsh": {
-          "sha256": "cfbabd72b1aec7dfaad988fb6e5e16b27dc744b9a00cae15db9045e95f53903e",
+          "sha256": "671ae885ea1affa460b1f71f2417c61ca1d118548b3252a72ad5e3107c18850d",
           "files": 69,
-          "bytes": 1237033
+          "bytes": 1237023
         },
         "codex": {
-          "sha256": "cfbabd72b1aec7dfaad988fb6e5e16b27dc744b9a00cae15db9045e95f53903e",
+          "sha256": "671ae885ea1affa460b1f71f2417c61ca1d118548b3252a72ad5e3107c18850d",
           "files": 69,
-          "bytes": 1237033
+          "bytes": 1237023
         }
       },
       "source": {
@@ -4042,7 +3797,7 @@
       "category": "",
       "subcategory": "",
       "one_liner": "",
-      "description": "数学建模竞赛全流程工程化辅助（CUMCM/MCM/ICM/中文建模赛事），覆盖选题、赛题解析、模型设计、代码求解、图表生成、论文撰写、评审迭代和提交门禁。 Use this skill when the user mentions 数学建模、建模比赛、CUMCM、MCM、ICM、国赛、美赛、建模论文、建模选题、建模编程、建模画图、建模评审、建模修改， or asks Claude to solve, write, code, review, polish, or packag",
+      "description": "> 从头启动全流程用 1start-mathmodel；只做门禁/评审/工程化用本 skill。 English triggers: math modeling pipeline, submission gate, end-to-end modeling.",
       "version_field": "",
       "license_field": "Proprietary",
       "broken": false,
@@ -4054,13 +3809,13 @@
         "codex"
       ],
       "root_count": 4,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "cff8d05e9d06ee760933d4bf8f918102536ef2fda90ba35391fe850cdf6c8a82",
-          "files": 278,
-          "bytes": 73488672
+          "sha256": "f048ce6a92fd45066a7b8c9ead01e2752ff9f003561a0af9842466bd7a62fe16",
+          "files": 280,
+          "bytes": 73546676
         },
         "claude": {
           "sha256": "cff8d05e9d06ee760933d4bf8f918102536ef2fda90ba35391fe850cdf6c8a82",
@@ -4073,9 +3828,9 @@
           "bytes": 73488672
         },
         "codex": {
-          "sha256": "cff8d05e9d06ee760933d4bf8f918102536ef2fda90ba35391fe850cdf6c8a82",
-          "files": 278,
-          "bytes": 73488672
+          "sha256": "f048ce6a92fd45066a7b8c9ead01e2752ff9f003561a0af9842466bd7a62fe16",
+          "files": 280,
+          "bytes": 73546676
         }
       },
       "source": {
@@ -4097,7 +3852,7 @@
       "category": "",
       "subcategory": "",
       "one_liner": "",
-      "description": "数学建模竞赛的通用思维方法论与解题逻辑框架。当用户提到\"建模思路\"、\"建模逻辑\"、 \"解题框架\"、\"竞赛思维\"、\"数学建模怎么做\"、\"国赛思路\"、\"建模思维\"、\"建模套路\"、 \"从哪入手\"、\"建模通用方法\"、\"数学建模顶层设计\"、\"赛题分析\"时触发。 不针对具体题目，而是提供可复用到任何赛题的底层思维模式。基于2007-2024年国赛 一等奖论文中的共同逻辑模式提炼。",
+      "description": "> 只做思路与方法论用本 skill；要落成分析报告、变量与假设用 2analysis-modeling。 English triggers: modeling methodology, how to approach the problem, modeling framework.",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -4110,13 +3865,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "60a84baa606b64ca54a65acf384b753c0eb93a73dec92aba121c1a94f35a441c",
-          "files": 1,
-          "bytes": 10996
+          "sha256": "4a0288b0f0660281fc3558709c49014116193236586af55ecc2af23ee6a65820",
+          "files": 4,
+          "bytes": 44623
         },
         "claude": {
           "sha256": "60a84baa606b64ca54a65acf384b753c0eb93a73dec92aba121c1a94f35a441c",
@@ -4134,9 +3889,9 @@
           "bytes": 10996
         },
         "codex": {
-          "sha256": "60a84baa606b64ca54a65acf384b753c0eb93a73dec92aba121c1a94f35a441c",
-          "files": 1,
-          "bytes": 10996
+          "sha256": "4a0288b0f0660281fc3558709c49014116193236586af55ecc2af23ee6a65820",
+          "files": 4,
+          "bytes": 44623
         }
       },
       "source": {
@@ -4258,55 +4013,6 @@
         "local_clone": "",
         "confidence": "REPO_LISTED",
         "basis": "repo tree skills/.curated 列出同名目录",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
-      "id": "mp-code-review",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?).",
-      "version_field": "",
-      "license_field": "",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "36847f010579f3bccd54c49793e1fd043f10cc49b4607bac5a3067522e528b91",
-          "files": 2,
-          "bytes": 6913
-        },
-        "claude": {
-          "sha256": "36847f010579f3bccd54c49793e1fd043f10cc49b4607bac5a3067522e528b91",
-          "files": 2,
-          "bytes": 6913
-        },
-        "codex": {
-          "sha256": "36847f010579f3bccd54c49793e1fd043f10cc49b4607bac5a3067522e528b91",
-          "files": 2,
-          "bytes": 6913
-        }
-      },
-      "source": {
-        "repo": "mattpocock/skills",
-        "repo_url": "https://github.com/mattpocock/skills",
-        "commit": "",
-        "license": "MIT",
-        "license_basis": "GitHub API snapshot 2026-11-30",
-        "local_clone": "",
-        "confidence": "VERIFIED_LOCAL",
-        "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
         "marketplace": null
       },
       "cited_repos": []
@@ -4957,29 +4663,29 @@
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "c8f04f2c43e90acbcef0069403908b95cc1ace95261615cde64845db686b7180",
-          "files": 1,
-          "bytes": 43761
+          "sha256": "7d3676100a9f8af989d3193150f00cdbdb6ddf4ad1f243db1435bbd850a85fe2",
+          "files": 3,
+          "bytes": 130974
         },
         "claude": {
+          "sha256": "7d3676100a9f8af989d3193150f00cdbdb6ddf4ad1f243db1435bbd850a85fe2",
+          "files": 3,
+          "bytes": 130974
+        },
+        "ccswitch": {
           "sha256": "c8f04f2c43e90acbcef0069403908b95cc1ace95261615cde64845db686b7180",
           "files": 1,
           "bytes": 43761
         },
-        "ccswitch": {
-          "sha256": "1da56ed53a308222ab2516a2974ae98c6703b7d504fa5158348c39a18e85a4f1",
-          "files": 1,
-          "bytes": 42878
-        },
         "dsh": {
-          "sha256": "1da56ed53a308222ab2516a2974ae98c6703b7d504fa5158348c39a18e85a4f1",
+          "sha256": "c8f04f2c43e90acbcef0069403908b95cc1ace95261615cde64845db686b7180",
           "files": 1,
-          "bytes": 42878
+          "bytes": 43761
         },
         "codex": {
-          "sha256": "1da56ed53a308222ab2516a2974ae98c6703b7d504fa5158348c39a18e85a4f1",
+          "sha256": "c8f04f2c43e90acbcef0069403908b95cc1ace95261615cde64845db686b7180",
           "files": 1,
-          "bytes": 42878
+          "bytes": 43761
         }
       },
       "source": {
@@ -5003,7 +4709,7 @@
       "category": "",
       "subcategory": "",
       "one_liner": "",
-      "description": "Use this skill any time a .pptx file is involved -- as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx file; editing, modifying, or updating exi",
+      "description": "\"Use this skill any time a .pptx file is involved -- as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx file; editing, modifying, or updating ex",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -5020,29 +4726,29 @@
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "ef64528af0d1c807f19f41955602079fc42b71a0bdbf8338c86ebf293772b2c6",
-          "files": 1,
-          "bytes": 45417
+          "sha256": "2652d539455dd6ac1eb74ece46ec734c5d4af22e152c2b74df625ce09fe8a66e",
+          "files": 3,
+          "bytes": 135565
         },
         "claude": {
+          "sha256": "2652d539455dd6ac1eb74ece46ec734c5d4af22e152c2b74df625ce09fe8a66e",
+          "files": 3,
+          "bytes": 135565
+        },
+        "ccswitch": {
           "sha256": "ef64528af0d1c807f19f41955602079fc42b71a0bdbf8338c86ebf293772b2c6",
           "files": 1,
           "bytes": 45417
         },
-        "ccswitch": {
-          "sha256": "0d53192751d5770984f16f3c34f9923377651555c667150d7f96e16e8c9757b3",
-          "files": 1,
-          "bytes": 44849
-        },
         "dsh": {
-          "sha256": "0d53192751d5770984f16f3c34f9923377651555c667150d7f96e16e8c9757b3",
+          "sha256": "ef64528af0d1c807f19f41955602079fc42b71a0bdbf8338c86ebf293772b2c6",
           "files": 1,
-          "bytes": 44849
+          "bytes": 45417
         },
         "codex": {
-          "sha256": "0d53192751d5770984f16f3c34f9923377651555c667150d7f96e16e8c9757b3",
+          "sha256": "ef64528af0d1c807f19f41955602079fc42b71a0bdbf8338c86ebf293772b2c6",
           "files": 1,
-          "bytes": 44849
+          "bytes": 45417
         }
       },
       "source": {
@@ -5083,29 +4789,29 @@
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "2acfca80cb4d88f15e091b8fb0f22e40699526fa08c9d67767a044b4ce2eeb42",
-          "files": 1,
-          "bytes": 35999
+          "sha256": "2f66e6c7f05f9a35c03736aa709d0da3a93105eec1e6b209b2503615049dbac6",
+          "files": 3,
+          "bytes": 107741
         },
         "claude": {
+          "sha256": "2f66e6c7f05f9a35c03736aa709d0da3a93105eec1e6b209b2503615049dbac6",
+          "files": 3,
+          "bytes": 107741
+        },
+        "ccswitch": {
           "sha256": "2acfca80cb4d88f15e091b8fb0f22e40699526fa08c9d67767a044b4ce2eeb42",
           "files": 1,
           "bytes": 35999
         },
-        "ccswitch": {
-          "sha256": "5cd79d2c7398525acb9ffb431f5ff52f124a796f3b1a061f1f9f54f99bd367f3",
-          "files": 1,
-          "bytes": 35305
-        },
         "dsh": {
-          "sha256": "5cd79d2c7398525acb9ffb431f5ff52f124a796f3b1a061f1f9f54f99bd367f3",
+          "sha256": "2acfca80cb4d88f15e091b8fb0f22e40699526fa08c9d67767a044b4ce2eeb42",
           "files": 1,
-          "bytes": 35305
+          "bytes": 35999
         },
         "codex": {
-          "sha256": "5cd79d2c7398525acb9ffb431f5ff52f124a796f3b1a061f1f9f54f99bd367f3",
+          "sha256": "2acfca80cb4d88f15e091b8fb0f22e40699526fa08c9d67767a044b4ce2eeb42",
           "files": 1,
-          "bytes": 35305
+          "bytes": 35999
         }
       },
       "source": {
@@ -5481,7 +5187,7 @@
       "category": "",
       "subcategory": "",
       "one_liner": "",
-      "description": "Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx file (even if the extracted con",
+      "description": "\"Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx file (even if the extracted co",
       "version_field": "",
       "license_field": "Proprietary. LICENSE.txt has complete terms",
       "broken": false,
@@ -5498,14 +5204,14 @@
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "e5b0df918cbe9d62508b3cf808d73899633f82fc19f6258a25ef9f0de7e62125",
-          "files": 67,
-          "bytes": 1246630
+          "sha256": "0609415324e5fdb212ad91311436ec1d46d70fc5b20fa853d8e816cc1160781e",
+          "files": 69,
+          "bytes": 1265457
         },
         "claude": {
-          "sha256": "598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e",
-          "files": 81,
-          "bytes": 1542449
+          "sha256": "0609415324e5fdb212ad91311436ec1d46d70fc5b20fa853d8e816cc1160781e",
+          "files": 69,
+          "bytes": 1265457
         },
         "ccswitch": {
           "sha256": "e5b0df918cbe9d62508b3cf808d73899633f82fc19f6258a25ef9f0de7e62125",
@@ -5554,8 +5260,8 @@
         "codex"
       ],
       "root_count": 4,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "df242474ad3fdb7e790484e89905a1c32fe6e8c3c719dee0f8d8c7afc768e2bd",
@@ -5563,9 +5269,9 @@
           "bytes": 5421
         },
         "claude": {
-          "sha256": "d1ab9cce33d9f4247ea571dd3fcb717c0fdcc399309795d3a1354d71a370ee3a",
+          "sha256": "df242474ad3fdb7e790484e89905a1c32fe6e8c3c719dee0f8d8c7afc768e2bd",
           "files": 1,
-          "bytes": 5407
+          "bytes": 5421
         },
         "dsh": {
           "sha256": "df242474ad3fdb7e790484e89905a1c32fe6e8c3c719dee0f8d8c7afc768e2bd",
@@ -6701,8 +6407,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "9beced2514725d12d3e57307a03ac4dd6c19536ea7e1141e9209054d95e9ac5c",
@@ -6710,9 +6416,9 @@
           "bytes": 288922
         },
         "claude": {
-          "sha256": "981ffa51011488626730024af00cf411cd5cedba0d46cf1b6e07d8afa0dd2050",
-          "files": 19,
-          "bytes": 265864
+          "sha256": "9beced2514725d12d3e57307a03ac4dd6c19536ea7e1141e9209054d95e9ac5c",
+          "files": 20,
+          "bytes": 288922
         },
         "ccswitch": {
           "sha256": "9beced2514725d12d3e57307a03ac4dd6c19536ea7e1141e9209054d95e9ac5c",
@@ -6804,7 +6510,7 @@
       "category": "",
       "subcategory": "",
       "one_liner": "",
-      "description": "为当前任务或项目阶段从可用技能库查找 Skill，核对当前条件并动态调整搭配，用中文解释相似项的区别、多 Skill 的搭配和使用顺序，供用户选定。",
+      "description": "为当前任务或项目阶段从可用技能库查找 Skill，核对当前条件并动态调整搭配，用中文解释相似项的区别、多 Skill 的搭配和使用顺序，供用户选定。 要在中文里比较相似 skill 的差异、搭配与使用顺序用本 skill；用户完全没方向、需要访谈式路由用 skill-router。",
       "version_field": "0.2.2",
       "license_field": "",
       "broken": false,
@@ -6816,18 +6522,18 @@
         "dsh"
       ],
       "root_count": 4,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "ccf1d3442090f5ec20461371a25e41d4a7d29ca4ca606dbc93509f9c1c222b2a",
-          "files": 2,
-          "bytes": 10466
+          "sha256": "ce926911f05b2b136c9c3c0534c95c8b4b87bdf8a307fa7b70f3ae6c3b1e654b",
+          "files": 4,
+          "bytes": 26330
         },
         "claude": {
-          "sha256": "ccf1d3442090f5ec20461371a25e41d4a7d29ca4ca606dbc93509f9c1c222b2a",
-          "files": 2,
-          "bytes": 10466
+          "sha256": "ce926911f05b2b136c9c3c0534c95c8b4b87bdf8a307fa7b70f3ae6c3b1e654b",
+          "files": 4,
+          "bytes": 26330
         },
         "ccswitch": {
           "sha256": "ccf1d3442090f5ec20461371a25e41d4a7d29ca4ca606dbc93509f9c1c222b2a",
@@ -6835,9 +6541,9 @@
           "bytes": 10466
         },
         "dsh": {
-          "sha256": "ccf1d3442090f5ec20461371a25e41d4a7d29ca4ca606dbc93509f9c1c222b2a",
-          "files": 2,
-          "bytes": 10466
+          "sha256": "ce926911f05b2b136c9c3c0534c95c8b4b87bdf8a307fa7b70f3ae6c3b1e654b",
+          "files": 4,
+          "bytes": 26330
         }
       },
       "source": {
@@ -6859,7 +6565,7 @@
       "category": "",
       "subcategory": "",
       "one_liner": "",
-      "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+      "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. 要可交互 HTML 演示（Chart.js、设计 token、响应式）用本 skill；要生成一张张幻灯片图片用 baoyu-slide-deck。",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -6874,68 +6580,19 @@
       "drift": "identical",
       "roots": {
         "agents": {
-          "sha256": "067a0d4a796713e0d2345eee313e51b12a1cc8310800c61c33ba73657fe98cd8",
-          "files": 6,
-          "bytes": 20473
+          "sha256": "66ef77dcfdbd5aaadbb198e6d65d50d47a96db1d5a8d7d6c5527324c89ae4ab1",
+          "files": 8,
+          "bytes": 24253
         },
         "claude": {
-          "sha256": "067a0d4a796713e0d2345eee313e51b12a1cc8310800c61c33ba73657fe98cd8",
-          "files": 6,
-          "bytes": 20473
+          "sha256": "66ef77dcfdbd5aaadbb198e6d65d50d47a96db1d5a8d7d6c5527324c89ae4ab1",
+          "files": 8,
+          "bytes": 24253
         },
         "codex": {
-          "sha256": "067a0d4a796713e0d2345eee313e51b12a1cc8310800c61c33ba73657fe98cd8",
-          "files": 6,
-          "bytes": 20473
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": null,
-        "license_basis": null,
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
-      "id": "slides-nextlevelbuilder",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
-      "version_field": "",
-      "license_field": "",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "067a0d4a796713e0d2345eee313e51b12a1cc8310800c61c33ba73657fe98cd8",
-          "files": 6,
-          "bytes": 20473
-        },
-        "claude": {
-          "sha256": "067a0d4a796713e0d2345eee313e51b12a1cc8310800c61c33ba73657fe98cd8",
-          "files": 6,
-          "bytes": 20473
-        },
-        "codex": {
-          "sha256": "067a0d4a796713e0d2345eee313e51b12a1cc8310800c61c33ba73657fe98cd8",
-          "files": 6,
-          "bytes": 20473
+          "sha256": "66ef77dcfdbd5aaadbb198e6d65d50d47a96db1d5a8d7d6c5527324c89ae4ab1",
+          "files": 8,
+          "bytes": 24253
         }
       },
       "source": {
@@ -7419,55 +7076,6 @@
           "sha256": "42cc78e19287fdc0e6fb738ca3ee46cbe9e5bdbc18a817f3aa9b80918434e047",
           "files": 98,
           "bytes": 5771815
-        }
-      },
-      "source": {
-        "repo": null,
-        "repo_url": null,
-        "commit": "",
-        "license": "MIT",
-        "license_basis": "SKILL.md frontmatter license",
-        "local_clone": "",
-        "confidence": "UNKNOWN",
-        "basis": "无安装记录、无本地 clone、无正文引用、无插件同名条目",
-        "marketplace": null
-      },
-      "cited_repos": []
-    },
-    {
-      "id": "ui-styling-nextlevelbuilder",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, crea",
-      "version_field": "",
-      "license_field": "MIT",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "42cc78e19287fdc0e6fb738ca3ee46cbe9e5bdbc18a817f3aa9b80918434e047",
-          "files": 16,
-          "bytes": 185336
-        },
-        "claude": {
-          "sha256": "42cc78e19287fdc0e6fb738ca3ee46cbe9e5bdbc18a817f3aa9b80918434e047",
-          "files": 16,
-          "bytes": 185336
-        },
-        "codex": {
-          "sha256": "42cc78e19287fdc0e6fb738ca3ee46cbe9e5bdbc18a817f3aa9b80918434e047",
-          "files": 16,
-          "bytes": 185336
         }
       },
       "source": {
@@ -8025,57 +7633,6 @@
       "cited_repos": []
     },
     {
-      "id": "user-research-skill",
-      "name_zh": "",
-      "category": "",
-      "subcategory": "",
-      "one_liner": "",
-      "description": "End-to-end user research assistant — qualitative and quantitative. Use this skill whenever the user mentions user research, user interviews, discussion guides, interview guides, research plans, qualitative research, quantitative research, u",
-      "version_field": "",
-      "license_field": "",
-      "broken": false,
-      "canonical_root": "agents",
-      "present_roots": [
-        "agents",
-        "claude",
-        "codex"
-      ],
-      "root_count": 3,
-      "distinct_hashes": 1,
-      "drift": "identical",
-      "roots": {
-        "agents": {
-          "sha256": "e0b9d4f49282603241f1ffd3a5d963e7499086743fa9aa2e219dea1330f1961c",
-          "files": 59,
-          "bytes": 482026
-        },
-        "claude": {
-          "sha256": "e0b9d4f49282603241f1ffd3a5d963e7499086743fa9aa2e219dea1330f1961c",
-          "files": 59,
-          "bytes": 482026
-        },
-        "codex": {
-          "sha256": "e0b9d4f49282603241f1ffd3a5d963e7499086743fa9aa2e219dea1330f1961c",
-          "files": 59,
-          "bytes": 482026
-        }
-      },
-      "source": {
-        "repo": "cookiy-ai/user-research-skill",
-        "repo_url": "https://github.com/cookiy-ai/user-research-skill",
-        "commit": "",
-        "license": null,
-        "license_basis": null,
-        "local_clone": "",
-        "confidence": "CITED",
-        "basis": "SKILL.md 引用含同名仓库",
-        "marketplace": null
-      },
-      "cited_repos": [
-        "cookiy-ai/user-research-skill"
-      ]
-    },
-    {
       "id": "user-speaking-style",
       "name_zh": "",
       "category": "",
@@ -8338,8 +7895,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "4e1d68bad692cdd8df13b805ed40ca372e9e02d14a2aad015daa68b0c58f208c",
@@ -8347,24 +7904,24 @@
           "bytes": 14455
         },
         "claude": {
-          "sha256": "4d1d1628017908242a4812113e3349cc663b84aa5442c7addcd94d5db6b138ec",
+          "sha256": "4e1d68bad692cdd8df13b805ed40ca372e9e02d14a2aad015daa68b0c58f208c",
           "files": 7,
-          "bytes": 14452
+          "bytes": 14455
         },
         "ccswitch": {
-          "sha256": "4d1d1628017908242a4812113e3349cc663b84aa5442c7addcd94d5db6b138ec",
+          "sha256": "4e1d68bad692cdd8df13b805ed40ca372e9e02d14a2aad015daa68b0c58f208c",
           "files": 7,
-          "bytes": 14452
+          "bytes": 14455
         },
         "dsh": {
-          "sha256": "4d1d1628017908242a4812113e3349cc663b84aa5442c7addcd94d5db6b138ec",
+          "sha256": "4e1d68bad692cdd8df13b805ed40ca372e9e02d14a2aad015daa68b0c58f208c",
           "files": 7,
-          "bytes": 14452
+          "bytes": 14455
         },
         "codex": {
-          "sha256": "4d1d1628017908242a4812113e3349cc663b84aa5442c7addcd94d5db6b138ec",
+          "sha256": "4e1d68bad692cdd8df13b805ed40ca372e9e02d14a2aad015daa68b0c58f208c",
           "files": 7,
-          "bytes": 14452
+          "bytes": 14455
         }
       },
       "source": {
@@ -8513,13 +8070,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "dd316db7785a6be12966c2a2d848931fbf5f518b3cdb0a66fa62ee835ead1cfc",
-          "files": 2,
-          "bytes": 17245
+          "sha256": "dd5ac5baa7b92f2ef5d3bbd9ac0da0ac6bbbb8cee6d0b543550d0c3583eb1e71",
+          "files": 3,
+          "bytes": 28988
         },
         "claude": {
           "sha256": "dd316db7785a6be12966c2a2d848931fbf5f518b3cdb0a66fa62ee835ead1cfc",
@@ -8690,8 +8247,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "193ca82e4b2ea192c679247d3e47bcefeab7c84edfcad9241c3271c243b2dfff",
@@ -8699,24 +8256,24 @@
           "bytes": 21973
         },
         "claude": {
-          "sha256": "50859a57f643f855a184a492330528ae196987dcd37ee5171757c0032880c77a",
+          "sha256": "193ca82e4b2ea192c679247d3e47bcefeab7c84edfcad9241c3271c243b2dfff",
           "files": 1,
-          "bytes": 21979
+          "bytes": 21973
         },
         "ccswitch": {
-          "sha256": "50859a57f643f855a184a492330528ae196987dcd37ee5171757c0032880c77a",
+          "sha256": "193ca82e4b2ea192c679247d3e47bcefeab7c84edfcad9241c3271c243b2dfff",
           "files": 1,
-          "bytes": 21979
+          "bytes": 21973
         },
         "dsh": {
-          "sha256": "50859a57f643f855a184a492330528ae196987dcd37ee5171757c0032880c77a",
+          "sha256": "193ca82e4b2ea192c679247d3e47bcefeab7c84edfcad9241c3271c243b2dfff",
           "files": 1,
-          "bytes": 21979
+          "bytes": 21973
         },
         "codex": {
-          "sha256": "50859a57f643f855a184a492330528ae196987dcd37ee5171757c0032880c77a",
+          "sha256": "193ca82e4b2ea192c679247d3e47bcefeab7c84edfcad9241c3271c243b2dfff",
           "files": 1,
-          "bytes": 21979
+          "bytes": 21973
         }
       },
       "source": {
@@ -8765,19 +8322,19 @@
           "bytes": 4988251
         },
         "ccswitch": {
-          "sha256": "bd2be12615967a5f3b56e9f6b1c9214f20c6b4328107c51ec4addb0db751527a",
+          "sha256": "ce2d11f4f9ba81887d3bc8cd036dcb14e872c11d9cf4fd6b323fd8d01d335e53",
           "files": 33,
-          "bytes": 4988251
+          "bytes": 4988248
         },
         "dsh": {
-          "sha256": "bd2be12615967a5f3b56e9f6b1c9214f20c6b4328107c51ec4addb0db751527a",
+          "sha256": "ce2d11f4f9ba81887d3bc8cd036dcb14e872c11d9cf4fd6b323fd8d01d335e53",
           "files": 33,
-          "bytes": 4988251
+          "bytes": 4988248
         },
         "codex": {
-          "sha256": "bd2be12615967a5f3b56e9f6b1c9214f20c6b4328107c51ec4addb0db751527a",
+          "sha256": "ce2d11f4f9ba81887d3bc8cd036dcb14e872c11d9cf4fd6b323fd8d01d335e53",
           "files": 33,
-          "bytes": 4988251
+          "bytes": 4988248
         }
       },
       "source": {
@@ -9072,19 +8629,19 @@
           "bytes": 53134
         },
         "ccswitch": {
-          "sha256": "081bfbf5bc0f0c9a2c5a6410eaaa9de18a0cc50f932a1195f45df04e30018602",
+          "sha256": "f353364f00a3c14d870c74cceb1d11afac04fc703e5193042d87ba58653f239f",
           "files": 3,
-          "bytes": 53134
+          "bytes": 53128
         },
         "dsh": {
-          "sha256": "081bfbf5bc0f0c9a2c5a6410eaaa9de18a0cc50f932a1195f45df04e30018602",
+          "sha256": "f353364f00a3c14d870c74cceb1d11afac04fc703e5193042d87ba58653f239f",
           "files": 3,
-          "bytes": 53134
+          "bytes": 53128
         },
         "codex": {
-          "sha256": "081bfbf5bc0f0c9a2c5a6410eaaa9de18a0cc50f932a1195f45df04e30018602",
+          "sha256": "f353364f00a3c14d870c74cceb1d11afac04fc703e5193042d87ba58653f239f",
           "files": 3,
-          "bytes": 53134
+          "bytes": 53128
         }
       },
       "source": {
@@ -9485,8 +9042,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "3890f668ea91290669c7f29a663dd2f4155c119cd886d2f287c40908f9599f77",
@@ -9499,19 +9056,19 @@
           "bytes": 61601
         },
         "ccswitch": {
-          "sha256": "fad2f2c836a2823a5b3b3cd1d718d259830d0a5ad358bf52e7dbbe59fd7bbd52",
+          "sha256": "3890f668ea91290669c7f29a663dd2f4155c119cd886d2f287c40908f9599f77",
           "files": 9,
-          "bytes": 66473
+          "bytes": 61601
         },
         "dsh": {
-          "sha256": "fad2f2c836a2823a5b3b3cd1d718d259830d0a5ad358bf52e7dbbe59fd7bbd52",
+          "sha256": "3890f668ea91290669c7f29a663dd2f4155c119cd886d2f287c40908f9599f77",
           "files": 9,
-          "bytes": 66473
+          "bytes": 61601
         },
         "codex": {
-          "sha256": "fad2f2c836a2823a5b3b3cd1d718d259830d0a5ad358bf52e7dbbe59fd7bbd52",
+          "sha256": "3890f668ea91290669c7f29a663dd2f4155c119cd886d2f287c40908f9599f77",
           "files": 9,
-          "bytes": 66473
+          "bytes": 61601
         }
       },
       "source": {
@@ -9594,7 +9151,7 @@
       "category": "🏆 比赛",
       "subcategory": "数模四步流水线（按顺序走）",
       "one_liner": "询问偏好、生成 plan.md/todo.md、按阶段调度",
-      "description": "数学建模竞赛工作流入口。用于启动完整建模流程：询问用户偏好，生成 plan.md 和 todo.md，并按阶段调用赛题分析、建模、代码与图表、流程图、论文撰写、验证验收等 skills。",
+      "description": "数学建模竞赛工作流入口。用于启动完整建模流程：询问用户偏好，生成 plan.md 和 todo.md，并按阶段调用赛题分析、建模、代码与图表、流程图、论文撰写、验证验收等 skills。 从头跑完整数学建模项目用本 skill；只做工程化评审与提交门禁用 math-auto-max。 English triggers: math modeling competition, start a project from scratch, CUMCM.",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -9607,13 +9164,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "5b844c92074ee22ba29b29cf9fac2b89dece48759a646c688dcdd7ff14a8be51",
-          "files": 6,
-          "bytes": 17068
+          "sha256": "2b5118ca77f9ef7205897c48780d35dfaed6ea3aee8e1b51ad7c4eec53f9d950",
+          "files": 9,
+          "bytes": 43844
         },
         "claude": {
           "sha256": "5b844c92074ee22ba29b29cf9fac2b89dece48759a646c688dcdd7ff14a8be51",
@@ -9655,7 +9212,7 @@
       "category": "🏆 比赛",
       "subcategory": "数模四步流水线（按顺序走）",
       "one_liner": "拆赛题、读附件、选模型、定变量假设",
-      "description": "数学建模赛题分析与模型设计。用户需要拆解赛题、理解附件数据、选择模型、定义变量与假设、建立目标函数和约束、设计求解与校验策略，或为编码阶段生成 ANALYSIS_MODELING_REPORT.md 时使用。",
+      "description": "数学建模赛题分析与模型设计。用户需要拆解赛题、理解附件数据、选择模型、定义变量与假设、建立目标函数和约束、设计求解与校验策略，或为编码阶段生成 ANALYSIS_MODELING_REPORT.md 时使用。 要产出 ANALYSIS_MODELING_REPORT 与变量假设用本 skill；只问建模思路与方法论用 math-modeling-thinking。 English triggers: analyze modeling problem, define varia",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -9672,9 +9229,9 @@
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "ab08d99ea5ebd6897586280f88748e5b9328fcf5ba2f7b5558b2d7c8939e23cc",
-          "files": 2,
-          "bytes": 4848
+          "sha256": "c31513fcfd8629d29a3e83d690068657589112ba2c56eec38e8278a5c6656818",
+          "files": 4,
+          "bytes": 14405
         },
         "claude": {
           "sha256": "93a2eb5bef1451c9f4447d05dcd548f70d1a4eb126b70f587b4ed40fbcace891",
@@ -9682,19 +9239,19 @@
           "bytes": 29035
         },
         "ccswitch": {
-          "sha256": "b61a0174d9db08de2997d18e5ecaca40295cbb008cbbbeac0b28d77abe1619d3",
+          "sha256": "ab08d99ea5ebd6897586280f88748e5b9328fcf5ba2f7b5558b2d7c8939e23cc",
           "files": 2,
-          "bytes": 4621
+          "bytes": 4848
         },
         "dsh": {
-          "sha256": "b61a0174d9db08de2997d18e5ecaca40295cbb008cbbbeac0b28d77abe1619d3",
+          "sha256": "ab08d99ea5ebd6897586280f88748e5b9328fcf5ba2f7b5558b2d7c8939e23cc",
           "files": 2,
-          "bytes": 4621
+          "bytes": 4848
         },
         "codex": {
-          "sha256": "b61a0174d9db08de2997d18e5ecaca40295cbb008cbbbeac0b28d77abe1619d3",
+          "sha256": "ab08d99ea5ebd6897586280f88748e5b9328fcf5ba2f7b5558b2d7c8939e23cc",
           "files": 2,
-          "bytes": 4621
+          "bytes": 4848
         }
       },
       "source": {
@@ -9718,7 +9275,7 @@
       "category": "🏆 比赛",
       "subcategory": "数模四步流水线（按顺序走）",
       "one_liner": "写可复现代码、验证约束、出数据图",
-      "description": "数学建模编程求解与数据可视化。用户需要依据 ANALYSIS_MODELING_REPORT.md 编写并运行可复现代码、验证约束、保存中间数据、生成 RESULTS_REPORT.md 或输出论文可用的统计图和实验图时使用。",
+      "description": "数学建模编程求解与数据可视化。用户需要依据 ANALYSIS_MODELING_REPORT.md 编写并运行可复现代码、验证约束、保存中间数据、生成 RESULTS_REPORT.md 或输出论文可用的统计图和实验图时使用。 要写求解代码并基于结果出图用本 skill；只做论文级图表规范与美化用 math-modeling-figures。 English triggers: solve with code, run simulation, generate result ",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -9735,9 +9292,9 @@
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "66b62f7b820cb20cfe764a9c441ae679fb743faf526b3bbd68a0d090c3559df0",
-          "files": 2,
-          "bytes": 4354
+          "sha256": "13e1b7c7fcd8385c530cce283ca61b3b880484058a3c0424b8e5e6978e181bb4",
+          "files": 5,
+          "bytes": 17072
         },
         "claude": {
           "sha256": "0c789199930d7cb974437a0b7e182b7e8a46e3e69dd7768406821a53c64f00b9",
@@ -9745,19 +9302,19 @@
           "bytes": 4051
         },
         "ccswitch": {
-          "sha256": "4cac79b68a66562ac29e45e8cf74675a5d41a9c8ccc5ebd9009f149b04755724",
+          "sha256": "66b62f7b820cb20cfe764a9c441ae679fb743faf526b3bbd68a0d090c3559df0",
           "files": 2,
-          "bytes": 4131
+          "bytes": 4354
         },
         "dsh": {
-          "sha256": "4cac79b68a66562ac29e45e8cf74675a5d41a9c8ccc5ebd9009f149b04755724",
+          "sha256": "66b62f7b820cb20cfe764a9c441ae679fb743faf526b3bbd68a0d090c3559df0",
           "files": 2,
-          "bytes": 4131
+          "bytes": 4354
         },
         "codex": {
-          "sha256": "4cac79b68a66562ac29e45e8cf74675a5d41a9c8ccc5ebd9009f149b04755724",
+          "sha256": "66b62f7b820cb20cfe764a9c441ae679fb743faf526b3bbd68a0d090c3559df0",
           "files": 2,
-          "bytes": 4131
+          "bytes": 4354
         }
       },
       "source": {
@@ -9781,7 +9338,7 @@
       "category": "🏆 比赛",
       "subcategory": "数模四步流水线（按顺序走）",
       "one_liner": "流程图、算法结构图、系统架构图",
-      "description": "数学建模非数据型图示绘制。用户需要根据建模与结果报告制作技术路线、算法流程、模型结构、数据处理或系统架构 Draw.io 图，并导出论文可引用 PDF 时使用；不用于统计图或数据图。",
+      "description": "数学建模非数据型图示绘制。用户需要根据建模与结果报告制作技术路线、算法流程、模型结构、数据处理或系统架构 Draw.io 图，并导出论文可引用 PDF 时使用；不用于统计图或数据图。 只做数模论文技术路线/模型结构/数据处理图用本 skill；通用流程图与架构图用 drawio。 English triggers: math paper diagram, technical route diagram, model structure diagram.",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -9798,9 +9355,9 @@
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "6e9beb4c555a6d16fef1d7cf93736155be7758a23ade7b4aee7f0ed5fed6e79e",
-          "files": 2,
-          "bytes": 6690
+          "sha256": "19aed904da7624c8a02cc45ea927fd9be24806366476a7bab9b026ec2c03f5de",
+          "files": 4,
+          "bytes": 19846
         },
         "claude": {
           "sha256": "c5f17c466396b70268506e3c6a0f82e4e07e4f1a54fcb43eb7b3392a0222d788",
@@ -9808,19 +9365,19 @@
           "bytes": 6260
         },
         "ccswitch": {
-          "sha256": "ff0a203395142a66cfde39b1adc0e437c1ce9afe79b093338b18ceb850e0f7cc",
+          "sha256": "6e9beb4c555a6d16fef1d7cf93736155be7758a23ade7b4aee7f0ed5fed6e79e",
           "files": 2,
-          "bytes": 6423
+          "bytes": 6690
         },
         "dsh": {
-          "sha256": "ff0a203395142a66cfde39b1adc0e437c1ce9afe79b093338b18ceb850e0f7cc",
+          "sha256": "6e9beb4c555a6d16fef1d7cf93736155be7758a23ade7b4aee7f0ed5fed6e79e",
           "files": 2,
-          "bytes": 6423
+          "bytes": 6690
         },
         "codex": {
-          "sha256": "ff0a203395142a66cfde39b1adc0e437c1ce9afe79b093338b18ceb850e0f7cc",
+          "sha256": "6e9beb4c555a6d16fef1d7cf93736155be7758a23ade7b4aee7f0ed5fed6e79e",
           "files": 2,
-          "bytes": 6423
+          "bytes": 6690
         }
       },
       "source": {
@@ -9844,7 +9401,7 @@
       "category": "🏆 比赛",
       "subcategory": "数模四步流水线（按顺序走）",
       "one_liner": "Typst/LaTeX 模板、章节组织、编译",
-      "description": "数学建模竞赛论文写作与排版，支持 Typst 和 LaTeX。用户需要依据分析报告、计算结果和 figures/*.pdf 选择中英文赛事模板、组织章节、插入图表、生成论文源文件或编译论文时使用。",
+      "description": "数学建模竞赛论文写作与排版，支持 Typst 和 LaTeX。用户需要依据分析报告、计算结果和 figures/*.pdf 选择中英文赛事模板、组织章节、插入图表、生成论文源文件或编译论文时使用。 English triggers: write modeling paper, Typst template, LaTeX template.",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -9861,9 +9418,9 @@
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "a99be2f0f883bd177839d8401ea68523a3adcf2989dedc165a7a2d091e931780",
-          "files": 27,
-          "bytes": 51937
+          "sha256": "11157063ff5ae53390dbf6245c9a0327b1e09323a448ab617d1f35cd4502a1a1",
+          "files": 28,
+          "bytes": 64772
         },
         "claude": {
           "sha256": "ca6d25ad39d1728cc879ede89b6b1075150d74955eedc6eb359650ee41910162",
@@ -9871,19 +9428,19 @@
           "bytes": 2315026
         },
         "ccswitch": {
-          "sha256": "1526d29c0261c3da027e061d9f895456e0f0bb4a9b1e06e4cdee1230983c1006",
+          "sha256": "a99be2f0f883bd177839d8401ea68523a3adcf2989dedc165a7a2d091e931780",
           "files": 27,
-          "bytes": 51659
+          "bytes": 51937
         },
         "dsh": {
-          "sha256": "1526d29c0261c3da027e061d9f895456e0f0bb4a9b1e06e4cdee1230983c1006",
+          "sha256": "a99be2f0f883bd177839d8401ea68523a3adcf2989dedc165a7a2d091e931780",
           "files": 27,
-          "bytes": 51659
+          "bytes": 51937
         },
         "codex": {
-          "sha256": "1526d29c0261c3da027e061d9f895456e0f0bb4a9b1e06e4cdee1230983c1006",
+          "sha256": "a99be2f0f883bd177839d8401ea68523a3adcf2989dedc165a7a2d091e931780",
           "files": 27,
-          "bytes": 51659
+          "bytes": 51937
         }
       },
       "source": {
@@ -9907,7 +9464,7 @@
       "category": "🏆 比赛",
       "subcategory": "数模四步流水线（按顺序走）",
       "one_liner": "章节/引用/数值一致性/可复现/编译就绪检查",
-      "description": "数学建模竞赛最终验证和验收阶段，支持 Typst 和 LaTeX 双引擎。用于论文写完后检查章节数量、标题顺序、图表引用、数值一致性、占位符、内部文件泄露、参考文献、代码可复现性、编译和提交就绪状态。",
+      "description": "数学建模竞赛最终验证和验收阶段，支持 Typst 和 LaTeX 双引擎。用于论文写完后检查章节数量、标题顺序、图表引用、数值一致性、占位符、内部文件泄露、参考文献、代码可复现性、编译和提交就绪状态。 English triggers: verify my modeling paper, final paper check before submission, submission readiness.",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -9920,13 +9477,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
+      "distinct_hashes": 3,
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "fe01b12e21e75204896021f476546be98bebad457fbf47a26bc8e29f78106f51",
-          "files": 17,
-          "bytes": 149353
+          "sha256": "33d8dc844e61fcb05741a6bcc7e3389d391e9d0562e2cdefc07df0e2c7636776",
+          "files": 19,
+          "bytes": 171931
         },
         "claude": {
           "sha256": "01c23df712ae126d4b71fadba3abf9df974c09bc6b8491e148f7dbf9fb1b968e",
@@ -10090,7 +9647,7 @@
       "category": "🏆 比赛",
       "subcategory": "学术论文",
       "one_liner": "Python 或 R 出投稿级图",
-      "description": "Submission-grade Nature/high-impact journal figure workflow for Python or R. Use whenever the user asks to create, revise, audit, or polish manuscript figures, multi-panel scientific plots, figures4papers-style matplotlib plots, or journal-",
+      "description": ">- 要制作/修改/审查论文图（Python 或 R、期刊规范）用本 skill；要从已有 PDF 里挑可借用/改造的图用 paper-figure-mining。",
       "version_field": "2.0.0",
       "license_field": "",
       "broken": false,
@@ -10103,13 +9660,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "4241c16e03b39cea3596734778cdc77565bf3108c4f1038eb780cab238a90875",
-          "files": 111,
-          "bytes": 30797240
+          "sha256": "c05b2766bfefc1d83f4083973af44e5db4b7242cae9baae46b7964dcc95c186c",
+          "files": 112,
+          "bytes": 30803066
         },
         "claude": {
           "sha256": "4241c16e03b39cea3596734778cdc77565bf3108c4f1038eb780cab238a90875",
@@ -10286,13 +9843,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "ca28bec5cf0446ea8a8a7cda9627159ba1741d9b8cb778486284d9844b86ddd2",
-          "files": 15,
-          "bytes": 30673
+          "sha256": "b9510fb5acda6de257b1a15548323a5c6838f1b48217c371660a2c17976636d6",
+          "files": 16,
+          "bytes": 35708
         },
         "claude": {
           "sha256": "ca28bec5cf0446ea8a8a7cda9627159ba1741d9b8cb778486284d9844b86ddd2",
@@ -10395,7 +9952,7 @@
       "category": "🏆 比赛",
       "subcategory": "学术论文",
       "one_liner": "审稿人视角评估，含旧 nature-reviewer 的专项 refs 与 5 个测试",
-      "description": "Simulate a Nature-style reviewer assessment from the referee perspective rather than an author rebuttal. Use when the user wants a pre-submission review, reviewer report, peer-review style critique, novelty/significance/technical soundness ",
+      "description": ">- 要 3 份审稿意见 + 交叉综合、模拟 Nature 审稿用本 skill；要 5 席评审团、复审/校准/苏格拉底模式用 academic-paper-reviewer。",
       "version_field": "0.1.0",
       "license_field": "",
       "broken": false,
@@ -10408,13 +9965,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "16077097d23a1acc6e08798346e63a121568226f62826fd62ed917acd258469e",
-          "files": 17,
-          "bytes": 69207
+          "sha256": "c606507e9d0f6ee878667593b375794d99fc7697dc8810e0810f2e4e63368452",
+          "files": 19,
+          "bytes": 83599
         },
         "claude": {
           "sha256": "16077097d23a1acc6e08798346e63a121568226f62826fd62ed917acd258469e",
@@ -10530,13 +10087,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "862024a7813976bd79290d6e0c16ba2ecb5cd5d3c5c2c13983625a939b869464",
-          "files": 65,
-          "bytes": 149605
+          "sha256": "8aff63d970eca0f4bcfe1155c82fe02ed2e47bb09fa102b653d94eca46fc0082",
+          "files": 66,
+          "bytes": 154835
         },
         "claude": {
           "sha256": "862024a7813976bd79290d6e0c16ba2ecb5cd5d3c5c2c13983625a939b869464",
@@ -10591,13 +10148,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
+      "distinct_hashes": 3,
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "8658f7db169b94e2d774dac572d482d633c9e4fc843828c547ddb6213c9e0ce0",
-          "files": 1,
-          "bytes": 8658
+          "sha256": "37d27ca6cea79027fa3758b89a78e38270addaf5577c4ec554e66a2b0cca41f0",
+          "files": 2,
+          "bytes": 17737
         },
         "claude": {
           "sha256": "c65406c9b8b3938d85df068fd0387e34f41d5dabcc2b1bdce1a291f878136f6e",
@@ -10652,13 +10209,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
+      "distinct_hashes": 3,
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "25d4612055e4e88b1a6ed636ed12dd6b716265ca1099370d01975476c77effb0",
-          "files": 905,
-          "bytes": 133408828
+          "sha256": "66662c9d25ceecc69d34a3672d29f55a7712dc48f34df921d95f3e4e4746a8a5",
+          "files": 906,
+          "bytes": 133412332
         },
         "claude": {
           "sha256": "26c6efa7287c0ed07a7d8621adbb0e61a782049414c6c3ac3b5997bd8b709a36",
@@ -10666,19 +10223,19 @@
           "bytes": 134413543
         },
         "ccswitch": {
-          "sha256": "26c6efa7287c0ed07a7d8621adbb0e61a782049414c6c3ac3b5997bd8b709a36",
-          "files": 998,
-          "bytes": 134413543
+          "sha256": "25d4612055e4e88b1a6ed636ed12dd6b716265ca1099370d01975476c77effb0",
+          "files": 905,
+          "bytes": 133408828
         },
         "dsh": {
-          "sha256": "26c6efa7287c0ed07a7d8621adbb0e61a782049414c6c3ac3b5997bd8b709a36",
-          "files": 998,
-          "bytes": 134413543
+          "sha256": "25d4612055e4e88b1a6ed636ed12dd6b716265ca1099370d01975476c77effb0",
+          "files": 905,
+          "bytes": 133408828
         },
         "codex": {
-          "sha256": "26c6efa7287c0ed07a7d8621adbb0e61a782049414c6c3ac3b5997bd8b709a36",
-          "files": 998,
-          "bytes": 134413543
+          "sha256": "25d4612055e4e88b1a6ed636ed12dd6b716265ca1099370d01975476c77effb0",
+          "files": 905,
+          "bytes": 133408828
         }
       },
       "source": {
@@ -10713,13 +10270,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "c9d65dad15163594138cc5e9ea7023595cee3b909e19f207d7c37afa30418f1a",
-          "files": 27,
-          "bytes": 10541413
+          "sha256": "50b6acc8c817c6972841f62f02d3ab40793d125a8743017c8ac4d2255c135485",
+          "files": 29,
+          "bytes": 10607426
         },
         "claude": {
           "sha256": "c9d65dad15163594138cc5e9ea7023595cee3b909e19f207d7c37afa30418f1a",
@@ -10774,13 +10331,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "571de7aeae325c126c50423db6c8970714e3067e3079d010b34c0717220f60cf",
-          "files": 19,
-          "bytes": 270980
+          "sha256": "b14abe437d0a2062bb13983f64d40b4a46e15f5662e826efcd9f639e73f0c385",
+          "files": 20,
+          "bytes": 273103
         },
         "claude": {
           "sha256": "571de7aeae325c126c50423db6c8970714e3067e3079d010b34c0717220f60cf",
@@ -10822,7 +10379,7 @@
       "category": "🏆 比赛",
       "subcategory": "数模工具箱",
       "one_liner": "子问题求解、答案等价性校验",
-      "description": "Use when solving math modeling competition problems that need AI assistance — calls DeepSeek API to solve/verify sub-problems, and uses math_equal() to check if two mathematical answers are equivalent. Trigger on 数模求解、验证答案、数学计算、建模子问题.",
+      "description": "Use when solving math modeling competition problems that need AI assistance — calls DeepSeek API to solve/verify sub-problems, and uses math_equal() to check if two mathematical answers are equivalent. Trigger on 数模求解、验证答案、数学计算、建模子问题. 本 ski",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -10835,13 +10392,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "bdb18bf87af153d95ac1cd6b924285aeaabe2d60f5952fe8ef19d2dcca2e40f1",
-          "files": 1,
-          "bytes": 5229
+          "sha256": "fd63a434eb86f08d723095f6b900ff01e6706a52548cab78df92fc484507e343",
+          "files": 2,
+          "bytes": 10787
         },
         "claude": {
           "sha256": "bdb18bf87af153d95ac1cd6b924285aeaabe2d60f5952fe8ef19d2dcca2e40f1",
@@ -10910,9 +10467,9 @@
           "bytes": 469973
         },
         "ccswitch": {
-          "sha256": "d57f02ec3fc3a5341819a132df039f192d3beaf5709b57dee552589254ef6b85",
+          "sha256": "1aa01dd3e9fd131d96d4a59b952f7e50008edfbf7433a918914d47fb4883ce08",
           "files": 71,
-          "bytes": 469973
+          "bytes": 469958
         },
         "dsh": {
           "sha256": "d57f02ec3fc3a5341819a132df039f192d3beaf5709b57dee552589254ef6b85",
@@ -10920,9 +10477,9 @@
           "bytes": 469973
         },
         "codex": {
-          "sha256": "d57f02ec3fc3a5341819a132df039f192d3beaf5709b57dee552589254ef6b85",
+          "sha256": "1aa01dd3e9fd131d96d4a59b952f7e50008edfbf7433a918914d47fb4883ce08",
           "files": 71,
-          "bytes": 469973
+          "bytes": 469958
         }
       },
       "source": {
@@ -11127,7 +10684,7 @@
       "category": "🏆 比赛",
       "subcategory": "学术论文",
       "one_liner": "英文 PDF 逐页译中文、保版式",
-      "description": "将英文论文 PDF 的指定页面或全文逐页翻译为简体中文图片型 PDF，尽量保留原文的版式、分栏、图表和公式；最终仅交付中文 PDF。用于论文阅读翻译，不用于可编辑 Word 重建或逐字审校。",
+      "description": "将英文论文 PDF 的指定页面或全文逐页翻译为简体中文图片型 PDF，尽量保留原文的版式、分栏、图表和公式；最终仅交付中文 PDF。用于论文阅读翻译，不用于可编辑 Word 重建或逐字审校。 只要逐页翻译成中文图片型 PDF 用本 skill；要可检索的双语对照阅读器与图表锚点用 academic-read。",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -11140,13 +10697,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "bf59cfce453dcc0616e3e95530f9dd7da51511fbd5793fc20005fa7f7ddde57c",
-          "files": 13,
-          "bytes": 1347944
+          "sha256": "5d44622765cc0a264f723737e2fec1b171b0f131bcbc8ec59623fd11cee20ffe",
+          "files": 15,
+          "bytes": 1367270
         },
         "claude": {
           "sha256": "bf59cfce453dcc0616e3e95530f9dd7da51511fbd5793fc20005fa7f7ddde57c",
@@ -11495,7 +11052,7 @@
       "category": "🏆 比赛",
       "subcategory": "数模工具箱",
       "one_liner": "评估哪些图能借用改编",
-      "description": "Use when given a paper PDF and asked to evaluate which figures can be borrowed or adapted for a math modeling competition paper (数学建模比赛). Covers figure extraction, type classification, reuse scoring, and adaptation suggestions.",
+      "description": "Use when given a paper PDF and asked to evaluate which figures can be borrowed or adapted for a math modeling competition paper (数学建模比赛). Covers figure extraction, type classification, reuse scoring, and adaptation suggestions. 只做“从论文 PDF 中",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -11508,13 +11065,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "d08afaba13f0fb9b4301c5bbfee5364a8f8ced78ebff3fee4afe42f79e785f29",
-          "files": 1,
-          "bytes": 3821
+          "sha256": "348a1d84f699be90579cdbe8be4bd544b65952701111fd7d5960300dee452d16",
+          "files": 2,
+          "bytes": 7939
         },
         "claude": {
           "sha256": "d08afaba13f0fb9b4301c5bbfee5364a8f8ced78ebff3fee4afe42f79e785f29",
@@ -11583,19 +11140,19 @@
           "bytes": 746411
         },
         "ccswitch": {
-          "sha256": "9a966bdccd342fecab638e74b1aac96b439e175cb8d2251fca1ad7816c647381",
+          "sha256": "357d60089563ce94a8353f8f55a16270e89ba7bf03d517a7a66ce305eb3485db",
           "files": 82,
-          "bytes": 746411
+          "bytes": 746391
         },
         "dsh": {
-          "sha256": "9a966bdccd342fecab638e74b1aac96b439e175cb8d2251fca1ad7816c647381",
+          "sha256": "357d60089563ce94a8353f8f55a16270e89ba7bf03d517a7a66ce305eb3485db",
           "files": 82,
-          "bytes": 746411
+          "bytes": 746391
         },
         "codex": {
-          "sha256": "9a966bdccd342fecab638e74b1aac96b439e175cb8d2251fca1ad7816c647381",
+          "sha256": "357d60089563ce94a8353f8f55a16270e89ba7bf03d517a7a66ce305eb3485db",
           "files": 82,
-          "bytes": 746411
+          "bytes": 746391
         }
       },
       "source": {
@@ -11635,8 +11192,8 @@
       "roots": {
         "agents": {
           "sha256": "44b8d1665124319ce6fab2825115816042b9c2be2288cf5b6a3eca0eed1b0529",
-          "files": 2,
-          "bytes": 19961
+          "files": 3,
+          "bytes": 34550
         },
         "claude": {
           "sha256": "44b8d1665124319ce6fab2825115816042b9c2be2288cf5b6a3eca0eed1b0529",
@@ -12238,7 +11795,7 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 3,
+      "distinct_hashes": 2,
       "drift": "different",
       "roots": {
         "agents": {
@@ -12252,19 +11809,19 @@
           "bytes": 7545
         },
         "ccswitch": {
-          "sha256": "5c8d4b59aedb14c94e2f5d787a3265e858e8f53d4ceffe7ff1c15878a52b0e91",
+          "sha256": "060239294f35de427a6c252179fededc8bb640e963b7bde44fbe49b26e0a4d81",
           "files": 1,
-          "bytes": 7061
+          "bytes": 7302
         },
         "dsh": {
-          "sha256": "5c8d4b59aedb14c94e2f5d787a3265e858e8f53d4ceffe7ff1c15878a52b0e91",
+          "sha256": "060239294f35de427a6c252179fededc8bb640e963b7bde44fbe49b26e0a4d81",
           "files": 1,
-          "bytes": 7061
+          "bytes": 7302
         },
         "codex": {
-          "sha256": "5c8d4b59aedb14c94e2f5d787a3265e858e8f53d4ceffe7ff1c15878a52b0e91",
+          "sha256": "060239294f35de427a6c252179fededc8bb640e963b7bde44fbe49b26e0a4d81",
           "files": 1,
-          "bytes": 7061
+          "bytes": 7302
         }
       },
       "source": {
@@ -13220,13 +12777,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "401640f4c43cc4d53e5618db47e76e957d5b5db720a7da54434936fd9612f405",
-          "files": 2,
-          "bytes": 5309
+          "sha256": "bbc9462de6162b1aa66903c1092082b611bd24947b23bb61042da0a61f8fea8d",
+          "files": 3,
+          "bytes": 10442
         },
         "claude": {
           "sha256": "401640f4c43cc4d53e5618db47e76e957d5b5db720a7da54434936fd9612f405",
@@ -13708,7 +13265,7 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 3,
+      "distinct_hashes": 2,
       "drift": "different",
       "roots": {
         "agents": {
@@ -13722,19 +13279,19 @@
           "bytes": 41187
         },
         "ccswitch": {
-          "sha256": "4999cb851360485eca5074e727bbdd62ef20549c5d5b01216fcbf5831badb473",
+          "sha256": "101f0f60e291425f9812f7d496a5c6c1fad2807effe294bd00b9980adb8ddd03",
           "files": 11,
-          "bytes": 40733
+          "bytes": 40954
         },
         "dsh": {
-          "sha256": "4999cb851360485eca5074e727bbdd62ef20549c5d5b01216fcbf5831badb473",
+          "sha256": "101f0f60e291425f9812f7d496a5c6c1fad2807effe294bd00b9980adb8ddd03",
           "files": 11,
-          "bytes": 40733
+          "bytes": 40954
         },
         "codex": {
-          "sha256": "4999cb851360485eca5074e727bbdd62ef20549c5d5b01216fcbf5831badb473",
+          "sha256": "101f0f60e291425f9812f7d496a5c6c1fad2807effe294bd00b9980adb8ddd03",
           "files": 11,
-          "bytes": 40733
+          "bytes": 40954
         }
       },
       "source": {
@@ -13769,7 +13326,7 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 3,
+      "distinct_hashes": 2,
       "drift": "different",
       "roots": {
         "agents": {
@@ -13783,19 +13340,19 @@
           "bytes": 18594
         },
         "ccswitch": {
-          "sha256": "7dee67b4af6bdccc7a914ca34533184d64592d0f5b23aeae631538168db14994",
+          "sha256": "8720741a1668d9242b84c777fd54b2d7a14a3eabe2be4b09d9ace9fca2b5ddc0",
           "files": 2,
-          "bytes": 18118
+          "bytes": 18345
         },
         "dsh": {
-          "sha256": "7dee67b4af6bdccc7a914ca34533184d64592d0f5b23aeae631538168db14994",
+          "sha256": "8720741a1668d9242b84c777fd54b2d7a14a3eabe2be4b09d9ace9fca2b5ddc0",
           "files": 2,
-          "bytes": 18118
+          "bytes": 18345
         },
         "codex": {
-          "sha256": "7dee67b4af6bdccc7a914ca34533184d64592d0f5b23aeae631538168db14994",
+          "sha256": "8720741a1668d9242b84c777fd54b2d7a14a3eabe2be4b09d9ace9fca2b5ddc0",
           "files": 2,
-          "bytes": 18118
+          "bytes": 18345
         }
       },
       "source": {
@@ -13830,13 +13387,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 1,
-      "drift": "identical",
+      "distinct_hashes": 2,
+      "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "7be3bff2785785462a2f2f18a399cb39cfa469dd735c9bc29a385d7cad7458da",
-          "files": 2,
-          "bytes": 7488
+          "sha256": "16bb5d058f3d86024dae510d06fd745a64eeba744f18ef8e3fa066cbb6800800",
+          "files": 3,
+          "bytes": 14799
         },
         "claude": {
           "sha256": "7be3bff2785785462a2f2f18a399cb39cfa469dd735c9bc29a385d7cad7458da",
@@ -13891,7 +13448,7 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 3,
+      "distinct_hashes": 2,
       "drift": "different",
       "roots": {
         "agents": {
@@ -13905,19 +13462,19 @@
           "bytes": 8432
         },
         "ccswitch": {
-          "sha256": "085a45ee3de432bdb2768011591d9a882cb6c759e2317f379226451c5618fe8e",
+          "sha256": "956505dca66d4b3d5546b3469aec0b9a84aa1880f6adc2f21d7bc1eb45ca8cf1",
           "files": 1,
-          "bytes": 7983
+          "bytes": 8202
         },
         "dsh": {
-          "sha256": "085a45ee3de432bdb2768011591d9a882cb6c759e2317f379226451c5618fe8e",
+          "sha256": "956505dca66d4b3d5546b3469aec0b9a84aa1880f6adc2f21d7bc1eb45ca8cf1",
           "files": 1,
-          "bytes": 7983
+          "bytes": 8202
         },
         "codex": {
-          "sha256": "085a45ee3de432bdb2768011591d9a882cb6c759e2317f379226451c5618fe8e",
+          "sha256": "956505dca66d4b3d5546b3469aec0b9a84aa1880f6adc2f21d7bc1eb45ca8cf1",
           "files": 1,
-          "bytes": 7983
+          "bytes": 8202
         }
       },
       "source": {
@@ -14088,9 +13645,9 @@
           "bytes": 4335
         },
         "ccswitch": {
-          "sha256": "8769f6f56a1f427cf727cb351506aa9b7259b7d34dcaf5a76aece664663632dd",
+          "sha256": "d828f13683ea9a5c3d4e3a3203d3a3b154ec6481a1602f7d6a1e5316b6d3568b",
           "files": 1,
-          "bytes": 4335
+          "bytes": 3985
         },
         "dsh": {
           "sha256": "8769f6f56a1f427cf727cb351506aa9b7259b7d34dcaf5a76aece664663632dd",
@@ -14098,9 +13655,9 @@
           "bytes": 4335
         },
         "codex": {
-          "sha256": "8769f6f56a1f427cf727cb351506aa9b7259b7d34dcaf5a76aece664663632dd",
+          "sha256": "d828f13683ea9a5c3d4e3a3203d3a3b154ec6481a1602f7d6a1e5316b6d3568b",
           "files": 1,
-          "bytes": 4335
+          "bytes": 3985
         }
       },
       "source": {
@@ -14149,9 +13706,9 @@
           "bytes": 61841
         },
         "ccswitch": {
-          "sha256": "22660760ddd5c2a7fec10d0522952f731e92fe75754853f4a78167597c521e31",
+          "sha256": "aaad16a98d168d7123f312857be27b3cc26bebff9cfc21d4bd51d090fe6ea3e0",
           "files": 4,
-          "bytes": 61841
+          "bytes": 61825
         },
         "dsh": {
           "sha256": "22660760ddd5c2a7fec10d0522952f731e92fe75754853f4a78167597c521e31",
@@ -14159,9 +13716,9 @@
           "bytes": 61841
         },
         "codex": {
-          "sha256": "22660760ddd5c2a7fec10d0522952f731e92fe75754853f4a78167597c521e31",
+          "sha256": "aaad16a98d168d7123f312857be27b3cc26bebff9cfc21d4bd51d090fe6ea3e0",
           "files": 4,
-          "bytes": 61841
+          "bytes": 61825
         }
       },
       "source": {
@@ -14387,9 +13944,9 @@
           "bytes": 5291
         },
         "ccswitch": {
-          "sha256": "18b9a0f859bef0af7e2fe69a5357a895412e5d98da4d9a615f78e6b4ca24dd51",
+          "sha256": "f32a1755c3abfafdadf0d2777c3d1e30af90cef98414af36b1bf86c3a0ea3612",
           "files": 2,
-          "bytes": 5291
+          "bytes": 4986
         },
         "dsh": {
           "sha256": "18b9a0f859bef0af7e2fe69a5357a895412e5d98da4d9a615f78e6b4ca24dd51",
@@ -14397,9 +13954,9 @@
           "bytes": 5291
         },
         "codex": {
-          "sha256": "18b9a0f859bef0af7e2fe69a5357a895412e5d98da4d9a615f78e6b4ca24dd51",
+          "sha256": "f32a1755c3abfafdadf0d2777c3d1e30af90cef98414af36b1bf86c3a0ea3612",
           "files": 2,
-          "bytes": 5291
+          "bytes": 4986
         }
       },
       "source": {
@@ -14570,19 +14127,19 @@
           "bytes": 2634
         },
         "ccswitch": {
-          "sha256": "183e9e5ab21a674b52eace3de8102866d761f38c93d78b81d690b82bce15a08b",
+          "sha256": "509ef41c1e324a438800b2307a9e0a011bbee31b27bbae07a418e4dfbfad4b75",
           "files": 1,
-          "bytes": 2634
+          "bytes": 2633
         },
         "dsh": {
-          "sha256": "183e9e5ab21a674b52eace3de8102866d761f38c93d78b81d690b82bce15a08b",
+          "sha256": "509ef41c1e324a438800b2307a9e0a011bbee31b27bbae07a418e4dfbfad4b75",
           "files": 1,
-          "bytes": 2634
+          "bytes": 2633
         },
         "codex": {
-          "sha256": "183e9e5ab21a674b52eace3de8102866d761f38c93d78b81d690b82bce15a08b",
+          "sha256": "509ef41c1e324a438800b2307a9e0a011bbee31b27bbae07a418e4dfbfad4b75",
           "files": 1,
-          "bytes": 2634
+          "bytes": 2633
         }
       },
       "source": {
@@ -14731,13 +14288,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
+      "distinct_hashes": 3,
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "6cf2d69f07cf7b37c752f4243ab4e3587068ba922fbc78ed22db59f4131b055f",
-          "files": 1,
-          "bytes": 6842
+          "sha256": "22f4ccd98d5e338a9cfe0a4ae5942d432dba3fcda0674c87ad57e936f4f96cf0",
+          "files": 3,
+          "bytes": 20754
         },
         "claude": {
           "sha256": "c6ac00691f9ff667fee934f1dedbeed14c7b13fb48e65a49ed44a8582433e3cb",
@@ -14745,19 +14302,19 @@
           "bytes": 6857
         },
         "ccswitch": {
-          "sha256": "c6ac00691f9ff667fee934f1dedbeed14c7b13fb48e65a49ed44a8582433e3cb",
+          "sha256": "6cf2d69f07cf7b37c752f4243ab4e3587068ba922fbc78ed22db59f4131b055f",
           "files": 1,
-          "bytes": 6857
+          "bytes": 6842
         },
         "dsh": {
-          "sha256": "c6ac00691f9ff667fee934f1dedbeed14c7b13fb48e65a49ed44a8582433e3cb",
+          "sha256": "6cf2d69f07cf7b37c752f4243ab4e3587068ba922fbc78ed22db59f4131b055f",
           "files": 1,
-          "bytes": 6857
+          "bytes": 6842
         },
         "codex": {
-          "sha256": "c6ac00691f9ff667fee934f1dedbeed14c7b13fb48e65a49ed44a8582433e3cb",
+          "sha256": "6cf2d69f07cf7b37c752f4243ab4e3587068ba922fbc78ed22db59f4131b055f",
           "files": 1,
-          "bytes": 6857
+          "bytes": 6842
         }
       },
       "source": {
@@ -14861,9 +14418,9 @@
           "bytes": 7556
         },
         "ccswitch": {
-          "sha256": "9a030efa8c6d385a7e616a7e74deb16f71a153bdd340a4c623d6052548e0b932",
+          "sha256": "31addf2c7979935baf9cc7fff369fd60c209543d54d60dcb969546d8e2abbc1f",
           "files": 3,
-          "bytes": 7556
+          "bytes": 7240
         },
         "dsh": {
           "sha256": "9a030efa8c6d385a7e616a7e74deb16f71a153bdd340a4c623d6052548e0b932",
@@ -14871,9 +14428,9 @@
           "bytes": 7556
         },
         "codex": {
-          "sha256": "9a030efa8c6d385a7e616a7e74deb16f71a153bdd340a4c623d6052548e0b932",
+          "sha256": "31addf2c7979935baf9cc7fff369fd60c209543d54d60dcb969546d8e2abbc1f",
           "files": 3,
-          "bytes": 7556
+          "bytes": 7240
         }
       },
       "source": {
@@ -14922,9 +14479,9 @@
           "bytes": 2867
         },
         "ccswitch": {
-          "sha256": "2279196883c28622f96385e657f9b76f7435ec8e6a60c64dda79542640d7b21f",
+          "sha256": "d0d0120f7428a98b33d38da007b819c46e57587a0579e20a610887d29b2cf2f1",
           "files": 1,
-          "bytes": 2867
+          "bytes": 2532
         },
         "dsh": {
           "sha256": "2279196883c28622f96385e657f9b76f7435ec8e6a60c64dda79542640d7b21f",
@@ -14932,9 +14489,9 @@
           "bytes": 2867
         },
         "codex": {
-          "sha256": "2279196883c28622f96385e657f9b76f7435ec8e6a60c64dda79542640d7b21f",
+          "sha256": "d0d0120f7428a98b33d38da007b819c46e57587a0579e20a610887d29b2cf2f1",
           "files": 1,
-          "bytes": 2867
+          "bytes": 2532
         }
       },
       "source": {
@@ -15011,8 +14568,8 @@
       "roots": {
         "agents": {
           "sha256": "85b409891c3f4b32174b1b3d09da15812382ad4481c75588f8dc4ac5a33c984c",
-          "files": 3,
-          "bytes": 33888
+          "files": 4,
+          "bytes": 53609
         },
         "claude": {
           "sha256": "898f21b1f7b45456a54419b1b31765c896662a1e3f614d2c3413f809824de3a2",
@@ -15020,19 +14577,19 @@
           "bytes": 33889
         },
         "ccswitch": {
-          "sha256": "898f21b1f7b45456a54419b1b31765c896662a1e3f614d2c3413f809824de3a2",
+          "sha256": "85b409891c3f4b32174b1b3d09da15812382ad4481c75588f8dc4ac5a33c984c",
           "files": 3,
-          "bytes": 33889
+          "bytes": 33888
         },
         "dsh": {
-          "sha256": "898f21b1f7b45456a54419b1b31765c896662a1e3f614d2c3413f809824de3a2",
+          "sha256": "85b409891c3f4b32174b1b3d09da15812382ad4481c75588f8dc4ac5a33c984c",
           "files": 3,
-          "bytes": 33889
+          "bytes": 33888
         },
         "codex": {
-          "sha256": "898f21b1f7b45456a54419b1b31765c896662a1e3f614d2c3413f809824de3a2",
+          "sha256": "85b409891c3f4b32174b1b3d09da15812382ad4481c75588f8dc4ac5a33c984c",
           "files": 3,
-          "bytes": 33889
+          "bytes": 33888
         }
       },
       "source": {
@@ -15234,8 +14791,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "49827e9c96876a488e0fa24f0e8c2fb542bfd28eaf3ca0c549f469b4fdc120ec",
@@ -15248,19 +14805,19 @@
           "bytes": 1285088
         },
         "ccswitch": {
-          "sha256": "0d7e196f30061e4da8a29fb4fd3f995f6130f02708a98615e28459594a28c07a",
+          "sha256": "49827e9c96876a488e0fa24f0e8c2fb542bfd28eaf3ca0c549f469b4fdc120ec",
           "files": 111,
-          "bytes": 1268572
+          "bytes": 1285088
         },
         "dsh": {
-          "sha256": "0d7e196f30061e4da8a29fb4fd3f995f6130f02708a98615e28459594a28c07a",
+          "sha256": "49827e9c96876a488e0fa24f0e8c2fb542bfd28eaf3ca0c549f469b4fdc120ec",
           "files": 111,
-          "bytes": 1268572
+          "bytes": 1285088
         },
         "codex": {
-          "sha256": "0d7e196f30061e4da8a29fb4fd3f995f6130f02708a98615e28459594a28c07a",
+          "sha256": "49827e9c96876a488e0fa24f0e8c2fb542bfd28eaf3ca0c549f469b4fdc120ec",
           "files": 111,
-          "bytes": 1268572
+          "bytes": 1285088
         }
       },
       "source": {
@@ -15297,8 +14854,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "1b5e2c79923487aa585ce01c31cd2b6ad5dac37707665050cf7a68231ec277d7",
@@ -15311,19 +14868,19 @@
           "bytes": 26278
         },
         "ccswitch": {
-          "sha256": "951080c11ac0995fc3e4fb9a09a67fa6c8f02f353bf735e7ec6f6c02cab9fdad",
+          "sha256": "1b5e2c79923487aa585ce01c31cd2b6ad5dac37707665050cf7a68231ec277d7",
           "files": 1,
-          "bytes": 25711
+          "bytes": 26278
         },
         "dsh": {
-          "sha256": "951080c11ac0995fc3e4fb9a09a67fa6c8f02f353bf735e7ec6f6c02cab9fdad",
+          "sha256": "1b5e2c79923487aa585ce01c31cd2b6ad5dac37707665050cf7a68231ec277d7",
           "files": 1,
-          "bytes": 25711
+          "bytes": 26278
         },
         "codex": {
-          "sha256": "951080c11ac0995fc3e4fb9a09a67fa6c8f02f353bf735e7ec6f6c02cab9fdad",
+          "sha256": "1b5e2c79923487aa585ce01c31cd2b6ad5dac37707665050cf7a68231ec277d7",
           "files": 1,
-          "bytes": 25711
+          "bytes": 26278
         }
       },
       "source": {
@@ -15374,19 +14931,19 @@
           "bytes": 21721
         },
         "ccswitch": {
-          "sha256": "dfa7ba124e896ae16d8cec21071fbeb10841f2d1b497a46c85c6bed6fc89bbf5",
+          "sha256": "4460e73727948440ce4b401730e2268a7d631866de967ce70e60a59ce70a36cd",
           "files": 3,
-          "bytes": 21721
+          "bytes": 21686
         },
         "dsh": {
-          "sha256": "dfa7ba124e896ae16d8cec21071fbeb10841f2d1b497a46c85c6bed6fc89bbf5",
+          "sha256": "4460e73727948440ce4b401730e2268a7d631866de967ce70e60a59ce70a36cd",
           "files": 3,
-          "bytes": 21721
+          "bytes": 21686
         },
         "codex": {
-          "sha256": "dfa7ba124e896ae16d8cec21071fbeb10841f2d1b497a46c85c6bed6fc89bbf5",
+          "sha256": "4460e73727948440ce4b401730e2268a7d631866de967ce70e60a59ce70a36cd",
           "files": 3,
-          "bytes": 21721
+          "bytes": 21686
         }
       },
       "source": {
@@ -15421,8 +14978,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "2f0b380fe95aafb3be5dbc87f60f681f3fea858f04f578b8ff11cbd12a862141",
@@ -15435,19 +14992,19 @@
           "bytes": 46212
         },
         "ccswitch": {
-          "sha256": "573292e01c2b9b9885c6cd24ffec5f808d88f8a1868aa0e962bcab9a479f40e5",
+          "sha256": "2f0b380fe95aafb3be5dbc87f60f681f3fea858f04f578b8ff11cbd12a862141",
           "files": 1,
-          "bytes": 45705
+          "bytes": 46212
         },
         "dsh": {
-          "sha256": "573292e01c2b9b9885c6cd24ffec5f808d88f8a1868aa0e962bcab9a479f40e5",
+          "sha256": "2f0b380fe95aafb3be5dbc87f60f681f3fea858f04f578b8ff11cbd12a862141",
           "files": 1,
-          "bytes": 45705
+          "bytes": 46212
         },
         "codex": {
-          "sha256": "573292e01c2b9b9885c6cd24ffec5f808d88f8a1868aa0e962bcab9a479f40e5",
+          "sha256": "2f0b380fe95aafb3be5dbc87f60f681f3fea858f04f578b8ff11cbd12a862141",
           "files": 1,
-          "bytes": 45705
+          "bytes": 46212
         }
       },
       "source": {
@@ -15484,8 +15041,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "4fd30ddf973d68c9a2107218aa64fe6c666cc7e6e9b6614d3f91465f4cdc98c9",
@@ -15498,19 +15055,19 @@
           "bytes": 30301
         },
         "ccswitch": {
-          "sha256": "38cf745bb04cb7005cd089e6e87073509f190e46e035707528a5d0b01b2dafd0",
+          "sha256": "4fd30ddf973d68c9a2107218aa64fe6c666cc7e6e9b6614d3f91465f4cdc98c9",
           "files": 1,
-          "bytes": 29873
+          "bytes": 30301
         },
         "dsh": {
-          "sha256": "38cf745bb04cb7005cd089e6e87073509f190e46e035707528a5d0b01b2dafd0",
+          "sha256": "4fd30ddf973d68c9a2107218aa64fe6c666cc7e6e9b6614d3f91465f4cdc98c9",
           "files": 1,
-          "bytes": 29873
+          "bytes": 30301
         },
         "codex": {
-          "sha256": "38cf745bb04cb7005cd089e6e87073509f190e46e035707528a5d0b01b2dafd0",
+          "sha256": "4fd30ddf973d68c9a2107218aa64fe6c666cc7e6e9b6614d3f91465f4cdc98c9",
           "files": 1,
-          "bytes": 29873
+          "bytes": 30301
         }
       },
       "source": {
@@ -15547,8 +15104,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "40a9e7700d993462378f5dce0b7b645eca571d7aa2f50c2dc7ca85f9db569330",
@@ -15561,19 +15118,19 @@
           "bytes": 48896
         },
         "ccswitch": {
-          "sha256": "65280bce9537ff3192bbc8fe1ad94980662929a71390b258d7f38f24772d8c9e",
+          "sha256": "40a9e7700d993462378f5dce0b7b645eca571d7aa2f50c2dc7ca85f9db569330",
           "files": 1,
-          "bytes": 48112
+          "bytes": 48896
         },
         "dsh": {
-          "sha256": "65280bce9537ff3192bbc8fe1ad94980662929a71390b258d7f38f24772d8c9e",
+          "sha256": "40a9e7700d993462378f5dce0b7b645eca571d7aa2f50c2dc7ca85f9db569330",
           "files": 1,
-          "bytes": 48112
+          "bytes": 48896
         },
         "codex": {
-          "sha256": "65280bce9537ff3192bbc8fe1ad94980662929a71390b258d7f38f24772d8c9e",
+          "sha256": "40a9e7700d993462378f5dce0b7b645eca571d7aa2f50c2dc7ca85f9db569330",
           "files": 1,
-          "bytes": 48112
+          "bytes": 48896
         }
       },
       "source": {
@@ -15610,8 +15167,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "3563ff4931652d9db6ca9eb4d348d6f694bf7ac8b8d28428752f1933f342fabb",
@@ -15624,19 +15181,19 @@
           "bytes": 67545
         },
         "ccswitch": {
-          "sha256": "6b59efdc094451945fd059548771326cce4bd2e3544d0659d3d6acf0825ea2b1",
+          "sha256": "3563ff4931652d9db6ca9eb4d348d6f694bf7ac8b8d28428752f1933f342fabb",
           "files": 1,
-          "bytes": 66735
+          "bytes": 67545
         },
         "dsh": {
-          "sha256": "6b59efdc094451945fd059548771326cce4bd2e3544d0659d3d6acf0825ea2b1",
+          "sha256": "3563ff4931652d9db6ca9eb4d348d6f694bf7ac8b8d28428752f1933f342fabb",
           "files": 1,
-          "bytes": 66735
+          "bytes": 67545
         },
         "codex": {
-          "sha256": "6b59efdc094451945fd059548771326cce4bd2e3544d0659d3d6acf0825ea2b1",
+          "sha256": "3563ff4931652d9db6ca9eb4d348d6f694bf7ac8b8d28428752f1933f342fabb",
           "files": 1,
-          "bytes": 66735
+          "bytes": 67545
         }
       },
       "source": {
@@ -15673,8 +15230,8 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 2,
-      "drift": "different",
+      "distinct_hashes": 1,
+      "drift": "identical",
       "roots": {
         "agents": {
           "sha256": "1663f0cc4ace44a3e68c74f4546dec0e587f0108f0bd5c07fefd3ca906dbce52",
@@ -15687,19 +15244,19 @@
           "bytes": 47670
         },
         "ccswitch": {
-          "sha256": "428eef196cd5b9f6a6267a3f25f85919e6c560b10b53e31513f2a1e6fd7a396a",
+          "sha256": "1663f0cc4ace44a3e68c74f4546dec0e587f0108f0bd5c07fefd3ca906dbce52",
           "files": 1,
-          "bytes": 46899
+          "bytes": 47670
         },
         "dsh": {
-          "sha256": "428eef196cd5b9f6a6267a3f25f85919e6c560b10b53e31513f2a1e6fd7a396a",
+          "sha256": "1663f0cc4ace44a3e68c74f4546dec0e587f0108f0bd5c07fefd3ca906dbce52",
           "files": 1,
-          "bytes": 46899
+          "bytes": 47670
         },
         "codex": {
-          "sha256": "428eef196cd5b9f6a6267a3f25f85919e6c560b10b53e31513f2a1e6fd7a396a",
+          "sha256": "1663f0cc4ace44a3e68c74f4546dec0e587f0108f0bd5c07fefd3ca906dbce52",
           "files": 1,
-          "bytes": 46899
+          "bytes": 47670
         }
       },
       "source": {
@@ -15935,9 +15492,9 @@
           "bytes": 4313
         },
         "ccswitch": {
-          "sha256": "763e58a6a4c4a1c465f0628e0d246237fbe5616eda048da73eceff24d9cd46f8",
+          "sha256": "8dd21b870abe01034a247f123585a8887a85723c40a153e09aa1efce08d37afa",
           "files": 1,
-          "bytes": 4313
+          "bytes": 4016
         },
         "dsh": {
           "sha256": "763e58a6a4c4a1c465f0628e0d246237fbe5616eda048da73eceff24d9cd46f8",
@@ -15945,9 +15502,9 @@
           "bytes": 4313
         },
         "codex": {
-          "sha256": "763e58a6a4c4a1c465f0628e0d246237fbe5616eda048da73eceff24d9cd46f8",
+          "sha256": "8dd21b870abe01034a247f123585a8887a85723c40a153e09aa1efce08d37afa",
           "files": 1,
-          "bytes": 4313
+          "bytes": 4016
         }
       },
       "source": {
@@ -15996,9 +15553,9 @@
           "bytes": 158543
         },
         "ccswitch": {
-          "sha256": "362a3f09d3c47149d1297d00d5d56e23f17866d076224cf902cc344f3c1e673b",
+          "sha256": "6c59890eb5ce0266b0a470fcb63b0cf8363ec06af9bdf1b913ff30aeb56a2b39",
           "files": 24,
-          "bytes": 158543
+          "bytes": 158540
         },
         "dsh": {
           "sha256": "362a3f09d3c47149d1297d00d5d56e23f17866d076224cf902cc344f3c1e673b",
@@ -16006,9 +15563,9 @@
           "bytes": 1542883
         },
         "codex": {
-          "sha256": "362a3f09d3c47149d1297d00d5d56e23f17866d076224cf902cc344f3c1e673b",
+          "sha256": "6c59890eb5ce0266b0a470fcb63b0cf8363ec06af9bdf1b913ff30aeb56a2b39",
           "files": 24,
-          "bytes": 158543
+          "bytes": 158540
         }
       },
       "source": {
@@ -16057,9 +15614,9 @@
           "bytes": 3454
         },
         "ccswitch": {
-          "sha256": "73143804ee2456e7b1d7efef32e32685cc3df722fa645bcc779426ec4e8a4909",
+          "sha256": "0f54e216088081f262da4627294ebb19f6b8340c38dc690faddf1dd50b4d925d",
           "files": 1,
-          "bytes": 3454
+          "bytes": 3449
         },
         "dsh": {
           "sha256": "73143804ee2456e7b1d7efef32e32685cc3df722fa645bcc779426ec4e8a4909",
@@ -16067,9 +15624,9 @@
           "bytes": 3454
         },
         "codex": {
-          "sha256": "73143804ee2456e7b1d7efef32e32685cc3df722fa645bcc779426ec4e8a4909",
+          "sha256": "0f54e216088081f262da4627294ebb19f6b8340c38dc690faddf1dd50b4d925d",
           "files": 1,
-          "bytes": 3454
+          "bytes": 3449
         }
       },
       "source": {
@@ -16120,9 +15677,9 @@
           "bytes": 13092
         },
         "ccswitch": {
-          "sha256": "cb6d5ca290da296c78d512e3bc43c0aade7ae463ee68dfacf6e2d7d9d1f0426c",
+          "sha256": "67572c96638f3fb0abb6342204318ac29648925a881724af0c977da84f58e374",
           "files": 1,
-          "bytes": 13092
+          "bytes": 13063
         },
         "dsh": {
           "sha256": "cb6d5ca290da296c78d512e3bc43c0aade7ae463ee68dfacf6e2d7d9d1f0426c",
@@ -16130,9 +15687,9 @@
           "bytes": 13092
         },
         "codex": {
-          "sha256": "cb6d5ca290da296c78d512e3bc43c0aade7ae463ee68dfacf6e2d7d9d1f0426c",
+          "sha256": "67572c96638f3fb0abb6342204318ac29648925a881724af0c977da84f58e374",
           "files": 1,
-          "bytes": 13092
+          "bytes": 13063
         }
       },
       "source": {
@@ -16154,7 +15711,7 @@
       "category": "🛠️ 干活",
       "subcategory": "调度",
       "one_liner": "不确定用哪个 skill 时提问推荐",
-      "description": "Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and recommends the best skill(s) from the installed library for their goal.",
+      "description": "Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and recommends the best skill(s) from the installed library for their goal. 用户不知道用哪个 skill、需要访谈式推荐用本 skill；要用中文比较相似 skill 的区别与搭配用 ",
       "version_field": "",
       "license_field": "",
       "broken": false,
@@ -16167,13 +15724,13 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 3,
+      "distinct_hashes": 4,
       "drift": "different",
       "roots": {
         "agents": {
-          "sha256": "9341f618f9e6fe6a3443e794bc3030aab1ebbacc96b5a12d134eaac1ac1c3fdb",
-          "files": 1,
-          "bytes": 9547
+          "sha256": "c929f860b36b801eaed66e95a6c2333f17e2250ee41a5ee3fb077bf458955255",
+          "files": 2,
+          "bytes": 19407
         },
         "claude": {
           "sha256": "cc07fde86bae3b98dc26eb4717c63e93951a541fb557ffe98abe66a173018b34",
@@ -16181,9 +15738,9 @@
           "bytes": 9057
         },
         "ccswitch": {
-          "sha256": "f0dd4ed6ee2a26b6c5ba4e0acd6df1d95d1596b825c71b275e52ab689f23fa4c",
+          "sha256": "9341f618f9e6fe6a3443e794bc3030aab1ebbacc96b5a12d134eaac1ac1c3fdb",
           "files": 1,
-          "bytes": 9548
+          "bytes": 9547
         },
         "dsh": {
           "sha256": "f0dd4ed6ee2a26b6c5ba4e0acd6df1d95d1596b825c71b275e52ab689f23fa4c",
@@ -16191,9 +15748,9 @@
           "bytes": 9548
         },
         "codex": {
-          "sha256": "f0dd4ed6ee2a26b6c5ba4e0acd6df1d95d1596b825c71b275e52ab689f23fa4c",
+          "sha256": "9341f618f9e6fe6a3443e794bc3030aab1ebbacc96b5a12d134eaac1ac1c3fdb",
           "files": 1,
-          "bytes": 9548
+          "bytes": 9547
         }
       },
       "source": {
@@ -16242,9 +15799,9 @@
           "bytes": 5601
         },
         "ccswitch": {
-          "sha256": "4af5ef4dadfd952b17a46a0022e8dbe2cf5dc7186afcfb4d7dfc4e8cfe6c29a2",
+          "sha256": "0d6669a70e11553c14412b7bce6e3851c3398bcababd254e2b48a7c12577cdda",
           "files": 1,
-          "bytes": 5601
+          "bytes": 5600
         },
         "dsh": {
           "sha256": "4af5ef4dadfd952b17a46a0022e8dbe2cf5dc7186afcfb4d7dfc4e8cfe6c29a2",
@@ -16252,9 +15809,9 @@
           "bytes": 5601
         },
         "codex": {
-          "sha256": "4af5ef4dadfd952b17a46a0022e8dbe2cf5dc7186afcfb4d7dfc4e8cfe6c29a2",
+          "sha256": "0d6669a70e11553c14412b7bce6e3851c3398bcababd254e2b48a7c12577cdda",
           "files": 1,
-          "bytes": 5601
+          "bytes": 5600
         }
       },
       "source": {
@@ -16352,7 +15909,7 @@
         "codex"
       ],
       "root_count": 5,
-      "distinct_hashes": 3,
+      "distinct_hashes": 2,
       "drift": "different",
       "roots": {
         "agents": {
@@ -16366,19 +15923,19 @@
           "bytes": 103646
         },
         "ccswitch": {
-          "sha256": "be19b6b85e0f00447aaaabdd24df3073f5e55ad261c6371055702cb0f310c9cc",
+          "sha256": "23a5e1518619942553c5661e033f6c002c4c523e361d7940d11eed03fbbbd413",
           "files": 7,
-          "bytes": 103614
+          "bytes": 103804
         },
         "dsh": {
-          "sha256": "be19b6b85e0f00447aaaabdd24df3073f5e55ad261c6371055702cb0f310c9cc",
+          "sha256": "23a5e1518619942553c5661e033f6c002c4c523e361d7940d11eed03fbbbd413",
           "files": 7,
-          "bytes": 103614
+          "bytes": 103804
         },
         "codex": {
-          "sha256": "be19b6b85e0f00447aaaabdd24df3073f5e55ad261c6371055702cb0f310c9cc",
+          "sha256": "23a5e1518619942553c5661e033f6c002c4c523e361d7940d11eed03fbbbd413",
           "files": 7,
-          "bytes": 103614
+          "bytes": 103804
         }
       },
       "source": {

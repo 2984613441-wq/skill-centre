@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-29",
-  "count": 49,
+  "count": 48,
   "sources": {
     "521xueweihan/GitHub520": {
       "repo": "521xueweihan/GitHub520",
@@ -428,22 +428,6 @@
         "humanizer"
       ]
     },
-    "cookiy-ai/user-research-skill": {
-      "repo": "cookiy-ai/user-research-skill",
-      "url": "https://github.com/cookiy-ai/user-research-skill",
-      "license": null,
-      "license_basis": null,
-      "commit": "",
-      "local_clone": "",
-      "kind": "github",
-      "confidence": [
-        "CITED"
-      ],
-      "basis": "SKILL.md 引用含同名仓库",
-      "skills": [
-        "user-research-skill"
-      ]
-    },
     "figma/mcp-server-guide": {
       "repo": "figma/mcp-server-guide",
       "url": "https://github.com/figma/mcp-server-guide",
@@ -642,7 +626,6 @@
       ],
       "basis": "2026-11-30 cloned and copied into .agents/skills; ids may be renamed",
       "skills": [
-        "mp-code-review",
         "mp-codebase-design",
         "mp-diagnosing-bugs",
         "mp-implement"

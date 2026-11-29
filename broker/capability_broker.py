@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python
+#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
 capability-broker v2 (read-only)
@@ -34,6 +34,84 @@ def load():
         cands = cands.get("sources", [])
     rings = rd("rings.json", {})
     return skills, cands, rings
+
+
+ARCH = os.path.join(BASE, "archive", "block-level", "INDEX.json")
+AG = r"~\.agents\skills"
+NODES = [r"~\.claude\skills", r"~\.codex\skills"]
+
+
+def archive_items():
+    try:
+        with open(ARCH, encoding="utf-8") as f:
+            return json.load(f).get("items", [])
+    except Exception:
+        return []
+
+
+TRIGGERS = os.path.join(BASE, "registry", "triggers.json")
+BODIES = os.path.join(BASE, "registry", "bodies.json")
+_bcache = None
+
+
+_tcache = None
+
+
+def trigger_tokens(sid):
+    global _tcache
+    if _tcache is None:
+        try:
+            with open(TRIGGERS, encoding="utf-8") as f:
+                _tcache = json.load(f)
+        except Exception:
+            _tcache = {}
+    return tokens(" ".join(_tcache.get(sid, [])))
+
+
+def trigger_phrase_hit(sid, q):
+    global _tcache
+    if _tcache is None:
+        try:
+            with open(TRIGGERS, encoding="utf-8") as f:
+                _tcache = json.load(f)
+        except Exception:
+            _tcache = {}
+    ql = q.lower()
+    return any(len(t) >= 8 and t.lower() in ql for t in _tcache.get(sid, []))
+
+
+def body_tokens(sid):
+    global _bcache
+    if _bcache is None:
+        try:
+            with open(BODIES, encoding="utf-8") as f:
+                _bcache = json.load(f)
+        except Exception:
+            _bcache = {}
+    txt = _bcache.get(sid)
+    return tokens(txt) if txt else set()
+
+
+def load_skill(skill_id):
+    """Activate one archived skill: move it back and junction the nodes."""
+    import shutil
+    item = next((x for x in archive_items() if x["id"] == skill_id), None)
+    if not item:
+        return {"ok": False, "code": "NOT_ARCHIVED", "detail": skill_id}
+    src = item["path"].replace("/", os.sep)
+    dst = os.path.join(AG, skill_id)
+    if os.path.isdir(dst):
+        return {"ok": False, "code": "ALREADY_ACTIVE", "detail": dst}
+    shutil.move(src, dst)
+    made = []
+    for root in NODES:
+        j = os.path.join(root, skill_id)
+        if not os.path.exists(j):
+            import subprocess
+            subprocess.run(["cmd", "/c", "mklink", "/J", j, dst], capture_output=True)
+            made.append(j)
+    return {"ok": True, "activated": skill_id, "path": dst, "junctions": made}
+
 
 
 # ---------------- helpers ----------------
@@ -179,7 +257,7 @@ def ring_hint(query):
 
 
 # ---------------- search ----------------
-def search(query, ring=None, limit=5, skills=None, rings=None):
+def search(query, ring=None, limit=5, skills=None, rings=None, include_archived=False):
     skills = skills if skills is not None else load()[0]
     rings = rings if rings is not None else load()[2]
     q = (query or "").strip()[:MAX_Q]
@@ -200,6 +278,10 @@ def search(query, ring=None, limit=5, skills=None, rings=None):
         desc = (s.get("description") or "")[:200]
         one = s.get("one_liner") or ""
         prof = tokens(zh + " " + one + " " + desc + " " + sid)
+        prof |= trigger_tokens(sid)
+        phrase_hit = trigger_phrase_hit(sid, q)
+        bt = body_tokens(sid)
+        bov = overlap_coef(qt, bt) if bt else 0.0
         score, why = 0.0, []
         if sid == q.lower():
             score += 12; why.append("名字完全匹配")
@@ -216,6 +298,13 @@ def search(query, ring=None, limit=5, skills=None, rings=None):
         if ov > 0:
             score += min(4.0, ov * 6)
             why.append("词面重合 %.0f%%" % (ov * 100))
+        if phrase_hit:
+            score += 3.0
+            why.append("触发短语命中")
+        if bov > 0:
+            score += min(2.5, bov * 3)
+            if bov >= 0.3:
+                why.append("正文重合 %.0f%%" % (bov * 100))
         if qc:
             cj = len(qc & prof) / len(qc)
             if cj > 0:
@@ -242,6 +331,18 @@ def search(query, ring=None, limit=5, skills=None, rings=None):
             "source": (s.get("source") or {}).get("repo") or "本机/无上游",
             "drift": s.get("drift"), "broken": bool(s.get("broken")),
         })
+    if include_archived:
+        arcs = []
+        for it in archive_items():
+            prof = tokens((it.get("name") or "") + " " + (it.get("description") or ""))
+            ov = overlap_coef(qt, prof)
+            if ov >= 0.2 or q.lower() in (it.get("id") or "").lower():
+                arcs.append((ov, it))
+        arcs.sort(key=lambda x: -x[0])
+        for ov, it in arcs[:max(1, limit - len(out))]:
+            out.append({"id": it["id"], "name_zh": "", "score": round(ov * 5, 2), "rings": [],
+                        "why": "归档命中（可 load_skill 启用）", "source": "archive", "drift": None,
+                        "broken": False, "archived": True, "path": it["path"]})
     return {"ok": True, "query": q, "ring_hint": hints, "results": out}
 
 
@@ -435,16 +536,19 @@ def status(skills=None, cands=None, rings=None):
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
-    s = sub.add_parser("search"); s.add_argument("query"); s.add_argument("--ring"); s.add_argument("--limit", type=int, default=5)
+    s = sub.add_parser("search"); s.add_argument("query"); s.add_argument("--ring"); s.add_argument("--limit", type=int, default=5); s.add_argument("--archived", action="store_true")
     o = sub.add_parser("overlap"); o.add_argument("target")
+    l = sub.add_parser("load"); l.add_argument("skill_id")
     p = sub.add_parser("plan"); p.add_argument("goal")
     sub.add_parser("status")
     a = ap.parse_args()
     skills, cands, rings = load()
     if a.cmd == "search":
-        r = search(a.query, a.ring, a.limit, skills, rings)
+        r = search(a.query, a.ring, a.limit, skills, rings, a.archived)
     elif a.cmd == "overlap":
         r = overlap(a.target, skills, cands)
+    elif a.cmd == "load":
+        r = load_skill(a.skill_id)
     elif a.cmd == "plan":
         r = plan(a.goal, skills, rings)
     else:
@@ -454,6 +558,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+
+
+
 
 
 

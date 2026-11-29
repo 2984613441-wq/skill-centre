@@ -1,0 +1,1038 @@
+{
+ "_references": [
+  "references"
+ ],
+ "a-stock-data": [
+  "stock data"
+ ],
+ "academic-cv-builder": [
+  "academic builder"
+ ],
+ "academic-paper": [
+  "academic paper",
+  "full paper pipeline",
+  "revision and rebuttal",
+  "全流程论文",
+  "投稿修订"
+ ],
+ "academic-paper-reviewer": [
+  "academic paper reviewer"
+ ],
+ "academic-pipeline": [
+  "academic pipeline"
+ ],
+ "ai-kingdom": [
+  "kingdom"
+ ],
+ "ai-visibility": [
+  "visibility"
+ ],
+ "ai-workbench-entry": [
+  "workbench entry"
+ ],
+ "application-form-filler": [
+  "application form filler"
+ ],
+ "archify": [
+  "archify"
+ ],
+ "archify-pr": [
+  "archify"
+ ],
+ "archify-review": [
+  "archify review"
+ ],
+ "archify-tuning": [
+  "archify tuning"
+ ],
+ "backlink-check": [
+  "backlink check"
+ ],
+ "banner-design": [
+  "banner design"
+ ],
+ "baoyu-article-illustrator": [
+  "baoyu article illustrator"
+ ],
+ "baoyu-comic": [
+  "baoyu comic"
+ ],
+ "baoyu-compress-image": [
+  "baoyu compress image"
+ ],
+ "baoyu-cover-image": [
+  "baoyu cover image"
+ ],
+ "baoyu-danger-gemini-web": [
+  "baoyu danger gemini web"
+ ],
+ "baoyu-danger-x-to-markdown": [
+  "baoyu danger markdown"
+ ],
+ "baoyu-diagram": [
+  "baoyu diagram"
+ ],
+ "baoyu-electron-extract": [
+  "baoyu electron extract"
+ ],
+ "baoyu-format-markdown": [
+  "baoyu format markdown"
+ ],
+ "baoyu-image-gen": [
+  "baoyu image gen"
+ ],
+ "baoyu-infographic": [
+  "baoyu infographic"
+ ],
+ "baoyu-markdown-to-html": [
+  "baoyu markdown html"
+ ],
+ "baoyu-podcast-summary": [
+  "baoyu podcast summary"
+ ],
+ "baoyu-post-to-wechat": [
+  "baoyu post wechat"
+ ],
+ "baoyu-post-to-weibo": [
+  "baoyu post weibo"
+ ],
+ "baoyu-post-to-x": [
+  "baoyu post"
+ ],
+ "baoyu-slide-deck": [
+  "baoyu slide deck",
+  "slide images",
+  "deck images",
+  "幻灯片图片",
+  "整套 deck 图"
+ ],
+ "baoyu-translate": [
+  "baoyu translate"
+ ],
+ "baoyu-url-to-markdown": [
+  "baoyu url markdown"
+ ],
+ "baoyu-wechat-summary": [
+  "baoyu wechat summary"
+ ],
+ "baoyu-xhs-images": [
+  "baoyu xhs images"
+ ],
+ "baoyu-youtube-transcript": [
+  "baoyu youtube transcript"
+ ],
+ "brand": [
+  "brand"
+ ],
+ "caveman": [
+  "caveman"
+ ],
+ "caveman-commit": [
+  "caveman commit"
+ ],
+ "caveman-help": [
+  "caveman help"
+ ],
+ "caveman-review": [
+  "caveman review"
+ ],
+ "code-review-and-quality": [
+  "code review and quality"
+ ],
+ "competitor-gap": [
+  "competitor gap"
+ ],
+ "content-brief": [
+  "content brief"
+ ],
+ "cover-letter-generator": [
+  "cover letter generator"
+ ],
+ "ctx-doctor": [
+  "ctx doctor"
+ ],
+ "ctx-stats": [
+  "ctx stats"
+ ],
+ "ctx-upgrade": [
+  "ctx upgrade"
+ ],
+ "debugging-and-error-recovery": [
+  "debugging and error recovery"
+ ],
+ "deep-research": [
+  "deep research"
+ ],
+ "design": [
+  "design"
+ ],
+ "design-system": [
+  "design system"
+ ],
+ "directing-stickman-videos": [
+  "directing stickman videos"
+ ],
+ "dispatching-parallel-agents": [
+  "dispatching parallel agents"
+ ],
+ "documentation-and-adrs": [
+  "documentation and adrs"
+ ],
+ "docx": [
+  "docx"
+ ],
+ "dsh-genui": [
+  "dsh genui"
+ ],
+ "ecommerce-visual-copywriting-skill": [
+  "ecommerce visual copywriting skill"
+ ],
+ "figma": [
+  "figma"
+ ],
+ "find-skills": [
+  "find skills"
+ ],
+ "gh-address-comments": [
+  "address comments"
+ ],
+ "gh-fix-ci": [
+  "fix"
+ ],
+ "graphify": [
+  "graphify"
+ ],
+ "humanizer": [
+  "humanizer"
+ ],
+ "hyperframes": [
+  "hyperframes"
+ ],
+ "hyperframes-cli": [
+  "hyperframes cli"
+ ],
+ "hyperframes-registry": [
+  "hyperframes registry"
+ ],
+ "ima-skills": [
+  "ima skills"
+ ],
+ "interview-prep-generator": [
+  "interview prep generator"
+ ],
+ "jupyter-notebook": [
+  "jupyter notebook"
+ ],
+ "keyword-research": [
+  "keyword research"
+ ],
+ "linear": [
+  "linear"
+ ],
+ "math-auto-max": [
+  "math auto max",
+  "math modeling pipeline",
+  "submission gate",
+  "全流程工程化",
+  "提交门禁"
+ ],
+ "math-modeling-thinking": [
+  "math modeling thinking"
+ ],
+ "media-use": [
+  "media use"
+ ],
+ "migrate-to-codex": [
+  "migrate codex"
+ ],
+ "mp-codebase-design": [
+  "codebase design"
+ ],
+ "mp-diagnosing-bugs": [
+  "diagnosing bugs"
+ ],
+ "mp-implement": [
+  "implement"
+ ],
+ "netlify-deploy": [
+  "netlify deploy"
+ ],
+ "nocobase": [
+  "nocobase"
+ ],
+ "notion-knowledge-capture": [
+  "notion knowledge capture"
+ ],
+ "notion-meeting-intelligence": [
+  "notion meeting intelligence"
+ ],
+ "notion-research-documentation": [
+  "notion research documentation"
+ ],
+ "notion-spec-to-implementation": [
+  "notion spec implementation"
+ ],
+ "obsidian": [
+  "obsidian"
+ ],
+ "officecli": [
+  "officecli"
+ ],
+ "officecli-docx": [
+  "officecli docx"
+ ],
+ "officecli-pptx": [
+  "officecli pptx",
+  "audit pptx",
+  "proofread slides",
+  "校对 PPT",
+  "检查排版"
+ ],
+ "officecli-xlsx": [
+  "officecli xlsx"
+ ],
+ "openai-docs": [
+  "openai docs"
+ ],
+ "openviking": [
+  "openviking"
+ ],
+ "pdf-image-text-extractor": [
+  "pdf image text extractor"
+ ],
+ "picgo-upload": [
+  "picgo upload"
+ ],
+ "playwright-interactive": [
+  "playwright interactive"
+ ],
+ "ppt-fast-delivery": [
+  "ppt fast delivery"
+ ],
+ "pptx": [
+  "pptx",
+  "python-pptx code",
+  "generate pptx",
+  "python-pptx 生成",
+  "代码生成 PPT"
+ ],
+ "pre-work-alignment": [
+  "pre work alignment"
+ ],
+ "project-conversation": [
+  "project conversation"
+ ],
+ "rank-tracking": [
+  "rank tracking"
+ ],
+ "release": [
+  "release"
+ ],
+ "release-skills": [
+  "release skills"
+ ],
+ "remotion-to-hyperframes": [
+  "remotion hyperframes"
+ ],
+ "render-deploy": [
+  "render deploy"
+ ],
+ "resume-ats-optimizer": [
+  "resume ats optimizer"
+ ],
+ "resume-tailor": [
+  "resume tailor"
+ ],
+ "reverse-any-video": [
+  "reverse any video"
+ ],
+ "reverse-engineer-anything": [
+  "reverse engineer anything"
+ ],
+ "ros-shoot-race-method": [
+  "ros shoot race method"
+ ],
+ "ruflo": [
+  "ruflo"
+ ],
+ "screenshot": [
+  "screenshot"
+ ],
+ "security-best-practices": [
+  "security best practices"
+ ],
+ "security-ownership-map": [
+  "security ownership map"
+ ],
+ "security-threat-model": [
+  "security threat model"
+ ],
+ "sentry": [
+  "sentry"
+ ],
+ "seo-audit": [
+  "seo audit"
+ ],
+ "seo-vs-ads": [
+  "seo ads"
+ ],
+ "simplify-codebase": [
+  "simplify codebase"
+ ],
+ "skill-creator": [
+  "skill creator"
+ ],
+ "skill-list-docx": [
+  "skill list docx"
+ ],
+ "skill-selection": [
+  "skill selection",
+  "compare skills",
+  "skill differences",
+  "skill 区别",
+  "怎么搭配",
+  "which skill to use",
+  "skill comparison",
+  "compare two skills",
+  "tell me which to use",
+  "which one should i use"
+ ],
+ "slides": [
+  "slides",
+  "html presentation",
+  "interactive deck",
+  "网页演示",
+  "可交互幻灯片"
+ ],
+ "slideshow": [
+  "slideshow"
+ ],
+ "source-command-menu": [
+  "source command menu"
+ ],
+ "special-language-weak": [
+  "special language weak"
+ ],
+ "speech": [
+  "speech"
+ ],
+ "sr-screener": [
+  "screener"
+ ],
+ "taste-skill": [
+  "taste skill"
+ ],
+ "test-value": [
+  "test value"
+ ],
+ "transcribe": [
+  "transcribe"
+ ],
+ "ui-styling": [
+  "styling"
+ ],
+ "ui-ux-pro-max": [
+  "pro max"
+ ],
+ "understand": [
+  "understand"
+ ],
+ "understand-chat": [
+  "understand chat"
+ ],
+ "understand-dashboard": [
+  "understand dashboard"
+ ],
+ "understand-diff": [
+  "understand diff"
+ ],
+ "understand-domain": [
+  "understand domain"
+ ],
+ "understand-explain": [
+  "understand explain"
+ ],
+ "understand-figma": [
+  "understand figma"
+ ],
+ "understand-knowledge": [
+  "understand knowledge"
+ ],
+ "understand-onboard": [
+  "understand onboard"
+ ],
+ "unslop": [
+  "unslop"
+ ],
+ "user-speaking-style": [
+  "user speaking style"
+ ],
+ "using-skills": [
+  "using skills"
+ ],
+ "vercel-deploy": [
+  "vercel deploy"
+ ],
+ "winui-app": [
+  "winui app"
+ ],
+ "workflow-guidance": [
+  "workflow guidance"
+ ],
+ "wps-office-suite__skillhub": [
+  "wps office suite skillhub"
+ ],
+ "xiaoe-entitlement-query": [
+  "xiaoe entitlement query"
+ ],
+ "xlsx": [
+  "xlsx"
+ ],
+ "yao-engine": [
+  "yao engine"
+ ],
+ "yeet": [
+  "yeet"
+ ],
+ "aihot": [
+  "aihot",
+  "AI 日报"
+ ],
+ "cangjie-skill": [
+  "cangjie skill",
+  "拆书成技能"
+ ],
+ "defuddle": [
+  "defuddle",
+  "网页提取"
+ ],
+ "github-ip-finder": [
+  "github finder",
+  "GitHub 连不上"
+ ],
+ "interrogative-learning": [
+  "interrogative learning",
+  "审讯式学习"
+ ],
+ "json-canvas": [
+  "json canvas",
+  "Obsidian 画布"
+ ],
+ "khazix-writer": [
+  "khazix writer",
+  "写公众号"
+ ],
+ "knap": [
+  "knap",
+  "Obsidian 批量渲染"
+ ],
+ "obsidian-bases": [
+  "obsidian bases"
+ ],
+ "obsidian-cli": [
+  "obsidian cli",
+  "Obsidian 笔记"
+ ],
+ "obsidian-headless": [
+  "obsidian headless",
+  "Obsidian 无头同步"
+ ],
+ "obsidian-markdown": [
+  "obsidian markdown",
+  "Obsidian 语法"
+ ],
+ "trae-learning-prompts": [
+  "trae learning prompts",
+  "怎么学"
+ ],
+ "weread-skills": [
+  "weread skills",
+  "微信读书"
+ ],
+ "zhengxi-views": [
+  "zhengxi views",
+  "投资观点"
+ ],
+ "1start-mathmodel": [
+  "1start mathmodel",
+  "启动数模流程",
+  "math modeling competition",
+  "start project from scratch",
+  "建模竞赛入口",
+  "从头做数模"
+ ],
+ "2analysis-modeling": [
+  "2analysis modeling",
+  "赛题分析建模"
+ ],
+ "3coding-visual": [
+  "3coding visual",
+  "编程求解出图"
+ ],
+ "4drawio": [
+  "4drawio",
+  "技术路线图",
+  "math paper diagram",
+  "technical route diagram",
+  "数模论文图"
+ ],
+ "5writing": [
+  "5writing",
+  "论文写作排版"
+ ],
+ "6verity": [
+  "6verity",
+  "验证验收"
+ ],
+ "academic-cite": [
+  "academic cite",
+  "加引用"
+ ],
+ "academic-data": [
+  "academic data",
+  "数据可用性声明"
+ ],
+ "academic-figure": [
+  "academic figure",
+  "配图"
+ ],
+ "academic-polish": [
+  "academic polish",
+  "论文润色"
+ ],
+ "academic-ppt": [
+  "academic ppt",
+  "论文做 PPT"
+ ],
+ "academic-read": [
+  "academic read",
+  "读论文",
+  "bilingual reader",
+  "paper translation side by side",
+  "中英对照",
+  "精读论文"
+ ],
+ "academic-response": [
+  "academic response",
+  "回审稿意见"
+ ],
+ "academic-review": [
+  "academic review",
+  "模拟审稿"
+ ],
+ "academic-search": [
+  "academic search",
+  "找文献"
+ ],
+ "academic-write": [
+  "academic write",
+  "论文写作",
+  "write paper section",
+  "draft discussion",
+  "写论文某节",
+  "写讨论部分"
+ ],
+ "math-modeling-algorithms": [
+  "math modeling algorithms",
+  "算法选型",
+  "选算法",
+  "哪种算法",
+  "该用哪种算法"
+ ],
+ "math-modeling-code-library": [
+  "math modeling code library",
+  "代码库",
+  "matlab 实现",
+  "matlab code",
+  "代码实现",
+  "genetic algorithm code"
+ ],
+ "math-modeling-figures": [
+  "math modeling figures",
+  "出图"
+ ],
+ "math-modeling-prompt-templates": [
+  "math modeling prompt templates",
+  "提示词模板"
+ ],
+ "math-modeling-prompts": [
+  "math modeling prompts",
+  "调 DeepSeek 求解"
+ ],
+ "nature-downloader": [
+  "nature downloader",
+  "文献下载"
+ ],
+ "nature-image2ppt": [
+  "nature image2ppt",
+  "图片转 PPT"
+ ],
+ "nature-literature-pipeline": [
+  "nature literature pipeline",
+  "文献流水线"
+ ],
+ "nature-paper-card": [
+  "nature paper card",
+  "精读卡"
+ ],
+ "nature-paper-trans": [
+  "nature paper trans",
+  "论文翻译",
+  "translate pdf to chinese",
+  "image pdf translation",
+  "整页翻译",
+  "中文图片 PDF"
+ ],
+ "nature-paper-xray": [
+  "nature paper xray",
+  "精读 X-ray"
+ ],
+ "nature-paper2word": [
+  "nature paper2word",
+  "转 Word"
+ ],
+ "nature-ref-verifier": [
+  "nature ref verifier",
+  "引用验证"
+ ],
+ "nature-shared": [
+  "nature shared",
+  "（共享包）"
+ ],
+ "nature-statistics": [
+  "nature statistics",
+  "统计审查"
+ ],
+ "paper-figure-mining": [
+  "paper figure mining",
+  "挖别人论文的图"
+ ],
+ "paper-spine": [
+  "paper spine",
+  "搭论文骨架"
+ ],
+ "4-role-dev-pipeline": [
+  "role dev pipeline",
+  "四角色流水线"
+ ],
+ "aspnet-core": [
+  "aspnet core",
+  "ASP.NET Core"
+ ],
+ "building-simulink-models": [
+  "building simulink models",
+  "建 Simulink 模型"
+ ],
+ "chatgpt-apps": [
+  "chatgpt apps",
+  "ChatGPT Apps SDK"
+ ],
+ "cli-creator": [
+  "cli creator",
+  "命令行工具生成"
+ ],
+ "code-review": [
+  "code review",
+  "代码审查"
+ ],
+ "define-goal": [
+  "define goal",
+  "目标定义"
+ ],
+ "design-and-plan": [
+  "design and plan",
+  "设计与计划"
+ ],
+ "dev-expert__skillhub": [
+  "dev expert skillhub",
+  "P8 编程专家"
+ ],
+ "filing-bug-reports": [
+  "filing bug reports",
+  "提 bug 报告"
+ ],
+ "finishing-a-development-branch": [
+  "finishing development branch",
+  "收尾开发分支"
+ ],
+ "generate-requirement-drafts": [
+  "generate requirement drafts",
+  "从模型出需求草稿"
+ ],
+ "karpathy-guidelines": [
+  "karpathy guidelines",
+  "少犯 LLM 常见错"
+ ],
+ "matlab-create-live-script": [
+  "matlab create live script",
+  "MATLAB 活脚本"
+ ],
+ "matlab-debugging": [
+  "matlab debugging",
+  "MATLAB 调试"
+ ],
+ "matlab-install-products": [
+  "matlab install products",
+  "装 MATLAB 产品"
+ ],
+ "matlab-list-products": [
+  "matlab list products",
+  "列 MATLAB 产品"
+ ],
+ "matlab-review-code": [
+  "matlab review code",
+  "MATLAB 审代码"
+ ],
+ "matlab-testing": [
+  "matlab testing",
+  "MATLAB 测试"
+ ],
+ "plan-execute": [
+  "plan execute",
+  "执行计划"
+ ],
+ "ponytail": [
+  "ponytail",
+  "少写代码"
+ ],
+ "ponytail-audit": [
+  "ponytail audit",
+  "全仓审计"
+ ],
+ "ponytail-debt": [
+  "ponytail debt",
+  "收技术债"
+ ],
+ "ponytail-gain": [
+  "ponytail gain",
+  "ponytail 收益"
+ ],
+ "ponytail-help": [
+  "ponytail help",
+  "ponytail 速查"
+ ],
+ "ponytail-review": [
+  "ponytail review",
+  "查过度工程"
+ ],
+ "simulating-simulink-models": [
+  "simulating simulink models",
+  "跑 Simulink"
+ ],
+ "simulink-debug-commandline": [
+  "simulink debug commandline",
+  "Simulink 调试"
+ ],
+ "simulink-interactions": [
+  "simulink interactions",
+  "Simulink 当前上下文"
+ ],
+ "simulink-profile-initialization": [
+  "simulink profile initialization",
+  "Simulink 初始化分析"
+ ],
+ "simulink-profiler-analyzer": [
+  "simulink profiler analyzer",
+  "Simulink 测速"
+ ],
+ "simulink-solver-profiler-analyzer": [
+  "simulink solver profiler analyzer",
+  "Simulink 求解器分析"
+ ],
+ "specifying-mbd-algorithms": [
+  "specifying mbd algorithms",
+  "算法规格（MBD）"
+ ],
+ "specifying-plant-models": [
+  "specifying plant models",
+  "被控对象规格"
+ ],
+ "systematic-debugging": [
+  "systematic debugging",
+  "系统性调试"
+ ],
+ "test-driven-development": [
+  "test driven development",
+  "测试驱动"
+ ],
+ "testing-simulink-models": [
+  "testing simulink models",
+  "Simulink 测试"
+ ],
+ "using-git-worktrees": [
+  "using git worktrees",
+  "隔离工作区"
+ ],
+ "verification-before-completion": [
+  "verification before completion",
+  "完工前验证"
+ ],
+ "nature-proposal-writer": [
+  "nature proposal writer",
+  "开题报告"
+ ],
+ "adaptive-dispatch": [
+  "adaptive dispatch",
+  "成本质量选路"
+ ],
+ "agent-bus": [
+  "agent bus",
+  "跨会话协作"
+ ],
+ "ai-collab-v2": [
+  "collab",
+  "DSH 协作入口"
+ ],
+ "ascetic-breaker": [
+  "ascetic breaker",
+  "破执检索"
+ ],
+ "browser-skill": [
+  "browser skill",
+  "浏览器自动化"
+ ],
+ "capability-dispatch": [
+  "capability dispatch",
+  "匹配能力节点"
+ ],
+ "cloudflare-deploy": [
+  "cloudflare deploy",
+  "Cloudflare 部署"
+ ],
+ "decision-clarity": [
+  "decision clarity",
+  "理清决策"
+ ],
+ "deep-reflect": [
+  "deep reflect",
+  "深度复盘"
+ ],
+ "dingtalk-unified": [
+  "dingtalk unified",
+  "钉钉 CLI 套件"
+ ],
+ "distilly": [
+  "distilly",
+  "人物蒸馏"
+ ],
+ "drawio": [
+  "drawio",
+  "画图",
+  "architecture diagram",
+  "flowchart",
+  "架构图",
+  "流程图"
+ ],
+ "dsh-plugin-install": [
+  "dsh plugin install",
+  "DSH 插件安装"
+ ],
+ "experience-capture": [
+  "experience capture",
+  "存经验"
+ ],
+ "experience-retrieve": [
+  "experience retrieve",
+  "查经验"
+ ],
+ "four-node-handoff": [
+  "four node handoff",
+  "跨节点交接"
+ ],
+ "hv-analysis": [
+  "analysis",
+  "横纵分析"
+ ],
+ "markitdown-skill": [
+  "markitdown skill",
+  "文档转 MD"
+ ],
+ "minimax-docx": [
+  "minimax docx",
+  "Word（.NET OpenXML）"
+ ],
+ "modlens": [
+  "modlens",
+  "视觉桥接"
+ ],
+ "morph-ppt": [
+  "morph ppt",
+  "动效 PPT"
+ ],
+ "morph-ppt-3d": [
+  "morph ppt",
+  "3D PPT"
+ ],
+ "neat-freak": [
+  "neat freak",
+  "整理文档"
+ ],
+ "officecli-academic-paper": [
+  "officecli academic paper",
+  "学术 Word 论文"
+ ],
+ "officecli-data-dashboard": [
+  "officecli data dashboard",
+  "数据看板"
+ ],
+ "officecli-financial-model": [
+  "officecli financial model",
+  "财务模型"
+ ],
+ "officecli-pitch-deck": [
+  "officecli pitch deck",
+  "融资 PPT"
+ ],
+ "officecli-word-form": [
+  "officecli word form",
+  "Word 表单"
+ ],
+ "pdf": [
+  "pdf"
+ ],
+ "ppt-master": [
+  "ppt master",
+  "PPT 工作流"
+ ],
+ "prd": [
+  "prd",
+  "产品需求文档"
+ ],
+ "proposal-discussion": [
+  "proposal discussion",
+  "讨论方案"
+ ],
+ "skill-comply": [
+  "skill comply",
+  "实测遵守率"
+ ],
+ "skill-issue": [
+  "skill issue",
+  "查为何不触发"
+ ],
+ "skill-optimizer": [
+  "skill optimizer",
+  "优化触发"
+ ],
+ "skill-router": [
+  "skill router",
+  "选 skill",
+  "which skill should i use",
+  "route my task",
+  "该用哪个 skill",
+  "不知道从哪开始",
+  "route this task"
+ ],
+ "skill-security-audit": [
+  "skill security audit",
+  "装前安全审计"
+ ],
+ "using-superpowers": [
+  "using superpowers",
+  "开局找 skill"
+ ],
+ "writing-skills": [
+  "writing skills",
+  "写/改 skill"
+ ]
+}
