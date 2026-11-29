@@ -33,7 +33,7 @@
 
 **定位**：把「想清楚 → 派活 → 交接 → 沉淀」固定成流程。
 
-**现有**：`ai-collab-v2`、`ai-kingdom`、`four-node-handoff`、`project-conversation`、`skill-selection`、`ai-workbench-entry`、`source-command-menu`、`4-role-dev-pipeline`、`pre-work-alignment`、`design-and-plan`、`adaptive-dispatch`、`capability-dispatch`、`experience-capture`、`experience-retrieve`、`neat-freak`、`deep-reflect`、`proposal-discussion`、`decision-clarity`、`ascetic-breaker`、`skill-comply`、`skill-optimizer`、`skill-router`、`skill-security-audit`、`workflow-guidance`、`skill-list-docx`、`filing-bug-reports`、`using-skills`、`using-superpowers`、`writing-skills`、`skill-creator`、`skill-issue`、`find-skills`、`define-goal`、`cavecrew`、`caveman`、`caveman-compress`、`caveman-stats`、`megacave`、`ultracave`、`cavecrew-juliusbrussee`、`caveman-juliusbrussee`、`caveman-commit`、`caveman-compress-juliusbrussee`、`caveman-discover`、`caveman-evidence-review`、`caveman-explore`、`caveman-help`、`caveman-learn`、`caveman-manage`、`caveman-optimize`、`caveman-review`、`caveman-setup`、`caveman-stats-juliusbrussee`、`investigate-first`、`lean-build`、`megacave-juliusbrussee`、`migration`、`safe-refactor`、`surgical-patch`、`ultracave-juliusbrussee`、`verify-and-stop`
+**现有**：`ai-collab-v2`、`ai-kingdom`、`four-node-handoff`、`project-conversation`、`skill-selection`、`ai-workbench-entry`、`source-command-menu`、`4-role-dev-pipeline`、`pre-work-alignment`、`design-and-plan`、`adaptive-dispatch`、`capability-dispatch`、`experience-capture`、`experience-retrieve`、`neat-freak`、`deep-reflect`、`proposal-discussion`、`decision-clarity`、`ascetic-breaker`、`skill-comply`、`skill-optimizer`、`skill-router`、`skill-security-audit`、`workflow-guidance`、`skill-list-docx`、`filing-bug-reports`、`using-skills`、`using-superpowers`、`writing-skills`、`skill-creator`、`skill-issue`、`find-skills`、`define-goal`、`caveman`、`caveman-commit`、`caveman-help`、`caveman-review`
 
 **输入自 / 输出到**：— → 全部
 
@@ -220,7 +220,7 @@
 
 **定位**：行情/财报/基金/估值/组合，从数据到决策备忘录。
 
-**现有**：`a-stock-data`、`zhengxi-views`、`officecli-financial-model`、`trader-alerts`、`trader-analyst`、`trader-broker`、`trader-budget`、`trader-entry`、`trader-exit`、`trader-news`、`trader-pelosi`、`trader-risk`、`trader-scanner`、`trader-timemachine`
+**现有**：`a-stock-data`、`zhengxi-views`、`officecli-financial-model`
 
 **输入自 / 输出到**：R8 → R4、R10、R19
 
@@ -371,7 +371,7 @@
 
 **定位**：3D、游戏、音乐、视频、动效、图片生成与理解。
 
-**现有**：`morph-ppt`、`morph-ppt-3d`、`speech`、`transcribe`、`modlens`、`directing-stickman-videos`、`captions-overlay`、`changelog-video`、`cut-the-curve`、`motion-doctrine`、`oversized-cursor`、`seam-craft`、`captions-overlay-heygen-com`、`changelog-video-heygen-com`、`cut-the-curve-heygen-com`、`motion-doctrine-heygen-com`、`oversized-cursor-heygen-com`、`seam-craft-heygen-com`、`canopy-part-title`、`code-slice-hero`、`cuboid-carousel`、`frost-sequence-camera-orbit`、`glass-shard-title`、`orbit-card`、`wireframe-portal-title`、`figma`、`hyperframes`、`hyperframes-cli`、`hyperframes-registry`、`media-use`、`remotion-to-hyperframes`、`reverse-any-video`、`slideshow`、`style-sampling`
+**现有**：`morph-ppt`、`morph-ppt-3d`、`speech`、`transcribe`、`modlens`、`directing-stickman-videos`、`figma`、`hyperframes`、`hyperframes-cli`、`hyperframes-registry`、`media-use`、`remotion-to-hyperframes`、`reverse-any-video`、`slideshow`
 
 **输入自 / 输出到**：R2、R4、R13 → R10、R13、R4
 
@@ -434,7 +434,7 @@
 
 **定位**：简历/面试/作品集；招聘侧 JD/筛选/面试题。
 
-**现有**：`user-speaking-style`、`executive-resume-writer`、`interview-prep-generator`、`job-description-analyzer`、`linkedin-profile-optimizer`、`offer-comparison-analyzer`、`portfolio-case-study-writer`、`reference-list-builder`、`academic-cv-builder`、`application-form-filler`、`career-changer-translator`、`cold-email-writer`、`cover-letter-generator`、`creative-portfolio-resume`、`executive-resume-writer-paramchoudhary`、`interview-prep-generator-paramchoudhary`、`job-description-analyzer-paramchoudhary`、`linkedin-profile-optimizer-paramchoudhary`、`offer-comparison-analyzer-paramchoudhary`、`portfolio-case-study-writer-paramchoudhary`、`reference-list-builder-paramchoudhary`、`resume-ats-optimizer`、`resume-bullet-writer`、`resume-formatter`、`resume-quantifier`、`resume-section-builder`、`resume-tailor`、`resume-version-manager`、`salary-negotiation-prep`、`tech-resume-optimizer`
+**现有**：`user-speaking-style`、`interview-prep-generator`、`cover-letter-generator`、`resume-ats-optimizer`、`resume-tailor`
 
 **输入自 / 输出到**：R10、R12 → R10、R19
 

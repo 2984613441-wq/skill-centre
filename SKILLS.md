@@ -2,7 +2,7 @@
 
 > 由 registry 自动生成。已装 370 个 skill，20 个能力圈，候选 67 个。
 
-## R0（61）
+## R0（37）
 
 | id | 中文名 | 来源 |
 |---|---|---|
@@ -13,24 +13,10 @@
 | `ai-workbench-entry` |  | 本机/无上游 |
 | `ascetic-breaker` | 破执检索 | 本机/无上游 |
 | `capability-dispatch` | 匹配能力节点 | 本机/无上游 |
-| `cavecrew` |  | 本机/无上游 |
-| `cavecrew-juliusbrussee` |  | 本机/无上游 |
 | `caveman` |  | akramsystems/caveman |
 | `caveman-commit` |  | 本机/无上游 |
-| `caveman-compress` |  | 本机/无上游 |
-| `caveman-compress-juliusbrussee` |  | 本机/无上游 |
-| `caveman-discover` |  | 本机/无上游 |
-| `caveman-evidence-review` |  | 本机/无上游 |
-| `caveman-explore` |  | 本机/无上游 |
 | `caveman-help` |  | JuliusBrussee/caveman |
-| `caveman-juliusbrussee` |  | 本机/无上游 |
-| `caveman-learn` |  | 本机/无上游 |
-| `caveman-manage` |  | 本机/无上游 |
-| `caveman-optimize` |  | 本机/无上游 |
 | `caveman-review` |  | 本机/无上游 |
-| `caveman-setup` |  | 本机/无上游 |
-| `caveman-stats` |  | 本机/无上游 |
-| `caveman-stats-juliusbrussee` |  | 本机/无上游 |
 | `decision-clarity` | 理清决策 | 本机/无上游 |
 | `deep-reflect` | 深度复盘 | 本机/无上游 |
 | `define-goal` | 目标定义 | openai/skills |
@@ -40,16 +26,10 @@
 | `filing-bug-reports` | 提 bug 报告 | 本机/无上游 |
 | `find-skills` |  | 本机/无上游 |
 | `four-node-handoff` | 跨节点交接 | 本机/无上游 |
-| `investigate-first` |  | 本机/无上游 |
-| `lean-build` |  | 本机/无上游 |
-| `megacave` |  | 本机/无上游 |
-| `megacave-juliusbrussee` |  | 本机/无上游 |
-| `migration` |  | 本机/无上游 |
 | `neat-freak` | 整理文档 | 本机/无上游 |
 | `pre-work-alignment` |  | 本机/无上游 |
 | `project-conversation` |  | 本机/无上游 |
 | `proposal-discussion` | 讨论方案 | 本机/无上游 |
-| `safe-refactor` |  | 本机/无上游 |
 | `skill-comply` | 实测遵守率 | 本机/无上游 |
 | `skill-creator` |  | anthropics/skills |
 | `skill-issue` | 查为何不触发 | mishanefedov/skill-issue |
@@ -59,12 +39,8 @@
 | `skill-security-audit` | 装前安全审计 | 本机/无上游 |
 | `skill-selection` |  | 本机/无上游 |
 | `source-command-menu` |  | 本机/无上游 |
-| `surgical-patch` |  | 本机/无上游 |
-| `ultracave` |  | 本机/无上游 |
-| `ultracave-juliusbrussee` |  | 本机/无上游 |
 | `using-skills` |  | obra/superpowers |
 | `using-superpowers` | 开局找 skill | obra/superpowers |
-| `verify-and-stop` |  | 本机/无上游 |
 | `workflow-guidance` |  | 本机/无上游 |
 | `writing-skills` | 写/改 skill | obra/superpowers |
 
@@ -280,23 +256,12 @@
 | `user-research-skill` |  | cookiy-ai/user-research-skill |
 | `xlsx` |  | anthropics/skills |
 
-## R9（14）
+## R9（3）
 
 | id | 中文名 | 来源 |
 |---|---|---|
 | `a-stock-data` |  | simonlin1212/a-stock-data |
 | `officecli-financial-model` | 财务模型 | iOfficeAI/OfficeCLI |
-| `trader-alerts` |  | 本机/无上游 |
-| `trader-analyst` |  | 本机/无上游 |
-| `trader-broker` |  | 本机/无上游 |
-| `trader-budget` |  | 本机/无上游 |
-| `trader-entry` |  | 本机/无上游 |
-| `trader-exit` |  | 本机/无上游 |
-| `trader-news` |  | 本机/无上游 |
-| `trader-pelosi` |  | 本机/无上游 |
-| `trader-risk` |  | 本机/无上游 |
-| `trader-scanner` |  | 本机/无上游 |
-| `trader-timemachine` |  | 本机/无上游 |
 | `zhengxi-views` | 投资观点 | 本机/无上游 |
 
 ## R10（36）
@@ -390,23 +355,12 @@
 | `ros-shoot-race-method` |  | 本机/无上游 |
 | `simulink-interactions` | Simulink 当前上下文 | matlab/simulink-agentic-toolkit |
 
-## R15（34）
+## R15（14）
 
 | id | 中文名 | 来源 |
 |---|---|---|
-| `canopy-part-title` |  | 本机/无上游 |
-| `captions-overlay` |  | 本机/无上游 |
-| `captions-overlay-heygen-com` |  | 本机/无上游 |
-| `changelog-video` |  | 本机/无上游 |
-| `changelog-video-heygen-com` |  | 本机/无上游 |
-| `code-slice-hero` |  | 本机/无上游 |
-| `cuboid-carousel` |  | 本机/无上游 |
-| `cut-the-curve` |  | 本机/无上游 |
-| `cut-the-curve-heygen-com` |  | 本机/无上游 |
 | `directing-stickman-videos` |  | kaomei/stickman-video-director |
 | `figma` |  | figma/mcp-server-guide |
-| `frost-sequence-camera-orbit` |  | 本机/无上游 |
-| `glass-shard-title` |  | 本机/无上游 |
 | `hyperframes` |  | 本机/无上游 |
 | `hyperframes-cli` |  | 本机/无上游 |
 | `hyperframes-registry` |  | 本机/无上游 |
@@ -414,54 +368,20 @@
 | `modlens` | 视觉桥接 | liustack/modlens |
 | `morph-ppt` | 动效 PPT | 本机/无上游 |
 | `morph-ppt-3d` | 3D PPT | 本机/无上游 |
-| `motion-doctrine` |  | 本机/无上游 |
-| `motion-doctrine-heygen-com` |  | 本机/无上游 |
-| `orbit-card` |  | 本机/无上游 |
-| `oversized-cursor` |  | 本机/无上游 |
-| `oversized-cursor-heygen-com` |  | 本机/无上游 |
 | `remotion-to-hyperframes` |  | 本机/无上游 |
 | `reverse-any-video` |  | 本机/无上游 |
-| `seam-craft` |  | 本机/无上游 |
-| `seam-craft-heygen-com` |  | 本机/无上游 |
 | `slideshow` |  | 本机/无上游 |
 | `speech` |  | openai/skills |
-| `style-sampling` |  | 本机/无上游 |
 | `transcribe` |  | openai/skills |
-| `wireframe-portal-title` |  | 本机/无上游 |
 
-## R18（30）
+## R18（5）
 
 | id | 中文名 | 来源 |
 |---|---|---|
-| `academic-cv-builder` |  | 本机/无上游 |
-| `application-form-filler` |  | 本机/无上游 |
-| `career-changer-translator` |  | 本机/无上游 |
-| `cold-email-writer` |  | 本机/无上游 |
 | `cover-letter-generator` |  | 本机/无上游 |
-| `creative-portfolio-resume` |  | 本机/无上游 |
-| `executive-resume-writer` |  | 本机/无上游 |
-| `executive-resume-writer-paramchoudhary` |  | 本机/无上游 |
 | `interview-prep-generator` |  | 本机/无上游 |
-| `interview-prep-generator-paramchoudhary` |  | 本机/无上游 |
-| `job-description-analyzer` |  | 本机/无上游 |
-| `job-description-analyzer-paramchoudhary` |  | 本机/无上游 |
-| `linkedin-profile-optimizer` |  | 本机/无上游 |
-| `linkedin-profile-optimizer-paramchoudhary` |  | 本机/无上游 |
-| `offer-comparison-analyzer` |  | 本机/无上游 |
-| `offer-comparison-analyzer-paramchoudhary` |  | 本机/无上游 |
-| `portfolio-case-study-writer` |  | 本机/无上游 |
-| `portfolio-case-study-writer-paramchoudhary` |  | 本机/无上游 |
-| `reference-list-builder` |  | 本机/无上游 |
-| `reference-list-builder-paramchoudhary` |  | 本机/无上游 |
 | `resume-ats-optimizer` |  | 本机/无上游 |
-| `resume-bullet-writer` |  | 本机/无上游 |
-| `resume-formatter` |  | 本机/无上游 |
-| `resume-quantifier` |  | 本机/无上游 |
-| `resume-section-builder` |  | 本机/无上游 |
 | `resume-tailor` |  | 本机/无上游 |
-| `resume-version-manager` |  | 本机/无上游 |
-| `salary-negotiation-prep` |  | 本机/无上游 |
-| `tech-resume-optimizer` |  | 本机/无上游 |
 | `user-speaking-style` |  | 本机/无上游 |
 
 ## R19（7）
@@ -476,9 +396,9 @@
 | `openai-docs` |  | openai/skills |
 | `prd` | 产品需求文档 | snarktank/ralph |
 
-## 未归圈（3）
+## 未归圈（83）
 
-`_references`、`picgo-upload`、`wps-office-suite__skillhub`
+`_references`、`academic-cv-builder`、`application-form-filler`、`canopy-part-title`、`captions-overlay`、`captions-overlay-heygen-com`、`career-changer-translator`、`cavecrew`、`cavecrew-juliusbrussee`、`caveman-compress`、`caveman-compress-juliusbrussee`、`caveman-discover`、`caveman-evidence-review`、`caveman-explore`、`caveman-juliusbrussee`、`caveman-learn`、`caveman-manage`、`caveman-optimize`、`caveman-setup`、`caveman-stats`、`caveman-stats-juliusbrussee`、`changelog-video`、`changelog-video-heygen-com`、`code-slice-hero`、`cold-email-writer`、`creative-portfolio-resume`、`cuboid-carousel`、`cut-the-curve`、`cut-the-curve-heygen-com`、`executive-resume-writer`、`executive-resume-writer-paramchoudhary`、`frost-sequence-camera-orbit`、`glass-shard-title`、`interview-prep-generator-paramchoudhary`、`investigate-first`、`job-description-analyzer`、`job-description-analyzer-paramchoudhary`、`lean-build`、`linkedin-profile-optimizer`、`linkedin-profile-optimizer-paramchoudhary`、`megacave`、`megacave-juliusbrussee`、`migration`、`motion-doctrine`、`motion-doctrine-heygen-com`、`offer-comparison-analyzer`、`offer-comparison-analyzer-paramchoudhary`、`orbit-card`、`oversized-cursor`、`oversized-cursor-heygen-com`、`picgo-upload`、`portfolio-case-study-writer`、`portfolio-case-study-writer-paramchoudhary`、`reference-list-builder`、`reference-list-builder-paramchoudhary`、`resume-bullet-writer`、`resume-formatter`、`resume-quantifier`、`resume-section-builder`、`resume-version-manager`、`safe-refactor`、`salary-negotiation-prep`、`seam-craft`、`seam-craft-heygen-com`、`style-sampling`、`surgical-patch`、`tech-resume-optimizer`、`trader-alerts`、`trader-analyst`、`trader-broker`、`trader-budget`、`trader-entry`、`trader-exit`、`trader-news`、`trader-pelosi`、`trader-risk`、`trader-scanner`、`trader-timemachine`、`ultracave`、`ultracave-juliusbrussee`、`verify-and-stop`、`wireframe-portal-title`、`wps-office-suite__skillhub`
 
 ## 候选（67）
 

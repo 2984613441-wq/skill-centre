@@ -1,14 +1,12 @@
 ﻿id,name_zh,category,repo,confidence,license,drift,roots,broken,canonical_root,basis
 _references,,,,LOCAL,,identical,1,False,claude,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 a-stock-data,,,simonlin1212/a-stock-data,CITED,UNVERIFIED,identical,4,False,agents,SKILL.md 引用
-academic-cv-builder,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 academic-paper,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 academic-paper-reviewer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 academic-pipeline,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ai-kingdom,,,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 ai-visibility,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 ai-workbench-entry,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
-application-form-filler,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 archify,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 archify-pr,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 archify-review,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
@@ -40,46 +38,20 @@ baoyu-xhs-images,,,JimLiu/baoyu-skills,CITED,,identical,3,False,agents,SKILL.md 
 baoyu-youtube-transcript,,,JimLiu/baoyu-skills,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
 brand,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 brand-nextlevelbuilder,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-canopy-part-title,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-captions-overlay,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-captions-overlay-heygen-com,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-career-changer-translator,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-cavecrew,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-cavecrew-juliusbrussee,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 caveman,,,akramsystems/caveman,MARKETPLACE_EXACT,,identical,3,False,agents,plugin-directory 精确同名: caveman
 caveman-commit,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-compress,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-compress-juliusbrussee,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-discover,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-evidence-review,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-explore,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 caveman-help,,,JuliusBrussee/caveman,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
-caveman-juliusbrussee,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-learn,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-manage,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-optimize,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 caveman-review,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-setup,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-stats,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-caveman-stats-juliusbrussee,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-changelog-video,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-changelog-video-heygen-com,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 code-review-and-quality,,,addyosmani/agent-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
-code-slice-hero,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-cold-email-writer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 competitor-gap,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 content-brief,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 cover-letter-generator,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-creative-portfolio-resume,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-doctor,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-doctor-mksglu,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-stats,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-stats-mksglu,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-upgrade,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ctx-upgrade-mksglu,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-cuboid-carousel,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-cut-the-curve,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-cut-the-curve-heygen-com,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 debugging-and-error-recovery,,,addyosmani/agent-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 deep-research,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 design,,,anthropics/knowledge-work-plugins,MARKETPLACE_EXACT,MIT,identical,3,False,agents,plugin-directory 精确同名: Design
@@ -92,14 +64,10 @@ documentation-and-adrs,,,addyosmani/agent-skills,VERIFIED_LOCAL,MIT,identical,3,
 docx,,,anthropics/skills,REPO_LISTED,mixed: document skills Proprietary; rest Apache-2.0,different,5,False,agents,repo tree skills/ 列出同名目录；document skills 为 Proprietary
 dsh-genui,,,Max-Null/dsh-genui,REPO_LISTED,UNVERIFIED,identical,4,False,agents,GitHub 页面 Max-Null/dsh-genui（搜索命中）
 ecommerce-visual-copywriting-skill,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-executive-resume-writer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-executive-resume-writer-paramchoudhary,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 figma,,,figma/mcp-server-guide,MARKETPLACE_EXACT,,identical,3,False,agents,plugin-directory 精确同名: Figma
 find-skills,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
-frost-sequence-camera-orbit,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 gh-address-comments,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 gh-fix-ci,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-glass-shard-title,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 graphify,,,Graphify-Labs/graphify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 humanizer,,,blader/humanizer,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 hyperframes,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
@@ -107,25 +75,13 @@ hyperframes-cli,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地
 hyperframes-registry,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ima-skills,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 interview-prep-generator,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-interview-prep-generator-paramchoudhary,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-investigate-first,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-job-description-analyzer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-job-description-analyzer-paramchoudhary,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 jupyter-notebook,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 keyword-research,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
-lean-build,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 linear,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-linkedin-profile-optimizer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-linkedin-profile-optimizer-paramchoudhary,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 math-auto-max,,,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,4,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 math-modeling-thinking,,,jihe520/MathModelAgent,INFERRED,UNVERIFIED,identical,5,False,agents,4 个技能正文引用该仓库；skillhub 作者页 jihe520 列出 1start..6verity；共享 _references 目录
 media-use,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-megacave,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-megacave-juliusbrussee,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 migrate-to-codex,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-migration,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-motion-doctrine,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-motion-doctrine-heygen-com,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 mp-code-review,,,mattpocock/skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 mp-codebase-design,,,mattpocock/skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
 mp-diagnosing-bugs,,,mattpocock/skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
@@ -137,49 +93,31 @@ notion-meeting-intelligence,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,F
 notion-research-documentation,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 notion-spec-to-implementation,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 obsidian,,,obsidianmd/obsidian-skills,INFERRED,UNVERIFIED,identical,4,False,agents,plugin-directory listing obsidian / obsidian-headless
-offer-comparison-analyzer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-offer-comparison-analyzer-paramchoudhary,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 officecli,,,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,identical,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
 officecli-docx,,,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,different,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
 officecli-pptx,,,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,different,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
 officecli-xlsx,,,iOfficeAI/OfficeCLI,CITED,UNVERIFIED,different,5,False,agents,SKILL.md 正文引用 iOfficeAI/OfficeCLI
 openai-docs,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 openviking,,,,MARKETPLACE,,identical,4,False,agents,SKILL.md 自述 npm 包 @openviking/cli v0.4.14，未找到 GitHub 仓库
-orbit-card,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-oversized-cursor,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-oversized-cursor-heygen-com,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 pdf-image-text-extractor,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 picgo-upload,,,Molunerfinn/PicGo,INFERRED,UNVERIFIED,identical,4,False,agents,PicGo CLI 上游
 playwright-interactive,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-portfolio-case-study-writer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-portfolio-case-study-writer-paramchoudhary,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ppt-fast-delivery,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 pptx,,,anthropics/skills,REPO_LISTED,mixed: document skills Proprietary; rest Apache-2.0,different,5,False,agents,repo tree skills/ 列出同名目录；document skills 为 Proprietary
 pre-work-alignment,,,,LOCAL,,different,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 project-conversation,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 rank-tracking,,,Ryze-AI-Adgent/open-seo-mcp-skills,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
-reference-list-builder,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-reference-list-builder-paramchoudhary,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 release,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 release-skills,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 remotion-to-hyperframes,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 render-deploy,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 resume-ats-optimizer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-resume-bullet-writer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-resume-formatter,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-resume-quantifier,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-resume-section-builder,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 resume-tailor,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-resume-version-manager,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 reverse-any-video,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 reverse-engineer-anything,,,morluto/rea,CITED,UNVERIFIED,identical,5,False,agents,SKILL.md 引用
 ros-shoot-race-method,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 ruflo,,,ruvnet/ruflo,REPO_LISTED,UNVERIFIED,identical,4,False,agents,plugin-directory 列出 Ruflo Ai Team <ruvnet/ruflo>
-safe-refactor,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-salary-negotiation-prep,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 screenshot,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-seam-craft,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-seam-craft-heygen-com,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 security-best-practices,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 security-ownership-map,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 security-threat-model,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
@@ -197,28 +135,12 @@ source-command-menu,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改
 special-language-weak,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 speech,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 sr-screener,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-style-sampling,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-surgical-patch,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 taste-skill,,,Leonxlnx/taste-skill,VERIFIED_LOCAL,MIT,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
-tech-resume-optimizer,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 test-value,,,tt-a1i/archify,VERIFIED_LOCAL,Apache-2.0,identical,3,False,agents,2026-11-30 cloned and copied into .agents/skills; ids may be renamed
-trader-alerts,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-analyst,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-broker,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-budget,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-entry,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-exit,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-news,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-pelosi,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-risk,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-scanner,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-trader-timemachine,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 transcribe,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
 ui-styling,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ui-styling-nextlevelbuilder,,,,UNKNOWN,MIT,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 ui-ux-pro-max,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-ultracave,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
-ultracave-juliusbrussee,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 understand,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 understand-chat,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 understand-dashboard,,,Egonex-AI/Understand-Anything,CITED,,identical,3,False,agents,SKILL.md 引用含同名仓库
@@ -233,9 +155,7 @@ user-research-skill,,,cookiy-ai/user-research-skill,CITED,,identical,3,False,age
 user-speaking-style,,,,LOCAL,,identical,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 using-skills,,,obra/superpowers,REPO_LISTED,MIT,identical,5,False,agents,本地 clone skills/*（using-skills、plan-execute 为本地改名）
 vercel-deploy,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-verify-and-stop,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 winui-app,,,openai/skills,REPO_LISTED,UNVERIFIED,identical,5,False,agents,repo tree skills/.curated 列出同名目录
-wireframe-portal-title,,,,UNKNOWN,,identical,3,False,agents,无安装记录、无本地 clone、无正文引用、无插件同名条目
 workflow-guidance,,,,LOCAL,,different,5,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）
 wps-office-suite__skillhub,,,,MARKETPLACE,,identical,4,False,agents,目录后缀 __skillhub；skillhub.cn 有同名 skill 页
 xiaoe-entitlement-query,,,,LOCAL,,identical,4,False,agents,机器上自建/本地改写；未找到可复核上游（registry/overrides.json local）

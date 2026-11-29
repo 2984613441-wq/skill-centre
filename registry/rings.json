@@ -99,88 +99,16 @@
  "define-goal": [
   "R0"
  ],
- "cavecrew": [
-  "R0"
- ],
  "caveman": [
-  "R0"
- ],
- "caveman-compress": [
-  "R0"
- ],
- "caveman-stats": [
-  "R0"
- ],
- "megacave": [
-  "R0"
- ],
- "ultracave": [
-  "R0"
- ],
- "cavecrew-juliusbrussee": [
-  "R0"
- ],
- "caveman-juliusbrussee": [
   "R0"
  ],
  "caveman-commit": [
   "R0"
  ],
- "caveman-compress-juliusbrussee": [
-  "R0"
- ],
- "caveman-discover": [
-  "R0"
- ],
- "caveman-evidence-review": [
-  "R0"
- ],
- "caveman-explore": [
-  "R0"
- ],
  "caveman-help": [
   "R0"
  ],
- "caveman-learn": [
-  "R0"
- ],
- "caveman-manage": [
-  "R0"
- ],
- "caveman-optimize": [
-  "R0"
- ],
  "caveman-review": [
-  "R0"
- ],
- "caveman-setup": [
-  "R0"
- ],
- "caveman-stats-juliusbrussee": [
-  "R0"
- ],
- "investigate-first": [
-  "R0"
- ],
- "lean-build": [
-  "R0"
- ],
- "megacave-juliusbrussee": [
-  "R0"
- ],
- "migration": [
-  "R0"
- ],
- "safe-refactor": [
-  "R0"
- ],
- "surgical-patch": [
-  "R0"
- ],
- "ultracave-juliusbrussee": [
-  "R0"
- ],
- "verify-and-stop": [
   "R0"
  ],
  "plan-execute": [
@@ -709,39 +637,6 @@
  "zhengxi-views": [
   "R9"
  ],
- "trader-alerts": [
-  "R9"
- ],
- "trader-analyst": [
-  "R9"
- ],
- "trader-broker": [
-  "R9"
- ],
- "trader-budget": [
-  "R9"
- ],
- "trader-entry": [
-  "R9"
- ],
- "trader-exit": [
-  "R9"
- ],
- "trader-news": [
-  "R9"
- ],
- "trader-pelosi": [
-  "R9"
- ],
- "trader-risk": [
-  "R9"
- ],
- "trader-scanner": [
-  "R9"
- ],
- "trader-timemachine": [
-  "R9"
- ],
  "khazix-writer": [
   "R10"
  ],
@@ -925,63 +820,6 @@
  "directing-stickman-videos": [
   "R15"
  ],
- "captions-overlay": [
-  "R15"
- ],
- "changelog-video": [
-  "R15"
- ],
- "cut-the-curve": [
-  "R15"
- ],
- "motion-doctrine": [
-  "R15"
- ],
- "oversized-cursor": [
-  "R15"
- ],
- "seam-craft": [
-  "R15"
- ],
- "captions-overlay-heygen-com": [
-  "R15"
- ],
- "changelog-video-heygen-com": [
-  "R15"
- ],
- "cut-the-curve-heygen-com": [
-  "R15"
- ],
- "motion-doctrine-heygen-com": [
-  "R15"
- ],
- "oversized-cursor-heygen-com": [
-  "R15"
- ],
- "seam-craft-heygen-com": [
-  "R15"
- ],
- "canopy-part-title": [
-  "R15"
- ],
- "code-slice-hero": [
-  "R15"
- ],
- "cuboid-carousel": [
-  "R15"
- ],
- "frost-sequence-camera-orbit": [
-  "R15"
- ],
- "glass-shard-title": [
-  "R15"
- ],
- "orbit-card": [
-  "R15"
- ],
- "wireframe-portal-title": [
-  "R15"
- ],
  "figma": [
   "R15"
  ],
@@ -1006,97 +844,19 @@
  "slideshow": [
   "R15"
  ],
- "style-sampling": [
-  "R15"
- ],
  "user-speaking-style": [
-  "R18"
- ],
- "executive-resume-writer": [
   "R18"
  ],
  "interview-prep-generator": [
   "R18"
  ],
- "job-description-analyzer": [
-  "R18"
- ],
- "linkedin-profile-optimizer": [
-  "R18"
- ],
- "offer-comparison-analyzer": [
-  "R18"
- ],
- "portfolio-case-study-writer": [
-  "R18"
- ],
- "reference-list-builder": [
-  "R18"
- ],
- "academic-cv-builder": [
-  "R18"
- ],
- "application-form-filler": [
-  "R18"
- ],
- "career-changer-translator": [
-  "R18"
- ],
- "cold-email-writer": [
-  "R18"
- ],
  "cover-letter-generator": [
-  "R18"
- ],
- "creative-portfolio-resume": [
-  "R18"
- ],
- "executive-resume-writer-paramchoudhary": [
-  "R18"
- ],
- "interview-prep-generator-paramchoudhary": [
-  "R18"
- ],
- "job-description-analyzer-paramchoudhary": [
-  "R18"
- ],
- "linkedin-profile-optimizer-paramchoudhary": [
-  "R18"
- ],
- "offer-comparison-analyzer-paramchoudhary": [
-  "R18"
- ],
- "portfolio-case-study-writer-paramchoudhary": [
-  "R18"
- ],
- "reference-list-builder-paramchoudhary": [
   "R18"
  ],
  "resume-ats-optimizer": [
   "R18"
  ],
- "resume-bullet-writer": [
-  "R18"
- ],
- "resume-formatter": [
-  "R18"
- ],
- "resume-quantifier": [
-  "R18"
- ],
- "resume-section-builder": [
-  "R18"
- ],
  "resume-tailor": [
-  "R18"
- ],
- "resume-version-manager": [
-  "R18"
- ],
- "salary-negotiation-prep": [
-  "R18"
- ],
- "tech-resume-optimizer": [
   "R18"
  ],
  "prd": [
