@@ -1,0 +1,170 @@
+[
+ {
+  "score": 0.93,
+  "trigger": 1.0,
+  "desc": 0.82,
+  "a": "officecli-pptx",
+  "b": "pptx"
+ },
+ {
+  "score": 0.84,
+  "trigger": 1.0,
+  "desc": 0.61,
+  "a": "officecli-docx",
+  "b": "officecli-pptx"
+ },
+ {
+  "score": 0.84,
+  "trigger": 1.0,
+  "desc": 0.59,
+  "a": "officecli-pptx",
+  "b": "officecli-xlsx"
+ },
+ {
+  "score": 0.84,
+  "trigger": 1.0,
+  "desc": 0.59,
+  "a": "officecli-docx",
+  "b": "officecli-xlsx"
+ },
+ {
+  "score": 0.81,
+  "trigger": 1.0,
+  "desc": 0.53,
+  "a": "officecli-docx",
+  "b": "pptx"
+ },
+ {
+  "score": 0.79,
+  "trigger": 1.0,
+  "desc": 0.47,
+  "a": "officecli-xlsx",
+  "b": "pptx"
+ },
+ {
+  "score": 0.69,
+  "trigger": 1.0,
+  "desc": 0.24,
+  "a": "officecli-xlsx",
+  "b": "xlsx"
+ },
+ {
+  "score": 0.68,
+  "trigger": 1.0,
+  "desc": 0.2,
+  "a": "backlink-check",
+  "b": "competitor-gap"
+ },
+ {
+  "score": 0.67,
+  "trigger": 1.0,
+  "desc": 0.18,
+  "a": "pptx",
+  "b": "xlsx"
+ },
+ {
+  "score": 0.67,
+  "trigger": 1.0,
+  "desc": 0.18,
+  "a": "academic-figure",
+  "b": "academic-polish"
+ },
+ {
+  "score": 0.67,
+  "trigger": 1.0,
+  "desc": 0.17,
+  "a": "officecli-pptx",
+  "b": "xlsx"
+ },
+ {
+  "score": 0.67,
+  "trigger": 1.0,
+  "desc": 0.17,
+  "a": "officecli-docx",
+  "b": "xlsx"
+ },
+ {
+  "score": 0.65,
+  "trigger": 1.0,
+  "desc": 0.12,
+  "a": "pptx",
+  "b": "simulink-debug-commandline"
+ },
+ {
+  "score": 0.65,
+  "trigger": 1.0,
+  "desc": 0.12,
+  "a": "officecli-xlsx",
+  "b": "simulink-debug-commandline"
+ },
+ {
+  "score": 0.65,
+  "trigger": 1.0,
+  "desc": 0.12,
+  "a": "academic-polish",
+  "b": "academic-read"
+ },
+ {
+  "score": 0.65,
+  "trigger": 1.0,
+  "desc": 0.12,
+  "a": "academic-polish",
+  "b": "academic-ppt"
+ },
+ {
+  "score": 0.64,
+  "trigger": 1.0,
+  "desc": 0.11,
+  "a": "officecli-pptx",
+  "b": "simulink-debug-commandline"
+ },
+ {
+  "score": 0.64,
+  "trigger": 1.0,
+  "desc": 0.11,
+  "a": "officecli-docx",
+  "b": "simulink-debug-commandline"
+ },
+ {
+  "score": 0.63,
+  "trigger": 1.0,
+  "desc": 0.08,
+  "a": "user-research-skill",
+  "b": "academic-polish"
+ },
+ {
+  "score": 0.63,
+  "trigger": 1.0,
+  "desc": 0.07,
+  "a": "docx",
+  "b": "academic-polish"
+ },
+ {
+  "score": 0.63,
+  "trigger": 1.0,
+  "desc": 0.07,
+  "a": "academic-polish",
+  "b": "simulink-interactions"
+ },
+ {
+  "score": 0.62,
+  "trigger": 1.0,
+  "desc": 0.06,
+  "a": "baoyu-diagram",
+  "b": "academic-polish"
+ },
+ {
+  "score": 0.62,
+  "trigger": 1.0,
+  "desc": 0.06,
+  "a": "academic-polish",
+  "b": "pdf"
+ },
+ {
+  "score": 0.57,
+  "trigger": 0.57,
+  "desc": 0.57,
+  "a": "understand-chat",
+  "b": "understand-domain"
+ }
+]
