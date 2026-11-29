@@ -232,7 +232,8 @@
   "address comments"
  ],
  "gh-fix-ci": [
-  "fix"
+  "fix",
+  "修一下这个 PR 的 CI"
  ],
  "graphify": [
   "graphify"
@@ -241,7 +242,8 @@
   "humanizer"
  ],
  "hyperframes": [
-  "hyperframes"
+  "hyperframes",
+  "用 HyperFrames 做一个视频"
  ],
  "hyperframes-cli": [
   "hyperframes cli"
@@ -250,7 +252,8 @@
   "hyperframes registry"
  ],
  "ima-skills": [
-  "ima skills"
+  "ima skills",
+  "在 IMA 里搜一条笔记"
  ],
  "interview-prep-generator": [
   "interview prep generator"
@@ -262,7 +265,8 @@
   "keyword research"
  ],
  "linear": [
-  "linear"
+  "linear",
+  "在 Linear 建一个 issue"
  ],
  "math-auto-max": [
   "math auto max",
@@ -337,7 +341,8 @@
   "officecli xlsx"
  ],
  "openai-docs": [
-  "openai docs"
+  "openai docs",
+  "OpenAI 最新文档怎么说"
  ],
  "openviking": [
   "openviking"
@@ -413,10 +418,12 @@
   "security ownership map"
  ],
  "security-threat-model": [
-  "security threat model"
+  "security threat model",
+  "给这个仓库做威胁建模"
  ],
  "sentry": [
-  "sentry"
+  "sentry",
+  "看下 Sentry 最近的报错"
  ],
  "seo-audit": [
   "seo audit"
@@ -554,7 +561,8 @@
  ],
  "aihot": [
   "aihot",
-  "AI 日报"
+  "AI 日报",
+  "今天 AI 圈有什么"
  ],
  "cangjie-skill": [
   "cangjie skill",
@@ -591,7 +599,8 @@
  ],
  "obsidian-cli": [
   "obsidian cli",
-  "Obsidian 笔记"
+  "Obsidian 笔记",
+  "用 Obsidian CLI 搜一下笔记"
  ],
  "obsidian-headless": [
   "obsidian headless",
@@ -607,7 +616,8 @@
  ],
  "weread-skills": [
   "weread skills",
-  "微信读书"
+  "微信读书",
+  "查一下微信读书的划线"
  ],
  "zhengxi-views": [
   "zhengxi views",

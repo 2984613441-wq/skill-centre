@@ -32,6 +32,16 @@ CASES = [
     ("压缩这张图片", "baoyu-compress-image"),
     ("做个封面图", "baoyu-cover-image"),
     ("设计一个 logo", "design"),
+    ("用 Obsidian CLI 搜一下笔记", "obsidian-cli"),
+    ("在 Linear 建一个 issue", "linear"),
+    ("看下 Sentry 最近的报错", "sentry"),
+    ("修一下这个 PR 的 CI", "gh-fix-ci"),
+    ("给这个仓库做威胁建模", "security-threat-model"),
+    ("用 HyperFrames 做一个视频", "hyperframes"),
+    ("在 IMA 里搜一条笔记", "ima-skills"),
+    ("查一下微信读书的划线", "weread-skills"),
+    ("今天 AI 圈有什么", "aihot"),
+    ("OpenAI 最新文档怎么说", "openai-docs"),
 ]
 
 skills, _, rings = cb.load()
