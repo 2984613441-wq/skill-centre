@@ -52,7 +52,9 @@
   "banner design"
  ],
  "baoyu-article-illustrator": [
-  "baoyu article illustrator"
+  "baoyu article illustrator",
+  "给这篇文章配图",
+  "文章配图"
  ],
  "baoyu-comic": [
   "baoyu comic"
@@ -85,7 +87,9 @@
   "baoyu infographic",
   "做信息图",
   "make an infographic",
-  "高密度信息大图"
+  "高密度信息大图",
+  "做个信息图",
+  "做一张信息图"
  ],
  "baoyu-markdown-to-html": [
   "baoyu markdown html"
@@ -175,7 +179,9 @@
   "debugging and error recovery",
   "这个报错怎么修",
   "why is this failing",
-  "调试排查"
+  "调试排查",
+  "查一下这个报错",
+  "帮我排查这个错误"
  ],
  "deep-research": [
   "deep research",
@@ -287,7 +293,9 @@
   "notion knowledge capture",
   "把这段存进 Notion",
   "capture to notion",
-  "notion 页面"
+  "notion 页面",
+  "帮我把这段存进 Notion",
+  "记到 notion 里"
  ],
  "notion-meeting-intelligence": [
   "notion meeting intelligence"
@@ -302,7 +310,9 @@
   "obsidian",
   "往 Obsidian 记笔记",
   "obsidian vault 操作",
-  "obsidian 搜索"
+  "obsidian 搜索",
+  "往 Obsidian 记一条笔记",
+  "obsidian 记笔记"
  ],
  "officecli": [
   "officecli"
@@ -509,7 +519,8 @@
   "vercel deploy",
   "部署到 Vercel",
   "deploy to vercel",
-  "vercel 上线"
+  "vercel 上线",
+  "上线到 vercel"
  ],
  "winui-app": [
   "winui app"
@@ -661,7 +672,8 @@
   "论文做 PPT",
   "把论文做成 PPT",
   "journal club slides",
-  "论文汇报幻灯片"
+  "论文汇报幻灯片",
+  "论文做成幻灯片"
  ],
  "academic-read": [
   "academic read",
@@ -796,7 +808,9 @@
   "代码审查",
   "帮我 review 这段代码",
   "review my diff",
-  "代码评审"
+  "代码评审",
+  "帮我 review 一下这个 PR",
+  "审一下这个 PR"
  ],
  "define-goal": [
   "define goal",
@@ -1114,10 +1128,5 @@
   "处理 Office 文件",
   "convert docx to pdf",
   "office 文件转换"
- ],
- "mermaid": [
-  "画流程图",
-  "mermaid diagram",
-  "时序图"
  ]
 }

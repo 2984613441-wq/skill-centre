@@ -20,6 +20,14 @@ CASES = [
     ("这题该用遗传算法还是模拟退火", "math-modeling-algorithms"),
     ("给我一份遗传算法 MATLAB 实现", "math-modeling-code-library"),
     ("compare two skills and tell me which to use", "skill-selection"),
+    ("帮我把这段存进 Notion", "notion-knowledge-capture"),
+    ("往 Obsidian 记一条笔记", "obsidian"),
+    ("部署到 Vercel", "vercel-deploy"),
+    ("查一下这个报错", "debugging-and-error-recovery"),
+    ("帮我 review 一下这个 PR", "code-review"),
+    ("给这篇文章配图", "baoyu-article-illustrator"),
+    ("把论文做成 PPT", "academic-ppt"),
+    ("做个信息图", "baoyu-infographic"),
 ]
 
 skills, _, rings = cb.load()
