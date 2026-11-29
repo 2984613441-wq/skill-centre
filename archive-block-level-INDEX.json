@@ -1,0 +1,473 @@
+{
+ "count": 78,
+ "items": [
+  {
+   "id": "canopy-part-title",
+   "name": "canopy-part-title",
+   "description": "Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/canopy-part-title"
+  },
+  {
+   "id": "captions-overlay",
+   "name": "captions-overlay",
+   "description": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/captions-overlay"
+  },
+  {
+   "id": "captions-overlay-heygen-com",
+   "name": "captions-overlay",
+   "description": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/captions-overlay-heygen-com"
+  },
+  {
+   "id": "career-changer-translator",
+   "name": "career-changer-translator",
+   "description": "Translate skills from one industry to another, identify transferable skills",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/career-changer-translator"
+  },
+  {
+   "id": "cavecrew",
+   "name": "cavecrew",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/cavecrew"
+  },
+  {
+   "id": "cavecrew-juliusbrussee",
+   "name": "cavecrew",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/cavecrew-juliusbrussee"
+  },
+  {
+   "id": "caveman-compress",
+   "name": "caveman-compress",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-compress"
+  },
+  {
+   "id": "caveman-compress-juliusbrussee",
+   "name": "caveman-compress",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-compress-juliusbrussee"
+  },
+  {
+   "id": "caveman-discover",
+   "name": "caveman-discover",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-discover"
+  },
+  {
+   "id": "caveman-evidence-review",
+   "name": "caveman-evidence-review",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-evidence-review"
+  },
+  {
+   "id": "caveman-explore",
+   "name": "caveman-explore",
+   "description": "Read-only repository explorer for cold-start orientation, broad cross-file localization, or when a direct search failed. Skip it when the exact file or symbol i",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-explore"
+  },
+  {
+   "id": "caveman-juliusbrussee",
+   "name": "caveman",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-juliusbrussee"
+  },
+  {
+   "id": "caveman-learn",
+   "name": "caveman-learn",
+   "description": "Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those fixes returned. Use when a",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-learn"
+  },
+  {
+   "id": "caveman-manage",
+   "name": "caveman-manage",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-manage"
+  },
+  {
+   "id": "caveman-optimize",
+   "name": "caveman-optimize",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-optimize"
+  },
+  {
+   "id": "caveman-setup",
+   "name": "caveman-setup",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-setup"
+  },
+  {
+   "id": "caveman-stats",
+   "name": "caveman-stats",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-stats"
+  },
+  {
+   "id": "caveman-stats-juliusbrussee",
+   "name": "caveman-stats",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/caveman-stats-juliusbrussee"
+  },
+  {
+   "id": "changelog-video",
+   "name": "changelog-video",
+   "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey c",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/changelog-video"
+  },
+  {
+   "id": "changelog-video-heygen-com",
+   "name": "changelog-video",
+   "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey c",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/changelog-video-heygen-com"
+  },
+  {
+   "id": "code-slice-hero",
+   "name": "code-slice-hero",
+   "description": "A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18 variables.",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/code-slice-hero"
+  },
+  {
+   "id": "cold-email-writer",
+   "name": "cold-email-writer",
+   "description": "Write personalized cold outreach emails to hiring managers and founders — specific, human, not a pitch deck",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/cold-email-writer"
+  },
+  {
+   "id": "creative-portfolio-resume",
+   "name": "creative-portfolio-resume",
+   "description": "Balance visual design with ATS compatibility for creative roles",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/creative-portfolio-resume"
+  },
+  {
+   "id": "cuboid-carousel",
+   "name": "cuboid-carousel",
+   "description": "A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables.",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/cuboid-carousel"
+  },
+  {
+   "id": "cut-the-curve",
+   "name": "cut-the-curve",
+   "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/cut-the-curve"
+  },
+  {
+   "id": "cut-the-curve-heygen-com",
+   "name": "cut-the-curve",
+   "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/cut-the-curve-heygen-com"
+  },
+  {
+   "id": "executive-resume-writer",
+   "name": "executive-resume-writer",
+   "description": "Create C-suite and VP level resumes emphasizing strategic leadership",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/executive-resume-writer"
+  },
+  {
+   "id": "executive-resume-writer-paramchoudhary",
+   "name": "executive-resume-writer",
+   "description": "Create C-suite and VP level resumes emphasizing strategic leadership",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/executive-resume-writer-paramchoudhary"
+  },
+  {
+   "id": "frost-sequence-camera-orbit",
+   "name": "frost-sequence-camera-orbit",
+   "description": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s, 216 variables.",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/frost-sequence-camera-orbit"
+  },
+  {
+   "id": "glass-shard-title",
+   "name": "glass-shard-title",
+   "description": "Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables.",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/glass-shard-title"
+  },
+  {
+   "id": "interview-prep-generator-paramchoudhary",
+   "name": "interview-prep-generator",
+   "description": "Generate STAR stories, practice questions, and talking points from resume",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/interview-prep-generator-paramchoudhary"
+  },
+  {
+   "id": "investigate-first",
+   "name": "investigate-first",
+   "description": "Diagnose ambiguous failures before editing. Use for unknown causes, intermittent behavior, performance regressions, or investigations needing evidence-ranked hy",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/investigate-first"
+  },
+  {
+   "id": "job-description-analyzer",
+   "name": "job-description-analyzer",
+   "description": "Analyze job postings, calculate match scores, identify gaps, and create application strategy",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/job-description-analyzer"
+  },
+  {
+   "id": "job-description-analyzer-paramchoudhary",
+   "name": "job-description-analyzer",
+   "description": "Analyze job postings, calculate match scores, identify gaps, and create application strategy",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/job-description-analyzer-paramchoudhary"
+  },
+  {
+   "id": "lean-build",
+   "name": "lean-build",
+   "description": "Build feature work with high overbuilding risk. Use for new behavior, product slices, or integrations where repository reuse, strict scope, and an explicit stop",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/lean-build"
+  },
+  {
+   "id": "linkedin-profile-optimizer",
+   "name": "linkedin-profile-optimizer",
+   "description": "Optimize LinkedIn profile for searchability, recruiter visibility, and engagement",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/linkedin-profile-optimizer"
+  },
+  {
+   "id": "linkedin-profile-optimizer-paramchoudhary",
+   "name": "linkedin-profile-optimizer",
+   "description": "Optimize LinkedIn profile for searchability, recruiter visibility, and engagement",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/linkedin-profile-optimizer-paramchoudhary"
+  },
+  {
+   "id": "megacave",
+   "name": "megacave",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/megacave"
+  },
+  {
+   "id": "megacave-juliusbrussee",
+   "name": "megacave",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/megacave-juliusbrussee"
+  },
+  {
+   "id": "migration",
+   "name": "migration",
+   "description": "Implement reversible compatibility-safe transitions. Use for schema, data, API, protocol, configuration, or dependency migrations requiring rollback and preserv",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/migration"
+  },
+  {
+   "id": "motion-doctrine",
+   "name": "motion-doctrine",
+   "description": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous came",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/motion-doctrine"
+  },
+  {
+   "id": "motion-doctrine-heygen-com",
+   "name": "motion-doctrine",
+   "description": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous came",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/motion-doctrine-heygen-com"
+  },
+  {
+   "id": "offer-comparison-analyzer",
+   "name": "offer-comparison-analyzer",
+   "description": "Compare multiple job offers side-by-side with total compensation analysis",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/offer-comparison-analyzer"
+  },
+  {
+   "id": "offer-comparison-analyzer-paramchoudhary",
+   "name": "offer-comparison-analyzer",
+   "description": "Compare multiple job offers side-by-side with total compensation analysis",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/offer-comparison-analyzer-paramchoudhary"
+  },
+  {
+   "id": "orbit-card",
+   "name": "orbit-card",
+   "description": "A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables.",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/orbit-card"
+  },
+  {
+   "id": "oversized-cursor",
+   "name": "oversized-cursor",
+   "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a U",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/oversized-cursor"
+  },
+  {
+   "id": "oversized-cursor-heygen-com",
+   "name": "oversized-cursor",
+   "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a U",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/oversized-cursor-heygen-com"
+  },
+  {
+   "id": "portfolio-case-study-writer",
+   "name": "portfolio-case-study-writer",
+   "description": "Transform resume bullets into detailed portfolio case studies",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/portfolio-case-study-writer"
+  },
+  {
+   "id": "portfolio-case-study-writer-paramchoudhary",
+   "name": "portfolio-case-study-writer",
+   "description": "Transform resume bullets into detailed portfolio case studies",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/portfolio-case-study-writer-paramchoudhary"
+  },
+  {
+   "id": "reference-list-builder",
+   "name": "reference-list-builder",
+   "description": "Format professional references properly and prepare reference materials",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/reference-list-builder"
+  },
+  {
+   "id": "reference-list-builder-paramchoudhary",
+   "name": "reference-list-builder",
+   "description": "Format professional references properly and prepare reference materials",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/reference-list-builder-paramchoudhary"
+  },
+  {
+   "id": "resume-bullet-writer",
+   "name": "resume-bullet-writer",
+   "description": "Transform weak resume bullets into achievement-focused statements with metrics and impact",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/resume-bullet-writer"
+  },
+  {
+   "id": "resume-formatter",
+   "name": "resume-formatter",
+   "description": "Ensure ATS-friendly formatting and create clean scannable layouts",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/resume-formatter"
+  },
+  {
+   "id": "resume-quantifier",
+   "name": "resume-quantifier",
+   "description": "Find opportunities to add metrics and estimate numbers when exact data unavailable",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/resume-quantifier"
+  },
+  {
+   "id": "resume-section-builder",
+   "name": "resume-section-builder",
+   "description": "Create targeted resume sections optimized for different experience levels and roles",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/resume-section-builder"
+  },
+  {
+   "id": "resume-version-manager",
+   "name": "resume-version-manager",
+   "description": "Track different resume versions, maintain master resume, manage tailored versions",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/resume-version-manager"
+  },
+  {
+   "id": "safe-refactor",
+   "name": "safe-refactor",
+   "description": "Restructure code while preserving behavior. Use for extraction, consolidation, ownership moves, or cleanup where verification must bracket structural edits.",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/safe-refactor"
+  },
+  {
+   "id": "salary-negotiation-prep",
+   "name": "salary-negotiation-prep",
+   "description": "Research market rates, build negotiation strategy, and create counter-offer scripts",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/salary-negotiation-prep"
+  },
+  {
+   "id": "seam-craft",
+   "name": "seam-craft",
+   "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master ti",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/seam-craft"
+  },
+  {
+   "id": "seam-craft-heygen-com",
+   "name": "seam-craft",
+   "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master ti",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/seam-craft-heygen-com"
+  },
+  {
+   "id": "style-sampling",
+   "name": "style-sampling",
+   "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/style-sampling"
+  },
+  {
+   "id": "surgical-patch",
+   "name": "surgical-patch",
+   "description": "Fix bugs and small behavior changes at the narrowest responsible layer. Use when regression proof, preserved surrounding behavior, and task-relevant tests matte",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/surgical-patch"
+  },
+  {
+   "id": "tech-resume-optimizer",
+   "name": "tech-resume-optimizer",
+   "description": "Optimize resumes for software engineering, PM, and technical roles",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/tech-resume-optimizer"
+  },
+  {
+   "id": "trader-alerts",
+   "name": "trader-alerts",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-alerts"
+  },
+  {
+   "id": "trader-analyst",
+   "name": "trader-analyst",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-analyst"
+  },
+  {
+   "id": "trader-broker",
+   "name": "trader-broker",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-broker"
+  },
+  {
+   "id": "trader-budget",
+   "name": "trader-budget",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-budget"
+  },
+  {
+   "id": "trader-entry",
+   "name": "trader-entry",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-entry"
+  },
+  {
+   "id": "trader-exit",
+   "name": "trader-exit",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-exit"
+  },
+  {
+   "id": "trader-news",
+   "name": "trader-news",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-news"
+  },
+  {
+   "id": "trader-pelosi",
+   "name": "trader-pelosi",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-pelosi"
+  },
+  {
+   "id": "trader-risk",
+   "name": "trader-risk",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-risk"
+  },
+  {
+   "id": "trader-scanner",
+   "name": "trader-scanner",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-scanner"
+  },
+  {
+   "id": "trader-timemachine",
+   "name": "trader-timemachine",
+   "description": ">-",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/trader-timemachine"
+  },
+  {
+   "id": "ultracave",
+   "name": "ultracave",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/ultracave"
+  },
+  {
+   "id": "ultracave-juliusbrussee",
+   "name": "ultracave",
+   "description": ">",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/ultracave-juliusbrussee"
+  },
+  {
+   "id": "verify-and-stop",
+   "name": "verify-and-stop",
+   "description": "Prove existing work meets acceptance conditions without expanding scope. Use for validation-only tasks, completion checks, focused gate runs, and last-mile proo",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/verify-and-stop"
+  },
+  {
+   "id": "wireframe-portal-title",
+   "name": "wireframe-portal-title",
+   "description": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9 variables.",
+   "path": "E:/deepseek-harness/skill-library/archive/block-level/wireframe-portal-title"
+  }
+ ]
+}
